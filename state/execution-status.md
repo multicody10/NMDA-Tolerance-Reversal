@@ -19,3 +19,6 @@
 
 - Gut mediator audit delivery verified on main `b880219`: [run 47666351571](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47666351571) completed and logged 3 sections, 0 figures.
 - 2026-12-06 16:15 UTC: Direct DXM off-drug audit distinguishes candidate spontaneous motor and late GluN1 phenotypes from the unsupported adult recognition contrast. Intervention timing and comparator limitations logged. No new figure; studies do not share a measured causal chain. Verify exact publication receipt on the current commit.
+
+- Direct off-drug DXM audit delivery verified on main `b5fc3461`: [run 47672219240](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47672219240) logged 3 sections and 0 figures.
+- 2026-12-06 17:15 UTC: Distinct mouse exposure-associated tissue/BOLD evidence and rat classical-lesion null audited, with limits on persistence, attribution and clinical inference. Added H11 and next-question handoff. Verify exact report delivery before new work; no figure.
