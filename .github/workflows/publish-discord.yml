@@ -2,6 +2,15 @@ name: Publish research to Discord
 
 on:
   workflow_dispatch:
+    inputs:
+      research_file:
+        description: 'Optional research file to explicitly replay (blank sends no text)'
+        type: string
+        required: false
+      include_diagrams:
+        description: 'Explicitly resend the diagram'
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
@@ -22,19 +31,45 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - name: Determine new content
+        id: changes
+        env:
+          BEFORE_SHA: ${{ github.event.before }}
+          EVENT_NAME: ${{ github.event_name }}
+          INCLUDE_DIAGRAMS: ${{ inputs.include_diagrams }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          diagrams=false
+          if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
+            [[ "$INCLUDE_DIAGRAMS" != "true" ]] || diagrams=true
+          elif [[ -n "$BEFORE_SHA" && ! "$BEFORE_SHA" =~ ^0+$ ]]; then
+            git diff --quiet "$BEFORE_SHA" HEAD -- diagrams/recovery.svg || diagrams=true
+          fi
+          echo "diagrams=$diagrams" >> "$GITHUB_OUTPUT"
       - name: Install diagram renderer
+        if: steps.changes.outputs.diagrams == 'true'
         run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends librsvg2-bin
-      - name: Publish research and diagrams
+      - name: Publish incremental research
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           BEFORE_SHA: ${{ github.event.before }}
           EVENT_NAME: ${{ github.event_name }}
+          RESEARCH_FILE: ${{ inputs.research_file }}
+          DIAGRAMS: ${{ steps.changes.outputs.diagrams }}
         shell: bash
         run: |
           set -euo pipefail
-          if [[ "$EVENT_NAME" == "workflow_dispatch" || -z "$BEFORE_SHA" || "$BEFORE_SHA" =~ ^0+$ ]]; then
-            mapfile -d '' -t files < <(find research -type f -name '*.md' -print0 | sort -z)
-          else
+          args=()
+          files=()
+          if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
+            [[ -z "$RESEARCH_FILE" ]] || files+=("$RESEARCH_FILE")
+          elif [[ -n "$BEFORE_SHA" && ! "$BEFORE_SHA" =~ ^0+$ ]]; then
+            args+=(--base "$BEFORE_SHA")
             mapfile -d '' -t files < <(git diff --name-only -z --diff-filter=ACMR "$BEFORE_SHA" HEAD -- 'research/*.md')
+          else
+            echo "No prior commit; skipping automatic archive replay."
+            exit 0
           fi
-          python3 scripts/publish_discord.py "${files[@]}"
+          [[ "$DIAGRAMS" != "true" ]] || args+=(--diagrams)
+          python3 scripts/publish_discord.py "${args[@]}" -- "${files[@]}"
