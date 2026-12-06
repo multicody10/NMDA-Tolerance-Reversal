@@ -16,3 +16,6 @@
 
 - Synaptic/inulin audit delivery verified on main `26c1aea`: [run 47659622402](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47659622402) completed and logged 3 sections, 0 figures.
 - 2026-12-06 15:15 UTC: Gut mediator audit separated nerve-injury transfer and TrkB tests from antagonist exposure correlations. No selective sustained rescue of established post-antagonist impairment identified. No new diagram. Verify exact publication receipt before new work.
+
+- Gut mediator audit delivery verified on main `b880219`: [run 47666351571](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47666351571) completed and logged 3 sections, 0 figures.
+- 2026-12-06 16:15 UTC: Direct DXM off-drug audit distinguishes candidate spontaneous motor and late GluN1 phenotypes from the unsupported adult recognition contrast. Intervention timing and comparator limitations logged. No new figure; studies do not share a measured causal chain. Verify exact publication receipt on the current commit.
