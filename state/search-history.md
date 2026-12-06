@@ -58,3 +58,7 @@
 
 - PubMed and DOI 30207504/10.1177/0269881118795244, OpenAlex, publisher full PDF/EPDF, institution, supplement and correction/retraction terms. Full body unavailable, but journal link to supplementary PDF accessible via indexed publisher download; checked methods, results and S1–S8, including S3/S7/S8 pages. No verified age/groups timeline for the drug intervention or starting deficit from accessible text. No relevant correction surfaced.
 - ClinicalTrials.gov API v2: (phencyclidine OR PCP) AND (withdrawal OR abstinence) AND (clozapine OR glutathione OR mitochondrial), zero returns for this query only. Context leads 27796745 (GPx), 8581295/10989264 (Noda), 10.1017/S146114571100085X (Mouri); do not count shared investigative lineages as independent corroboration.
+
+## 2026-12-06 22:15 UTC | Task dependence and subgroup statistics
+
+- PubMed 21733237, 17451820, 17344353; OUP indexed main PDF, Fujita metadata, DOI corrections and supplement S5. Downloaded the original scanned MHLW grant pages via download query after publisher PDF denial; confirmed Mouri Figs. 2–5 and the duplicated retention statistics in pp. 774–775. Supplement Fig. S5 not directly secured. Verified Murai protocol and original Figs. 4–5 against archived pp. 153–157. No relevant correction surfaced. Do not infer statistically established recovery differences from the day-three subgroup pattern.

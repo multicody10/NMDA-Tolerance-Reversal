@@ -34,3 +34,6 @@
 
 - Acute DXM comparator delivery verified on main e7c0a3e: [run 47697051710](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47697051710), job 146232304056, logged 3 sections and 0 figures.
 - 2026-12-06 21:15 UTC: Verified same-day PCP behavior and biochemical contrasts in the original supplement. Full main methods unavailable; retained intervention and cognition timing uncertainty. Verify exact publisher receipt after this report. No new figure.
+
+- PCP redox/behavior delivery verified on main 58b7e25: [run 47703152496](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47703152496), job 146251562908, logged 3 sections and 0 figures.
+- 2026-12-06 22:15 UTC: Audited PCP task-dependent phosphorylation and verified the recognition statistic/figure discrepancy. Added acute post-exposure modulation controls, not durable recovery evidence. Verify exact report delivery; no new figure.
