@@ -1,0 +1,6 @@
+# Execution status
+
+- 2026-12-06: Read archive, repository state and publishing workflow at main `1437c534`. The earlier endpoint audit was published by [GitHub Actions run 47638289165](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47638289165).
+- Initialization iteration: adult post-cessation DXM literature audit completed. The result, evidence register, search history and handoff are checkpointed together. Verify this publication against its exact main commit and publisher job log; success alone without a nonzero sent count is not proof of delivery.
+- Execution rule: one iteration at a time. Resume a checkpoint or verify outstanding publication before starting new science. Preserve the existing incremental, push-triggered publisher. Never replay old reports or resend unchanged figures. If delivery is partial or unverified, do not resend blindly.
+- Next work: see [next question](next-question.md). State-only changes need not trigger Discord.
