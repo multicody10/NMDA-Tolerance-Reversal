@@ -4,3 +4,6 @@
 - Initialization iteration: adult post-cessation DXM literature audit completed. The result, evidence register, search history and handoff are checkpointed together. Verify this publication against its exact main commit and publisher job log; success alone without a nonzero sent count is not proof of delivery.
 - Execution rule: one iteration at a time. Resume a checkpoint or verify outstanding publication before starting new science. Preserve the existing incremental, push-triggered publisher. Never replay old reports or resend unchanged figures. If delivery is partial or unverified, do not resend blindly.
 - Next work: see [next question](next-question.md). State-only changes need not trigger Discord.
+
+- Initialization publication verified: [run 47651183658](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47651183658) on main `1c9d370` completed and publisher logged two new sections and no figures.
+- 2026-12-06: Human ketamine retest audit completed, with cohort deduplication flags, updated H09 and a handoff to targeted post-exposure mechanism evidence. Verify the exact audit commit's publisher run and sent count before proceeding. No new figure; study designs and endpoints were not combinable.

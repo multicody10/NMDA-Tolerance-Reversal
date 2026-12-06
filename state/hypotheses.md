@@ -31,3 +31,21 @@ Confidence below concerns adult human post-DXM dysfunction, not whether these me
 | Structural or functional synaptic plasticity changes learning | Related-drug synaptic changes make this plausible. Motor and cognitive outcomes diverge, and developmental effects need not generalize. | Low | If the proposed plasticity measure normalizes while deficits persist, it is not sufficient as an explanation. Is structural or physiological recovery linked to objective learning outcomes? |
 
 **Adult DXM checkpoint:** Neither the partial cognitive retest in the 1994 case nor the 2021 relapse cohort supplies a verified continuous-abstinence cognitive trajectory, so neither changes the relative ranking of molecular hypotheses. See the [follow-up audit](../research/2026-12-06-adult-dxm-follow-up.md).
+
+## Stable hypothesis keys and evidence checkpoint
+
+Assigned 2026-12-06 to preserve the existing mechanism-specific register. The linked rows above supply the model context, competing evidence, limitations and falsification tests; named endpoints anchor future tests. Evidence classes are defined in the [evidence register](evidence-register.md).
+
+| ID | Existing mechanism | Discriminating endpoints and best current class |
+| --- | --- | --- |
+| H01 | Disposition or formulation | Drug/metabolite measures versus off-drug function; D, incomplete |
+| H02 | Receptor composition, trafficking or phosphorylation | Subunit-resolved currents, surface abundance, phospho-state and function; E/G indirect |
+| H03 | Astrocytic EAAT2/SLC1A2 | Transport function and extracellular glutamate versus paired behavior; E indirect, abundance not uptake |
+| H04 | Transmitter phenotype | Cell-specific markers, physiology, memory and locomotion; E indirect |
+| H05 | E/I circuit function and interneurons | Inhibitory physiology and domain-specific cognitive trajectory; B/E indirect |
+| H06 | CaMKII, ERK, CREB | Verified pathway activity and post-exposure functional rescue; E/G indirect |
+| H07 | Transcription/epigenetic maintenance | Cell-resolved states, persistence and perturbation; H for adult DXM inference |
+| H08 | Synaptic plasticity | Synaptic structure, LTP/LTD and learning; E indirect |
+| H09 | Recovery versus compensation or measurement artifact | Prospectively measured cognitive change against retest controls, plus independent functional and mechanistic endpoints; B indirect |
+
+**H09 substantive revision, 2026-12-06.** In human ketamine cohorts, unequal change in category fluency with a retested comparator weakens a uniform-practice-only explanation; prose recall and attention did not follow the same pattern. The result is small-sample, nonrandomized, and reflects reduced use rather than verified cessation. Confidence is low that the score change reflects circuit restoration, and there is no direct adult DXM support. Compensation, initial impairment, selective participation and concurrent exposure or affective change remain alternatives. Equal change in well-matched retested groups would weaken a recovery-specific interpretation; greater change on unseen tasks with verified cessation, functional improvement and independent circuit evidence would strengthen it. The current next question addresses mechanism with post-exposure perturbations rather than additional uncontrolled scores. No molecular hypothesis confidence increased.

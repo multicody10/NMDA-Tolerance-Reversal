@@ -12,3 +12,11 @@ Higher-level claims must cite the source and the measured endpoint. These rows a
 | Animal rescue experiment | Pratelli et al., [PMC11427679](https://pmc.ncbi.nlm.nih.gov/articles/PMC11427679/), Fig. 6 | Post-PCP mouse memory and cell-phenotype rescue without locomotor rescue | Human efficacy, long-term clinical safety or DXM specificity |
 
 This targeted audit identified no controlled human intervention for established adult post-DXM cognitive or neurological deficits. No cell-culture or computational result currently fills that gap. Community reports are not clinical evidence. Prevention studies remain separately indexed in the [endpoint audit](../research/2026-12-06-endpoint-audit.md).
+
+## Dataset linkage and comparative human recovery | 2026-12-06
+
+| Dataset ID | Evidence class | Source and relationship | Result and limits |
+| --- | --- | --- | --- |
+| B-KET-UK-2004 | B | Morgan, Monaghan & Curran (Nov 2004), [PMID 15500598](https://pubmed.ncbi.nlm.nih.gov/15500598/), DOI 10.1111/j.1360-0443.2004.00879.x; [Morgan thesis ch. 5](https://discovery.ucl.ac.uk/id/eprint/1445753/1/U593077.pdf#page=145) reuses this cohort | 18 exposed, 10 retested polydrug controls; category exemplar group × time p=.032; attention did not show that interaction. Reduced use not verified cessation; multiple tasks and possible differential practice. |
+| B-KET-HK-TANG | B | Tang et al. (Dec 2019), [PMID 31470241](https://pubmed.ncbi.nlm.nih.gov/31470241/), DOI 10.1016/j.addbeh.2019.106081 (abstract); [Beat Drug Fund 110013 report](https://www.nd.gov.hk/Uploads/Files/110013/110013%20Full%20Report.pdf) provisionally grouped, overlap unconfirmed | 114 article completers; report 165/293 analyzed after 12 weeks, 95 unretested controls. Report Table 7a p3 conflicts with blanket no-difference prose. Memory improved within completers; no differential change estimate. Serum BDNF/NGF nulls do not identify a central mechanism. |
+| B-KET-UK-2010 | B | Morgan, Muetzelfeldt & Curran (Jan 2010), [PMID 19919593](https://pubmed.ncbi.nlm.nih.gov/19919593/), DOI 10.1111/j.1360-0443.2009.02761.x (abstract); [erratum](https://doi.org/10.1111/j.1360-0443.2010.02984.x) not independent | 150 enrolled across five groups, 80% retested; increasing use correlated with poorer spatial working and pattern recognition memory among frequent users. Not a rescue or cessation trial. |
