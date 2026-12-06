@@ -53,3 +53,8 @@
 
 - PubMed/publisher: identifiers 27802908 and 28916251, both DOIs plus correction/retraction, publisher PII with myelinoid/respiration/c-Fos; J-STAGE/society, Elsevier article API and PDF/CDN, OpenAlex, Nagoya and institutional records. No verified full Tran methods after these routes. Indexed 2017 original preview provided Fig. 1 counts. Related AS CNP abstract book P2-G19 is not independent. No relevant correction surfaced in scoped searches.
 - Kept assay endpoints separate instead of imputing timing, ATP flux, equivalence or cohort independence. Identified comparator 30207504 with a possible mitochondrial/behavioral temporal dissociation. Do not repeat the same PDF search without a new lead.
+
+## 2026-12-06 21:15 UTC | PCP behavioral persistence and functional assays
+
+- PubMed and DOI 30207504/10.1177/0269881118795244, OpenAlex, publisher full PDF/EPDF, institution, supplement and correction/retraction terms. Full body unavailable, but journal link to supplementary PDF accessible via indexed publisher download; checked methods, results and S1–S8, including S3/S7/S8 pages. No verified age/groups timeline for the drug intervention or starting deficit from accessible text. No relevant correction surfaced.
+- ClinicalTrials.gov API v2: (phencyclidine OR PCP) AND (withdrawal OR abstinence) AND (clozapine OR glutathione OR mitochondrial), zero returns for this query only. Context leads 27796745 (GPx), 8581295/10989264 (Noda), 10.1017/S146114571100085X (Mouri); do not count shared investigative lineages as independent corroboration.
