@@ -81,7 +81,8 @@ def main():
         for previous_path in previous_paths:
             if previous_path.endswith('.md'):
                 previous = subprocess.check_output(['git', 'show', f'{args.base}:{previous_path}'], cwd=ROOT).decode('utf-8')
-                seen.update(s.strip() for s in re.split(r'(?m)^---\s*    sections = []
+                seen.update(s.strip() for s in re.split(r"(?m)^---\s*$", previous) if s.strip())
+    sections = []
     for path in paths:
         file = (ROOT / path).resolve()
         if not file.is_relative_to(ROOT / "research") or file.suffix != ".md":
@@ -99,29 +100,6 @@ def main():
             subprocess.run(['rsvg-convert', str(ROOT / 'diagrams/recovery.svg'), '-o', str(image)], check=True)
             send('**Research diagrams:** conceptual adaptation, receptor trafficking and illustrative recovery model. Not clinical data.', image)
     print(f'Published {len(sections)} new research sections and {int(args.diagrams)} diagram attachment(s).')
-    return 0
-
-if __name__ == "__main__":
-    try:
-        sys.exit(main())
-    except (ValueError, RuntimeError, OSError, subprocess.SubprocessError) as error:
-        print(f"Publishing failed: {type(error).__name__}", file=sys.stderr)
-        sys.exit(1)
-, previous) if s.strip())
-    sections = []
-    for path in paths:
-        file = (ROOT / path).resolve()
-        if not file.is_relative_to(ROOT / "research") or file.suffix != ".md":
-            raise ValueError("Only Markdown research entries may be published.")
-        sections.extend(chunks(file.read_text(encoding="utf-8")))
-    with tempfile.TemporaryDirectory() as tmp:
-        image = Path(tmp) / "recovery.png"
-        subprocess.run(["rsvg-convert", str(ROOT / "diagrams/recovery.svg"), "-o", str(image)], check=True)
-        for section in sections:
-            send(section)
-            time.sleep(0.6)
-        send("**Research diagrams:** conceptual adaptation, receptor trafficking and illustrative recovery model. Not clinical data.", image)
-    print(f"Published {len(sections)} research sections and one diagram attachment.")
     return 0
 
 if __name__ == "__main__":
