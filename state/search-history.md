@@ -39,3 +39,8 @@
 
 - PubMed and publisher terms: `42070701`, `106790 dextromethorphan mice day BOLD open field`, `adult DXM neuron loss histology withdrawal`, `17573115 age rat positive comparator`, DOI with correction/retraction, and regional/institutional searches. Recovered Cai age and behavioral endpoints from indexed publisher excerpts after direct HTML and article API returned 403. OpenAlex listed no accessible OA copy; precise tissue/imaging timing was not inferred. Verified Carliss abstract and indexed preview. Read the Bates experiment cited for neurotoxicity and checked endpoint scope.
 - New leads not fully audited: Po et al. 25939533 (neurogenesis markers, affect-like behavior), Po et al. 28645861 (four small treatment arms); shared investigative lineage, separate experiments unless shown otherwise. Algieri et al. 41489036 is a distinct direct energy-metabolism lead; keep biochemical target effects separate from durable post-exposure phenotype.
+
+## 2026-12-06 18:15 UTC | Proliferation, label retention and co-treatment
+
+- PubMed and publisher identifiers `25939533`, `28645861`, DOI correction/retraction, `dextromethorphan neurogenesis washout proliferation`; searched HKU and PolyU records, located original PolyU thesis handle 200/9030, read methods and results and directly inspected Figs. 3, 4, 8, 13–15. Exposure and co-treatment chapters have different animals; corresponding abstracts are not replication. No relevant correction or direct independent delayed replication identified in this scoped search.
+- ClinicalTrials.gov API v2 `(dextromethorphan OR DXM) AND (Lycium OR wolfberry) AND (recovery OR abstinence OR withdrawal)`: zero records for this query.

@@ -22,3 +22,6 @@
 
 - Direct off-drug DXM audit delivery verified on main `b5fc3461`: [run 47672219240](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47672219240) logged 3 sections and 0 figures.
 - 2026-12-06 17:15 UTC: Distinct mouse exposure-associated tissue/BOLD evidence and rat classical-lesion null audited, with limits on persistence, attribution and clinical inference. Added H11 and next-question handoff. Verify exact report delivery before new work; no figure.
+
+- DXM tissue injury audit delivery verified on main `e19be14`: [run 47678003919](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47678003919) logged 3 sections and 0 figures.
+- 2026-12-06 18:15 UTC: Thesis-linked DXM neurogenesis and concurrent nutrition arms audited; labeling, day 1–14 overlap, and exact contrasts separated. Verify exact publication receipt before new work. No new figure.
