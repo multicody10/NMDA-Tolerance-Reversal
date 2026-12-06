@@ -1,30 +1,127 @@
 # NMDA Tolerance Reversal
 
-An open research archive on persistent adaptations following repeated dissociative NMDA receptor antagonism, with a focus on restoration of healthy neurological function.
+An open, cumulative research project investigating persistent neuroadaptations following repeated dextromethorphan (DXM), ketamine, phencyclidine (PCP) and related dissociative NMDA receptor antagonist exposure.
 
-**Status:** hypothesis generation; no validated pharmacological reversal method has been established. This project does not provide drug dosing, rechallenge or self-experimentation protocols.
+**Research objective:** Identify the mechanisms underlying persistent tolerance and evaluate published evidence for restoration of healthy neurological function, including pharmacological and nutritional research.
 
-## Research
+**Current status:** Active hypothesis generation and evidence synthesis. No clinically validated pharmacological method for reversing persistent human DXM tolerance has been established.
 
-- [Initial research log and evidence synthesis](research/2026-12-06-initial.md)
-- [Original conceptual diagrams](diagrams/recovery.svg)
-- [Additional research figures and interpretation](research/2026-12-06-diagram-notes.md)
-- [Discord publishing instructions](DISCORD.md)
+## Current findings
 
-![Conceptual recovery model](diagrams/recovery.svg)
+The archived literature suggests that receptor upregulation alone is insufficient to explain all long-lasting adaptations following NMDA antagonist exposure. Several competing mechanisms merit investigation.
 
-## Research priorities
+| Research finding | Experimental context | Interpretation |
+| --- | --- | --- |
+| Altered NMDA receptor expression and trafficking | Animal and cellular studies | Receptor abundance and function may change independently. |
+| Reduced EAAT2/GLT-1 expression | Mice, six months after ketamine cessation ([PMID 22627142](https://pubmed.ncbi.nlm.nih.gov/22627142/)) | Persistent astrocytic and glutamate transport changes warrant investigation. |
+| Reduced synaptic proteins and impaired plasticity | Chronic ketamine animal model ([PMID 32488127](https://pubmed.ncbi.nlm.nih.gov/32488127/)) | Challenges a universal receptor upregulation hypothesis. |
+| Reversible changes in transmitter phenotype | Mouse PCP and methamphetamine models ([PMCID PMC11427679](https://pmc.ncbi.nlm.nih.gov/articles/PMC11427679/)) | Activity-dependent changes in neurotransmitter expression can persist after exposure; experimental reversal improved memory. |
+| Neuroprotective and cognitive effects of candidate agents | Selected preclinical studies | Protection or cognitive improvement does not establish tolerance reversal. |
 
-1. Distinguish metabolic changes from receptor trafficking and persistent circuit changes.
-2. Investigate receptor expression, synaptic localization, inhibitory transmission and metaplasticity.
-3. Assess evidence for natural functional recovery and identify validated biomarkers.
-4. Separate human studies, animal studies, cell studies, anecdotes and hypotheses.
+**Working hypothesis:** Persistent, activity-dependent neuronal and astrocytic remodeling may contribute to long-lasting neuroadaptation. Whether these changes explain persistent loss of DXM response in humans remains unknown. The mechanisms may differ by compound, brain region and exposure history.
 
-New entries belong in `research/`. The Discord workflow publishes new research sections and changed diagrams after a repository secret is configured. Personal medical histories and credentials should not be committed to this public repository.
+## Research figures
 
-## Incremental research policy
+### Transmitter phenotype changes
 
-- Read existing research entries before writing another update. Only publish genuinely new evidence, substantive corrections, or unresolved questions advanced by new sources.
-- Do not restate established homeostasis, previously discussed substances or mechanisms, generic background, or routine limitations unless a new result changes their interpretation.
-- Distinguish new observations from hypotheses and include primary-source references, measured endpoints, and limitations relevant to neurological recovery.
-- If there is no substantive new finding, do not create a Discord update. Archive maintenance does not justify reposting old material.
+![Drug-associated transmitter phenotype changes](diagrams/transmitter-phenotype.svg)
+
+### Intracellular signaling
+
+![Intracellular signaling after chronic ketamine](diagrams/intracellular-signaling.svg)
+
+### Differential research pathway
+
+![Differential research pathway](diagrams/differential-pathway.svg)
+
+The figures are conceptual interpretations of published findings, not original experimental data or validated treatment pathways. See the [figure annotations](research/2026-12-06-diagram-notes.md) and [original conceptual diagrams](diagrams/recovery.svg).
+
+## Autonomous research program
+
+Research is scheduled hourly through an external ChatGPT research task. Each iteration builds on prior work instead of repeating established background. GitHub Actions handles publication, not the research itself.
+
+```mermaid
+flowchart TD
+    A[Read archive and research state] --> B[Select next discriminating question]
+    B --> C[Search and verify primary sources]
+    C --> D[Evaluate competing hypotheses]
+    D --> E[Assess neurological recovery evidence]
+    E --> F[Update hypotheses and next question]
+    F --> G{Substantive new finding?}
+    G -->|Yes| H[Create report and relevant figures]
+    H --> I[Commit to GitHub]
+    I --> J[Publish new content to Discord]
+    G -->|No| K[No public update]
+    J --> A
+    K --> A
+```
+
+Full methodology: [Autonomous research plan](research/2026-12-06-autonomous-research-plan.md).
+
+### Research branches
+
+| Branch | Targets and questions |
+| --- | --- |
+| Transmitter identity | GAD1/GAD67, SLC32A1/VGAT, SLC17A7/VGLUT1 |
+| Astrocytic glutamate transport | SLC1A2/EAAT2 |
+| Intracellular signaling | CAMK2B, ERK1/2, CREB, NF-κB |
+| Receptor regulation | GRIN1, GRIN2A–D, trafficking, AP2, clathrin, PSD-95 |
+| Circuit remodeling | Inhibitory transmission, LTP/LTD, metaplasticity |
+| Persistent transcription | Gene expression and chromatin accessibility |
+| Cellular function | Mitochondrial metabolism and oxidative stress |
+| Drug disposition | DXM/DXO pharmacokinetics and CYP2D6 |
+| Recovery evidence | Published studies of medications, supplements and nutritional interventions for neurological dysfunction |
+
+### Evidence standards
+
+- Prioritize primary research, controlled human studies, longitudinal evidence and reproducible experimental findings.
+- Verify source identifiers, experimental models, intervention timing, actual endpoints, controls and limitations.
+- Distinguish direct evidence from indirect evidence, community observations and untested hypotheses.
+- Prefer post-exposure studies measuring recovery of established dysfunction over prevention-only studies.
+- Actively investigate contradictory evidence and conditions that would falsify competing hypotheses.
+- Do not equate neuroprotection, biomarker correction or cognitive recovery with restored dissociative sensitivity.
+
+Community sources such as Reddit and PsychonautWiki may help identify reported phenomena and literature leads but do not establish causality or treatment efficacy.
+
+## Research archive
+
+| Entry | Focus |
+| --- | --- |
+| [Initial research synthesis](research/2026-12-06-initial.md) | Foundational findings and competing mechanisms |
+| [Substance-specific evidence audit](research/2026-12-06-substance-evidence.md) | Experimental agents, measured endpoints and limitations |
+| [Persistent cellular and circuit changes](research/2026-12-06-persistent-circuit-findings.md) | Astrocytes, synaptic signaling and transmitter identity |
+| [Research figure annotations](research/2026-12-06-diagram-notes.md) | Scientific interpretation of visual artifacts |
+| [Autonomous research plan](research/2026-12-06-autonomous-research-plan.md) | Hourly methodology, reporting and evidence standards |
+
+Browse [all research entries](research/) and [all figures](diagrams/).
+
+### Standard report format
+
+Research question → search strategy → new evidence → molecular mechanism → causal interpretation → competing explanations → recovery implications → evidence quality and limitations → figures when informative → hypothesis update → next question → verified references.
+
+### Repository organization
+
+```text
+research/                 Public research reports
+diagrams/                 Original SVG figures
+state/                    Planned cumulative hypothesis and question register
+scripts/                  Discord publishing utility
+.github/workflows/        Incremental publication workflow
+DISCORD.md                Publishing configuration
+```
+
+## Publication policy
+
+- Read existing research before producing new entries.
+- Publish only substantive discoveries, corrections or new evidence that advances the investigation.
+- Avoid redundant background, previously covered mechanisms and unchanged figures.
+- Keep research sections Discord-compatible and below the message length limit.
+- Publish new or changed SVGs as individual PNG attachments; unchanged diagrams are excluded from automatic posts.
+- If no substantive finding emerges, publish nothing.
+- Keep all public research impersonal. Never include private medical histories, identifying details or credentials.
+
+See [Discord publishing instructions](DISCORD.md) for configuration and explicit replay options.
+
+## Scope and limitations
+
+The project evaluates scientific evidence and hypotheses about persistent neuroadaptation and neurological recovery. It does not establish a human diagnosis or provide dosing, drug rechallenge, self-experimentation protocols or methods for increasing recreational intoxication. Findings from related dissociatives and animal models cannot be assumed to explain human DXM tolerance.
