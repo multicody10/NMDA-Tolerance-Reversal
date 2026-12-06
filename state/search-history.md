@@ -62,3 +62,8 @@
 ## 2026-12-06 22:15 UTC | Task dependence and subgroup statistics
 
 - PubMed 21733237, 17451820, 17344353; OUP indexed main PDF, Fujita metadata, DOI corrections and supplement S5. Downloaded the original scanned MHLW grant pages via download query after publisher PDF denial; confirmed Mouri Figs. 2–5 and the duplicated retention statistics in pp. 774–775. Supplement Fig. S5 not directly secured. Verified Murai protocol and original Figs. 4–5 against archived pp. 153–157. No relevant correction surfaced. Do not infer statistically established recovery differences from the day-three subgroup pattern.
+
+## 2026-12-06 23:15 UTC | Latent learning, slices and GluN1 expression
+
+- PubMed/Europe PMC 17344353, Crossref 10.1124/mol.106.032961/PII S0026895X24044675, ASPET and Elsevier routes, exact title and correction/retraction searches, adjacent 2007 MHLW grant PDFs. Recovered the original split across 200718035A0015 pp.17–20 and 200718035A0016 pp.1–8; read methods, Figs. 2–10 and discussion directly after publisher retrieval failed. No relevant formal correction surfaced; Fig. 7 legend transposes total/phospho panels.
+- Citing leads: 25120077 (next-day recognition after acute pretraining therapy; distinguish ligand and phosphorylation specificity, same investigative lineage), 16150934 (ERK/fear), 21677652 (spine counts), and historical retested human PCP cohort 2026771. The latter is new to the register and higher priority than another phospho assay. No secondary paper was counted as independent confirmation of the original.

@@ -37,3 +37,6 @@
 
 - PCP redox/behavior delivery verified on main 58b7e25: [run 47703152496](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47703152496), job 146251562908, logged 3 sections and 0 figures.
 - 2026-12-06 22:15 UTC: Audited PCP task-dependent phosphorylation and verified the recognition statistic/figure discrepancy. Added acute post-exposure modulation controls, not durable recovery evidence. Verify exact report delivery; no new figure.
+
+- PCP task/strain audit delivery verified on main 49eb817: [run 47709080802](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47709080802), job 146270294808, logged 4 sections and 0 figures.
+- 2026-12-06 23:15 UTC: Recovered the original latent-learning paper and separated task behavior, day-four slices, GluN1 abundance/phosphorylation and pretraining interventions. Next: retested human PCP comparison. No figure; the report does not reproduce the authors' conceptual diagram. Verify exact publication receipt before starting new work.
