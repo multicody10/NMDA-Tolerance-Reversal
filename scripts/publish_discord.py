@@ -1,3 +1,4 @@
+import argparse
 import json
 import os
 import re
@@ -68,7 +69,45 @@ def main():
     parsed = urllib.parse.urlsplit(URL)
     if parsed.scheme != "https" or parsed.netloc != "discord.com" or not re.fullmatch(r"/api/webhooks/\d+/[A-Za-z0-9_-]+", parsed.path):
         raise ValueError("Expected a Discord HTTPS webhook URL.")
-    paths = [Path(arg) for arg in sys.argv[1:]]
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--diagrams', action='store_true')
+    parser.add_argument('--base', help='Prior commit used for exact-section deduplication')
+    parser.add_argument('paths', nargs='*')
+    args = parser.parse_args()
+    paths = [Path(arg) for arg in args.paths]
+    seen = set()
+    if args.base:
+        previous_paths = subprocess.check_output(['git', 'ls-tree', '-r', '--name-only', '-z', args.base, 'research/'], cwd=ROOT).decode().split('\0')
+        for previous_path in previous_paths:
+            if previous_path.endswith('.md'):
+                previous = subprocess.check_output(['git', 'show', f'{args.base}:{previous_path}'], cwd=ROOT).decode('utf-8')
+                seen.update(s.strip() for s in re.split(r'(?m)^---\s*    sections = []
+    for path in paths:
+        file = (ROOT / path).resolve()
+        if not file.is_relative_to(ROOT / "research") or file.suffix != ".md":
+            raise ValueError("Only Markdown research entries may be published.")
+        for section in chunks(file.read_text(encoding='utf-8')):
+            if section not in seen:
+                sections.append(section)
+                seen.add(section)
+    for section in sections:
+        send(section)
+        time.sleep(0.6)
+    if args.diagrams:
+        with tempfile.TemporaryDirectory() as tmp:
+            image = Path(tmp) / 'recovery.png'
+            subprocess.run(['rsvg-convert', str(ROOT / 'diagrams/recovery.svg'), '-o', str(image)], check=True)
+            send('**Research diagrams:** conceptual adaptation, receptor trafficking and illustrative recovery model. Not clinical data.', image)
+    print(f'Published {len(sections)} new research sections and {int(args.diagrams)} diagram attachment(s).')
+    return 0
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except (ValueError, RuntimeError, OSError, subprocess.SubprocessError) as error:
+        print(f"Publishing failed: {type(error).__name__}", file=sys.stderr)
+        sys.exit(1)
+, previous) if s.strip())
     sections = []
     for path in paths:
         file = (ROOT / path).resolve()
