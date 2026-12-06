@@ -28,7 +28,7 @@ def send(content, image=None):
                     + data + b"\r\n")
         body = part('Content-Disposition: form-data; name="payload_json"\r\nContent-Type: application/json',
                     json.dumps(payload, ensure_ascii=False).encode())
-        body += part('Content-Disposition: form-data; name="files[0]"; filename="recovery.png"\r\nContent-Type: image/png',
+        body += part('Content-Disposition: form-data; name="files[0]"; filename="' + image.name + '"\r\nContent-Type: image/png',
                      image.read_bytes())
         body += f"--{boundary}--\r\n".encode()
         content_type = f"multipart/form-data; boundary={boundary}"
@@ -91,15 +91,27 @@ def main():
             if section not in seen:
                 sections.append(section)
                 seen.add(section)
+    diagrams = []
+    if args.diagrams:
+        if args.base:
+            changed = subprocess.check_output(
+                ['git', 'diff', '--name-only', '-z', '--diff-filter=ACMR', args.base, 'HEAD', '--', 'diagrams/'],
+                cwd=ROOT).decode().split('\0')
+            diagrams = [ROOT / name for name in changed if name.endswith('.svg')]
+        else:
+            diagrams = sorted((ROOT / 'diagrams').glob('*.svg'))
     for section in sections:
         send(section)
         time.sleep(0.6)
-    if args.diagrams:
+    if diagrams:
         with tempfile.TemporaryDirectory() as tmp:
-            image = Path(tmp) / 'recovery.png'
-            subprocess.run(['rsvg-convert', str(ROOT / 'diagrams/recovery.svg'), '-o', str(image)], check=True)
-            send('**Research diagrams:** conceptual adaptation, receptor trafficking and illustrative recovery model. Not clinical data.', image)
-    print(f'Published {len(sections)} new research sections and {int(args.diagrams)} diagram attachment(s).')
+            for diagram in diagrams:
+                image = Path(tmp) / (diagram.stem + '.png')
+                subprocess.run(['rsvg-convert', str(diagram), '-o', str(image)], check=True)
+                title = diagram.stem.replace('-', ' ').title()
+                send(f'**Research figure: {title}** — conceptual illustration; not clinical data.', image)
+                time.sleep(0.6)
+    print(f'Published {len(sections)} new research sections and {len(diagrams)} diagram attachment(s).')
     return 0
 
 if __name__ == "__main__":

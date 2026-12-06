@@ -8,7 +8,7 @@ on:
         type: string
         required: false
       include_diagrams:
-        description: 'Explicitly resend the diagram'
+        description: 'Explicitly resend all diagrams'
         type: boolean
         default: false
   push:
@@ -48,7 +48,7 @@ jobs:
           if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
             [[ "$INCLUDE_DIAGRAMS" != "true" ]] || diagrams=true
           elif [[ -n "$BEFORE_SHA" && ! "$BEFORE_SHA" =~ ^0+$ ]]; then
-            git diff --quiet "$BEFORE_SHA" HEAD -- diagrams/recovery.svg || diagrams=true
+            if [[ -n "$(git diff --name-only --diff-filter=ACMR "$BEFORE_SHA" HEAD -- 'diagrams/*.svg')" ]]; then diagrams=true; fi
           fi
           echo "diagrams=$diagrams" >> "$GITHUB_OUTPUT"
       - name: Install diagram renderer

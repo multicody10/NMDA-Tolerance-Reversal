@@ -7,7 +7,8 @@ An open research archive on persistent adaptations following repeated dissociati
 ## Research
 
 - [Initial research log and evidence synthesis](research/2026-12-06-initial.md)
-- [Conceptual diagrams](diagrams/recovery.svg)
+- [Original conceptual diagrams](diagrams/recovery.svg)
+- [Additional research figures and interpretation](research/2026-12-06-diagram-notes.md)
 - [Discord publishing instructions](DISCORD.md)
 
 ![Conceptual recovery model](diagrams/recovery.svg)

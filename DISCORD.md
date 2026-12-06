@@ -1,15 +1,15 @@
 # Discord publishing
 
-Research entries are written in Discord-compatible Markdown under `research/`. Separate messages with a line containing `---`. The publisher sends new sections in order and attaches a PNG only when the diagram changes or is explicitly requested.
+Research entries are written in Discord-compatible Markdown under `research/`. Separate messages with a line containing `---`. The publisher sends new sections in order and attaches one PNG for each newly added or changed SVG; unchanged figures are skipped on pushes.
 
 ## One-time setup
 
 1. Regenerate the Discord webhook token if it has been shared outside your private environment.
 2. Open the repository's **Settings → Secrets and variables → Actions**.
 3. Select **New repository secret**, name it `DISCORD_WEBHOOK_URL`, and paste the full webhook URL as its value.
-4. Open **Actions → Publish research to Discord → Run workflow** only for an explicit replay. Supply the desired research file (for example `research/2026-12-06-initial.md`) or select the diagram checkbox. Leaving both blank sends nothing.
+4. Open **Actions → Publish research to Discord → Run workflow** only for an explicit replay. Supply the desired research file (for example `research/2026-12-06-initial.md`) or select the diagram checkbox to explicitly replay all figures. Leaving both blank sends nothing.
 
-The workflow runs when research entries or diagrams change on the default branch. Push runs suppress exact sections already present at the previous commit and send diagrams only when changed. Manual runs require explicit replay inputs. Rerunning an old push or manually replaying a file can duplicate messages. Semantic overlap must be prevented during research authoring; exact text comparison cannot detect paraphrases.
+The workflow runs when research entries or diagrams change on the default branch. Push runs suppress exact sections already present at the previous commit and send only added or changed SVGs. Manual runs require explicit replay inputs. Rerunning an old push or manually replaying a file can duplicate messages. Semantic overlap must be prevented during research authoring; exact text comparison cannot detect paraphrases.
 
 The webhook is never committed to source control. Keep public research entries free of private medical histories and other identifying details. The workflow does not autonomously conduct research; it publishes research that has been committed.
 
