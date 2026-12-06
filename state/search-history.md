@@ -44,3 +44,7 @@
 
 - PubMed and publisher identifiers `25939533`, `28645861`, DOI correction/retraction, `dextromethorphan neurogenesis washout proliferation`; searched HKU and PolyU records, located original PolyU thesis handle 200/9030, read methods and results and directly inspected Figs. 3, 4, 8, 13–15. Exposure and co-treatment chapters have different animals; corresponding abstracts are not replication. No relevant correction or direct independent delayed replication identified in this scoped search.
 - ClinicalTrials.gov API v2 `(dextromethorphan OR DXM) AND (Lycium OR wolfberry) AND (recovery OR abstinence OR withdrawal)`: zero records for this query.
+
+## 2026-12-06 19:15 UTC | ATP hydrolysis versus synthesis
+
+- PubMed/DOI and institutional repositories: `41489036`, `10.1002/biof.70076 correction retraction`, `dextromethorphan chronic withdrawal mitochondrial respiration ATP brain`, `42070701 ATP BOLD`, `27802908 mitochondria myelinoid timing`. Verified Algieri full University of Bologna copy including sections 2.2–2.6, Results 3.4 and Fig. 4. Reviewed Cai preview and Tran PubMed and publisher abstract; Tran full download blocked on this path, seek alternate authorized source. No matching correction or validated off-clearance ATP/functional study was identified in this targeted search.

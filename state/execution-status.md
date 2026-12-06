@@ -25,3 +25,6 @@
 
 - DXM tissue injury audit delivery verified on main `e19be14`: [run 47678003919](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47678003919) logged 3 sections and 0 figures.
 - 2026-12-06 18:15 UTC: Thesis-linked DXM neurogenesis and concurrent nutrition arms audited; labeling, day 1–14 overlap, and exact contrasts separated. Verify exact publication receipt before new work. No new figure.
+
+- Neurogenesis and co-treatment audit delivery verified on main `797b243`: [run 47684766927](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47684766927) logged 3 sections and 0 figures.
+- 2026-12-06 19:15 UTC: ATPase assay audit complete; H12 separates hydrolysis, respiratory proxies and unproven neural persistence. No figure. Verify exact publication receipt before further work.
