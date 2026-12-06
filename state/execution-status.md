@@ -28,3 +28,6 @@
 
 - Neurogenesis and co-treatment audit delivery verified on main `797b243`: [run 47684766927](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47684766927) logged 3 sections and 0 figures.
 - 2026-12-06 19:15 UTC: ATPase assay audit complete; H12 separates hydrolysis, respiratory proxies and unproven neural persistence. No figure. Verify exact publication receipt before further work.
+
+- ATPase assay delivery verified on main 1092373: [run 47690872827](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47690872827), job 146212807445, logged 3 sections and 0 figures.
+- 2026-12-06 20:15 UTC: Audited 2016 hippocampal and 2017 acute DXM data with limited full-text access. Added the seizure-associated alternative without inferring cohort equivalence, measured ATP flux, persistence or delayed rescue. Verify exact report delivery; no new figure.

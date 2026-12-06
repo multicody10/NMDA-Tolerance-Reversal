@@ -48,3 +48,8 @@
 ## 2026-12-06 19:15 UTC | ATP hydrolysis versus synthesis
 
 - PubMed/DOI and institutional repositories: `41489036`, `10.1002/biof.70076 correction retraction`, `dextromethorphan chronic withdrawal mitochondrial respiration ATP brain`, `42070701 ATP BOLD`, `27802908 mitochondria myelinoid timing`. Verified Algieri full University of Bologna copy including sections 2.2–2.6, Results 3.4 and Fig. 4. Reviewed Cai preview and Tran PubMed and publisher abstract; Tran full download blocked on this path, seek alternate authorized source. No matching correction or validated off-clearance ATP/functional study was identified in this targeted search.
+
+## 2026-12-06 20:15 UTC | Acute convulsive comparator and endpoint specificity
+
+- PubMed/publisher: identifiers 27802908 and 28916251, both DOIs plus correction/retraction, publisher PII with myelinoid/respiration/c-Fos; J-STAGE/society, Elsevier article API and PDF/CDN, OpenAlex, Nagoya and institutional records. No verified full Tran methods after these routes. Indexed 2017 original preview provided Fig. 1 counts. Related AS CNP abstract book P2-G19 is not independent. No relevant correction surfaced in scoped searches.
+- Kept assay endpoints separate instead of imputing timing, ATP flux, equivalence or cohort independence. Identified comparator 30207504 with a possible mitochondrial/behavioral temporal dissociation. Do not repeat the same PDF search without a new lead.
