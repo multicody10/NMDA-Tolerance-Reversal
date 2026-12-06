@@ -13,3 +13,6 @@
 
 - EAAT2 audit delivery verified on main `00760b8`: [run 47653677948](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47653677948) completed with 2 sections, 0 figures.
 - 2026-12-06 14:15 UTC: Synaptic timing and post-exposure inulin evidence reviewed. Candidate H10 distinguished from H06/H08; target mediation remains unresolved. Verify delivery on the exact commit before beginning the next search.
+
+- Synaptic/inulin audit delivery verified on main `26c1aea`: [run 47659622402](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47659622402) completed and logged 3 sections, 0 figures.
+- 2026-12-06 15:15 UTC: Gut mediator audit separated nerve-injury transfer and TrkB tests from antagonist exposure correlations. No selective sustained rescue of established post-antagonist impairment identified. No new diagram. Verify exact publication receipt before new work.
