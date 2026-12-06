@@ -18,3 +18,9 @@
 - PubMed/PMC-indexed and publisher discovery: `22627142 ketamine GLT1 six months astrocyte`, `ketamine chronic cessation EAAT2 GLT1 astrocyte uptake rescue after withdrawal`, `26442907 replication post exposure cognitive behavior`, `juvenile ketamine delayed emergence Featherstone`; inspected original Methods/Results for Dodman and publisher excerpts for Featherstone, and the Nagy developmental comparison.
 - ClinicalTrials.gov API v2 `ceftriaxone AND ketamine AND (abstinence OR dependence OR cognitive recovery)` returned zero records. This is a query-specific null, not a comprehensive registry review.
 - Adult chronic stress studies where ketamine is the intervention, acute challenge studies, and ethanol withdrawal work do not establish post-antagonist recovery. No adult antagonist post-exposure rescue demonstrating clearance plus restored cognition identified in this check.
+
+## 2026-12-06 14:15 UTC | Timing of synaptic and behavioral evidence
+
+- PubMed-indexed and publisher discovery: `32488127 28 days withdrawal behavior CaMKII overexpression`, `chronic ketamine cessation established deficit synaptic LTP rescue`, `ketamine inulin 1765079`, `Guo inulin MK-801 timing`, `Riggs 01685-0`, and DOI with correction/retraction terms. Read Luo abstract/preview and original captions reproduced with the article, and full journal text for Riggs and Xu plus publisher materials for Guo.
+- ClinicalTrials.gov API v2 `inulin AND (ketamine OR dextromethorphan) AND (abstinence OR dependence OR cognition)`: 0 returned records, scoped query only.
+- Result: before-exposure CaMKIIβ perturbation; later LTP is a separate endpoint from early maze behavior. Post-exposure inulin added an adult behavioral contrast but not confirmed pre-treatment impairment, selective mediation, LTP or durability. Next search targets genuinely discriminating mediator experiments rather than repeating these same descriptive endpoints.

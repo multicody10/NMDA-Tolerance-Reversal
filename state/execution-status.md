@@ -10,3 +10,6 @@
 
 - Ketamine retest audit delivery verified on main `3826408`: [run 47652467278](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47652467278) completed and logged 3 sections, 0 figures.
 - 2026-12-06 13:15 UTC: post-exposure EAAT2 audit complete; revised H03 and identified the missing adult synaptic physiology/behavior linkage. Check exact publisher receipt before starting the next iteration. No figure added.
+
+- EAAT2 audit delivery verified on main `00760b8`: [run 47653677948](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47653677948) completed with 2 sections, 0 figures.
+- 2026-12-06 14:15 UTC: Synaptic timing and post-exposure inulin evidence reviewed. Candidate H10 distinguished from H06/H08; target mediation remains unresolved. Verify delivery on the exact commit before beginning the next search.
