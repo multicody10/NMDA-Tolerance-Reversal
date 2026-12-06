@@ -19,4 +19,11 @@ An open research archive on persistent adaptations following repeated dissociati
 3. Assess evidence for natural functional recovery and identify validated biomarkers.
 4. Separate human studies, animal studies, cell studies, anecdotes and hypotheses.
 
-New entries belong in `research/`. The optional Discord workflow publishes new or changed research entries and the diagram attachment after a repository secret is configured. Personal medical histories and credentials should not be committed to this public repository.
+New entries belong in `research/`. The Discord workflow publishes new research sections and changed diagrams after a repository secret is configured. Personal medical histories and credentials should not be committed to this public repository.
+
+## Incremental research policy
+
+- Read existing research entries before writing another update. Only publish genuinely new evidence, substantive corrections, or unresolved questions advanced by new sources.
+- Do not restate established homeostasis, previously discussed substances or mechanisms, generic background, or routine limitations unless a new result changes their interpretation.
+- Distinguish new observations from hypotheses and include primary-source references, measured endpoints, and limitations relevant to neurological recovery.
+- If there is no substantive new finding, do not create a Discord update. Archive maintenance does not justify reposting old material.
