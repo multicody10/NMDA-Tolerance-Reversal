@@ -1,0 +1,40 @@
+name: Publish research to Discord
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'research/**'
+      - 'diagrams/**'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: discord-research-publisher
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install diagram renderer
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends librsvg2-bin
+      - name: Publish research and diagrams
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          BEFORE_SHA: ${{ github.event.before }}
+          EVENT_NAME: ${{ github.event_name }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "$EVENT_NAME" == "workflow_dispatch" || -z "$BEFORE_SHA" || "$BEFORE_SHA" =~ ^0+$ ]]; then
+            mapfile -d '' -t files < <(find research -type f -name '*.md' -print0 | sort -z)
+          else
+            mapfile -d '' -t files < <(git diff --name-only -z --diff-filter=ACMR "$BEFORE_SHA" HEAD -- 'research/*.md')
+          fi
+          python3 scripts/publish_discord.py "${files[@]}"
