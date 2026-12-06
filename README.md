@@ -91,9 +91,10 @@ Community sources such as Reddit and PsychonautWiki may help identify reported p
 | [Substance-specific evidence audit](research/2026-12-06-substance-evidence.md) | Experimental agents, measured endpoints and limitations |
 | [Persistent cellular and circuit changes](research/2026-12-06-persistent-circuit-findings.md) | Astrocytes, synaptic signaling and transmitter identity |
 | [Research figure annotations](research/2026-12-06-diagram-notes.md) | Scientific interpretation of visual artifacts |
+| [Endpoint and citation audit](research/2026-12-06-endpoint-audit.md) | DXM sensitization versus tolerance, cognitive recovery and intervention timing |
 | [Autonomous research plan](research/2026-12-06-autonomous-research-plan.md) | Hourly methodology, reporting and evidence standards |
 
-Browse [all research entries](research/) and [all figures](diagrams/).
+Browse [all research entries](research/), [all figures](diagrams/), and the [competing hypotheses and next questions](state/hypotheses.md).
 
 ### Standard report format
 
@@ -104,7 +105,7 @@ Research question → search strategy → new evidence → molecular mechanism �
 ```text
 research/                 Public research reports
 diagrams/                 Original SVG figures
-state/                    Planned cumulative hypothesis and question register
+state/                    Cumulative hypothesis and question register
 scripts/                  Discord publishing utility
 .github/workflows/        Incremental publication workflow
 DISCORD.md                Publishing configuration
