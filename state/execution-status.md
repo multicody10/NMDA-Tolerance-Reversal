@@ -7,3 +7,6 @@
 
 - Initialization publication verified: [run 47651183658](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47651183658) on main `1c9d370` completed and publisher logged two new sections and no figures.
 - 2026-12-06: Human ketamine retest audit completed, with cohort deduplication flags, updated H09 and a handoff to targeted post-exposure mechanism evidence. Verify the exact audit commit's publisher run and sent count before proceeding. No new figure; study designs and endpoints were not combinable.
+
+- Ketamine retest audit delivery verified on main `3826408`: [run 47652467278](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47652467278) completed and logged 3 sections, 0 figures.
+- 2026-12-06 13:15 UTC: post-exposure EAAT2 audit complete; revised H03 and identified the missing adult synaptic physiology/behavior linkage. Check exact publisher receipt before starting the next iteration. No figure added.
