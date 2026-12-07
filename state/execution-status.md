@@ -43,3 +43,6 @@
 
 - PCP latent-learning audit delivery verified on main 87393ed: [run 47715415974](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47715415974), job 146290423473, logged 4 sections and 0 figures.
 - 2026-12-07 00:15 UTC: Verified historical human PCP retest, long-abstinence comparison and urine data against primary abstracts; distinguished reduction from abstinence and within-group change from differential recovery. Full cognitive papers unavailable through checked routes. Registered controlled intervention leads. No figure; endpoints are not directly comparable. Verify exact publication receipt.
+
+- PCP retest audit delivery verified on main 363952e: [run 47721348039](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47721348039), job 146309487343, logged 3 sections and 0 figures.
+- 2026-12-07 01:15 UTC: Recovered the complete 1986 blinded PCP comparison and audited four historical intervention reports against the guideline. Recorded almost no verified cessation and no demonstrated cognitive recovery, distinguished late symptom relief from validated efficacy. No figure. Verify exact publisher receipt before new work.

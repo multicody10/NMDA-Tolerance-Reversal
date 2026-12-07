@@ -1,0 +1,29 @@
+# Human PCP withdrawal trials did not establish cognitive recovery | 2026-12-07
+
+**Question.** Did a controlled intervention restore objectively measured cognition after PCP cessation? The preceding retest audit could not separate abstinence, retesting and cognitive change. These five intervention reports could close that gap only if they measured established deficits before treatment and tracked recovery.
+
+**Search.** Traced five [BAP guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC13222391/) references through PubMed, Europe PMC, DOI and publisher previews, NIDA and library archives, and a targeted ClinicalTrials.gov search. Recovered Tennant et al.'s 1986 original from an archived scan. Three Giannini reports were assessable from primary abstracts; the 1981 report from indexed metadata and a contemporaneous NIDA summary. No relevant correction surfaced in the targeted searches. No trial registered for the specific PCP-and-drug query was found; the historical studies predate routine registration.
+
+---
+## What the full placebo comparison actually tested
+
+Tennant, Tarver, Pumphrey and Seecof, *Double-blind comparison of desipramine and placebo for treatment of phencyclidine or amphetamine dependence*, NIDA Monograph 67 (1986), pp. 310–317, [PMID 3092084](https://pubmed.ncbi.nlm.nih.gov/3092084/), [original scan](https://archive.org/download/bweiner_hazeldenbettyford_67/67.pdf#page=326).
+
+Four adult PCP pairs (one active and one placebo per pair) entered with positive urine; a separate two-pair amphetamine arm was not pooled. At visits the investigators measured urine, retention, self-reports and scored withdrawal symptoms. Difficulty concentrating and mental confusion were symptom items, not standardized performance tests. Three pairs showed no significant difference in mean withdrawal scores. One desipramine participant stayed 27 days and was the only PCP participant whose urine converted to negative. The other seven stayed 2–5 days (Table 1), and the authors report continued use in all but one. Retention and limited cessation make it impossible to estimate recovery after abstinence. Dry mouth and other symptoms were reported in both arms without a consistent pattern; this small, truncated study cannot establish safety. The separate amphetamine retention and urine observations do not support a PCP effect.
+
+---
+## Positive symptom reports are not evidence of restored cognition
+
+- **Buspirone:** Giannini, Loiselle, Graham and Folts, Nov–Dec 1993, [PMID 8308936](https://pubmed.ncbi.nlm.nih.gov/8308936/), [DOI 10.1016/0740-5472(93)90055-7](https://doi.org/10.1016/0740-5472(93)90055-7). Of 24 PCP participants, half received placebo. The abstract reports significant improvement at day 30, not the earlier cocaine-group result in the same paper. The PCP scale, effect magnitude, verified cessation, cognitive tests and off-treatment persistence cannot be confirmed from the abstract.
+- **Desipramine and depressive symptoms:** Giannini, Malone, Giannini, Price and Loiselle, Mar 1986, [PMID 3514688](https://pubmed.ncbi.nlm.nih.gov/3514688/), DOI 10.1002/j.1552-4604.1986.tb02936.x. The abstract describes an open field comparison with an active placebo in separate cocaine and PCP populations and reports less depression after 20–40 days. It does not establish randomization or a cognitive outcome.
+- **Desipramine and combined use:** Giannini, Loiselle and Giannini, 1987, [PMID 3441016](https://pubmed.ncbi.nlm.nih.gov/3441016/), DOI 10.3109/15563658708992652. A 45-day double-blind comparison of 20 men using cocaine plus PCP reported improved withdrawal symptoms versus placebo. The contrast cannot isolate a PCP effect.
+- **Early open comparison:** Tennant, Rawson and McCann, Jun 1981, [PMID 7246821](https://pubmed.ncbi.nlm.nih.gov/7246821/), DOI 10.1176/ajp.138.6.845. The [1986 NIDA summary](https://www.govinfo.gov/content/pkg/GOVPUB-HE20-PURL-gpo118266/pdf/GOVPUB-HE20-PURL-gpo118266.pdf#page=238) describes symptom relief and 15/18 treated participants becoming drug-free at short follow-up, but none of the eight untreated participants returned. Informative loss to follow-up prevents an interpretable treatment contrast. The journal full text was unavailable.
+
+---
+## What this changes
+
+The guideline addresses broad withdrawal management. It should not be read as evidence that every symptom contrast was null: its cited buspirone abstract reports a late effect on an unspecified outcome, and another report concerns depression. Those findings also do not establish broad clinical efficacy. The buspirone amount in the guideline differs from that in the trial abstract; no protocol is inferred from it. No additional trial-level adverse-event estimate or off-treatment functional benefit could be verified.
+
+Desipramine's [norepinephrine reuptake action](https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dc1601be-e16a-411f-b9b8-01c51abb2441) and buspirone's [5-HT1A affinity](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3246dd4d-f787-2f62-e063-6294a90a9cd2) do not establish monoamine depletion, normalize NMDA signaling, or show that mood changes reflect circuit repair. Symptom relief, reduced use, retention, expectancy and time since last exposure are competing explanations or distinct outcomes, not proofs of recovery. None of the verified material demonstrates durable improvement of an established objective cognitive deficit after cessation. This is a gap in measurement, not a null efficacy result for cognition and not evidence about DXM treatment.
+
+**Hypotheses and next question.** H09 retains separate mood, cognition and functional trajectories; H01 still needs an exposure timeline independent of performance. No adult DXM molecular mechanism gains support. Next audit the postmortem human PCP/sigma binding study, [PMID 1851014](https://pubmed.ncbi.nlm.nih.gov/1851014/), for what receptor measurements can actually constrain.
