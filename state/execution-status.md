@@ -58,3 +58,6 @@
 
 - DXM bromide case audit delivery verified on main ec7e681: [run 47748466724](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47748466724), job 146395588686, logged 4 new sections and 0 diagrams.
 - 2026-12-07 05:15 UTC: Controlled human bromide-only studies audited with both original RIVM reports; identified likely overlapping publication and measured the distinction between EEG follow-up and blood sampling. No new figure. Verify exact publication receipt before the adult phenotype synthesis.
+
+- Controlled bromide EEG audit delivery verified on main 03ab2ad: [run 47754987124](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47754987124), job 146416183129, logged 4 new sections and 0 diagrams.
+- 2026-12-07 06:15 UTC: direct adult phenotype synthesis complete, including original Wolfe/Caravati acute case and Miller abstract. Defined qualifying endpoint and missing evidence links, no figure. Verify exact delivery before next cohort audit.
