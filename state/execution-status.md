@@ -40,3 +40,6 @@
 
 - PCP task/strain audit delivery verified on main 49eb817: [run 47709080802](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47709080802), job 146270294808, logged 4 sections and 0 figures.
 - 2026-12-06 23:15 UTC: Recovered the original latent-learning paper and separated task behavior, day-four slices, GluN1 abundance/phosphorylation and pretraining interventions. Next: retested human PCP comparison. No figure; the report does not reproduce the authors' conceptual diagram. Verify exact publication receipt before starting new work.
+
+- PCP latent-learning audit delivery verified on main 87393ed: [run 47715415974](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47715415974), job 146290423473, logged 4 sections and 0 figures.
+- 2026-12-07 00:15 UTC: Verified historical human PCP retest, long-abstinence comparison and urine data against primary abstracts; distinguished reduction from abstinence and within-group change from differential recovery. Full cognitive papers unavailable through checked routes. Registered controlled intervention leads. No figure; endpoints are not directly comparable. Verify exact publication receipt.
