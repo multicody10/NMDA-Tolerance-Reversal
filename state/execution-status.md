@@ -52,3 +52,6 @@
 
 - PCP binding/function audit delivery verified on main 9041487: [run 47735151286](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47735151286), job 146353347840, logged 3 new sections and 0 diagrams.
 - 2026-12-07 03:15 UTC: DXM clinical cessation cases audited; distinguish episodic psychosis remission, inpatient autonomic normalization with targeted urine testing, and relapse. No serial objective cognitive trajectory; handoff to measured bromide/formulation toxicity. No figure. Verify exact report delivery before new work.
+
+- DXM clinical cessation audit delivery verified on main c58ffba: [run 47740913798](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47740913798), job 146371639454, logged 3 new sections and 0 diagrams.
+- 2026-12-07 04:15 UTC: Reviewed original mixed-formulation bromide toxicity time course and independent case/comparative evidence. Apparent chloride and clinical recovery diverged; no causal adult DXM cognition estimate. No figure. Verify exact publication receipt before proceeding.
