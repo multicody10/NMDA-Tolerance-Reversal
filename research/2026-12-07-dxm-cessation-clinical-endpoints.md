@@ -1,0 +1,25 @@
+# After DXM stops: which symptoms actually resolve? | 2026-12-07
+
+**Question and rationale.** Can adult human reports separate reversible acute symptoms from persistent neurological dysfunction after repeated dextromethorphan (DXM) exposure? A report of symptom resolution or a negative urine test is not a cognitive recovery measurement.
+
+**Search.** Targeted PubMed/PMC and publisher searches for DXM cessation, psychosis, chromatographic testing, withdrawal and cognitive follow-up. Checked original reports, including the publisher-indexed letter and its issue scan, and compared the existing cognitive and relapse cases. This is a targeted case audit, not a systematic review.
+
+**Psychosis after episodic exposure.** Price & Lebel, *Dextromethorphan-Induced Psychosis* (Feb 2000, [PMID 10671422](https://pubmed.ncbi.nlm.nih.gov/10671422/); [DOI 10.1176/appi.ajp.157.2.304](https://doi.org/10.1176/appi.ajp.157.2.304)). At age 18, the patient presented after several days of cough syrup use; psychosis remitted within four days without antipsychotic treatment. Two later admissions over the next two months involved reported renewed use and symptom resolution after stopping. No recurrence was reported during subsequent outpatient abstinence, but the letter does not specify its duration or verify it with targeted assays. It does not document prolonged continuous exposure, full formulation ingredients, or serial objective cognitive testing. Reported cannabis use and psychiatric vulnerability complicate attribution. This is class D evidence of symptom resolution in one person, not evidence of persistent adult neuroadaptation.
+
+---
+
+## Direct urine testing strengthens exposure attribution, not recovery inference
+
+**Autonomic signs after chronic use.** Mutschler, Koopmann, Grosshans, Hermann, Mann & Kiefer, *Dextromethorphan Withdrawal and Dependence Syndrome* (Jul 2010, [PMID 20737060](https://pubmed.ncbi.nlm.nih.gov/20737060/); [PMC2925345](https://pmc.ncbi.nlm.nih.gov/articles/PMC2925345/); DOI 10.3238/arztebl.2010.0537). After six reported years of tablet use, multidimensional urine gas chromatography detected DXM on admission; three subsequent inpatient tests were negative. No concentration series, exact follow-up sampling days or last ingestion time is reported. Serial CIWA observation recorded a peak score of 8 during the first two hospital days. Elevated blood pressure, tachycardia and sweating on day one normalized on day two without medication for those signs.
+
+Mild inattention, slowed responses and slight finger-to-nose ataxia were noted on admission. The report did not quantify their trajectory with repeated testing or report a post-discharge cognitive assessment. The patient completed a behavioral detoxification program and was discharged in good general condition on day 21. Past alcohol dependence was reported to be in longstanding remission; routine ward care, change of environment and resolution of acute effects were not controlled. Class D supports a short clinical course for the measured autonomic signs, not a DXM-specific validated CIWA threshold, a causal effect of behavioral therapy, or documented sustained neurological restoration.
+
+---
+
+## Follow-up can measure substance use without measuring function
+
+**Treated comparison case.** Desai, Aldea, Daneels, Soliman, Braksmajer & Kopes-Kerr, *Chronic Addiction to Dextromethorphan Cough Syrup: A Case Report* (May–Jun 2006, [PMID 16672686](https://pubmed.ncbi.nlm.nih.gov/16672686/); [DOI 10.3122/jabfm.19.3.320](https://doi.org/10.3122/jabfm.19.3.320)). After years of DXM/guaifenesin syrup use, the patient reported a three-day interval since last use and presented with tremor and other symptoms. The urine PCP screen was described as a false positive, not a quantitative DXM assay. Chlordiazepoxide and counseling were used during care; five months without relapse were reported. There was no comparator, standardized cognitive endpoint, serial exposure verification or documented off-treatment functional effect. Symptomatic benefit cannot be isolated from supportive care or natural resolution, nor can adverse-event rates be estimated.
+
+**Synthesis.** In [Hinsberger](2026-12-06-adult-dxm-follow-up.md), the 12-month retest interval is not continuous abstinence. In [Xu](https://pubmed.ncbi.nlm.nih.gov/33225556/), relapse was the outcome. Together these reports separate short-term autonomic and psychotic improvement from largely unmeasured durable cognition. They do not make persistent dysfunction inevitable or establish a treatment for it.
+
+**Hypotheses and next question.** H09 now distinguishes three trajectories: acute signs, relapse, and objective function; these do not update the molecular hypotheses. For H01, direct urine DXM is stronger exposure evidence than a proxy, not a CNS clearance curve. Next, test whether directly measured bromide and serial clinical outcomes identify a separate formulation-related toxicity that could otherwise be mistaken for persistent DXM neuroadaptation.

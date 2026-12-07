@@ -49,3 +49,6 @@
 
 - PCP intervention audit delivery verified on main 3e80d67: [run 47728519756](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47728519756), job 146332257043, logged 4 sections and 0 figures.
 - 2026-12-07 02:15 UTC: Audited the human postmortem binding abstract and scoped the divergent rodent results by timing, ligand and tissue preparation. Human full text unavailable via checked routes; no inference about equivalence, function, cessation duration or adult DXM. Return to direct adult cases. No figure. Verify exact publisher receipt.
+
+- PCP binding/function audit delivery verified on main 9041487: [run 47735151286](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47735151286), job 146353347840, logged 3 new sections and 0 diagrams.
+- 2026-12-07 03:15 UTC: DXM clinical cessation cases audited; distinguish episodic psychosis remission, inpatient autonomic normalization with targeted urine testing, and relapse. No serial objective cognitive trajectory; handoff to measured bromide/formulation toxicity. No figure. Verify exact report delivery before new work.
