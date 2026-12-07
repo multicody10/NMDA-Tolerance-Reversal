@@ -55,3 +55,6 @@
 
 - DXM clinical cessation audit delivery verified on main c58ffba: [run 47740913798](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47740913798), job 146371639454, logged 3 new sections and 0 diagrams.
 - 2026-12-07 04:15 UTC: Reviewed original mixed-formulation bromide toxicity time course and independent case/comparative evidence. Apparent chloride and clinical recovery diverged; no causal adult DXM cognition estimate. No figure. Verify exact publication receipt before proceeding.
+
+- DXM bromide case audit delivery verified on main ec7e681: [run 47748466724](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47748466724), job 146395588686, logged 4 new sections and 0 diagrams.
+- 2026-12-07 05:15 UTC: Controlled human bromide-only studies audited with both original RIVM reports; identified likely overlapping publication and measured the distinction between EEG follow-up and blood sampling. No new figure. Verify exact publication receipt before the adult phenotype synthesis.
