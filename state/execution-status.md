@@ -61,3 +61,6 @@
 
 - Controlled bromide EEG audit delivery verified on main 03ab2ad: [run 47754987124](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47754987124), job 146416183129, logged 4 new sections and 0 diagrams.
 - 2026-12-07 06:15 UTC: direct adult phenotype synthesis complete, including original Wolfe/Caravati acute case and Miller abstract. Defined qualifying endpoint and missing evidence links, no figure. Verify exact delivery before next cohort audit.
+
+- Adult DXM phenotype synthesis delivery verified on main 7e97628: [run 47763151927](https://github.com/multicody10/NMDA-Tolerance-Reversal/actions/runs/47763151927), job 146442126774, logged 4 new sections and 0 diagrams.
+- 2026-12-07 07:15 UTC: screened Beijing relapse, NPDS, Taiwan claims and Chinese adverse-event sources for usable linked cessation and objective retest endpoints. No qualifying dataset verified. Two bounded regional primary-source checks remain; no pending publication or figure. State-only checkpoint, not a Discord report.
