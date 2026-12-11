@@ -186,3 +186,9 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 
 - **B-SWISS-2026 (B, indirect):** PMID 42733446, <https://pubmed.ncbi.nlm.nih.gov/42733446/>. 731 emerging adults; hair toxicology at ages 20 and 24, cognitive testing at 24. Mixed exposure profiles, not DXM specific verified cessation or paired cognitive recovery. Full methods not retrieved.
 - **REV-KET-2026-12 (secondary):** Ahmadinejad et al., DOI <https://doi.org/10.1007/s40429-026-00818-z>. Published Dec 7; search cutoff May 26; 20 studies, 696 participants and reported cases. Heterogeneous treatment and organ specific endpoints, not additional independent neurological recovery evidence. [Audit](../research/2026-12-11-human-phenotype-endpoint-audit.md).
+
+## Human organ recovery boundary | 2026-12-11
+
+- **B-KET-URO-YEE-2015 (B, organ outcomes only):** PMID 26199162, <https://pubmed.ncbi.nlm.nih.gov/26199162/>. 463 recruited, 319 returned, 290 in initial care outcome group. Bladder capacity, symptoms and perceived health improved; uncontrolled care and attrition limit inference. No verified neurological trajectory.
+- **B-KET-URO-2017 (B, organ outcomes only):** PMID 28673061, <https://pmc.ncbi.nlm.nih.gov/articles/PMC5497195/>. 572 clinic patients, 96 with hydronephrosis, three imaging resolutions after reported cessation. Recruitment overlaps Yee; follow up denominator inconsistent within paper. No recovery rate or neural inference.
+- **C-KET-URO-WINSTOCK-2012 (C, survey):** <https://doi.org/10.1111/j.1464-410X.2012.11028.x>. Retrospective symptom histories in an online survey, not serial objective testing. [Endpoint boundary audit](../research/2026-12-11-organ-recovery-endpoint-boundary.md).
