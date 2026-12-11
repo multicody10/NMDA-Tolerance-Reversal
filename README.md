@@ -20,6 +20,23 @@ The archived literature suggests that receptor upregulation alone is insufficien
 
 **Working hypothesis:** Persistent, activity-dependent neuronal and astrocytic remodeling may contribute to long-lasting neuroadaptation. Whether these changes explain persistent loss of DXM response in humans remains unknown. The mechanisms may differ by compound, brain region and exposure history.
 
+## Reversal evidence assessment | 2026-12-11
+
+No supplement, medication or combination has demonstrated reversal of persistent human DXM or ketamine tolerance in controlled clinical evidence. Permanence and global cross-tolerance likewise remain unestablished.
+
+| Evidence domain | Finding | Limitation |
+| --- | --- | --- |
+| Human cross-tolerance | A [2021 ACMT conference case abstract](https://pmc.ncbi.nlm.nih.gov/articles/PMC8011778/) describes apparent DXM-to-ketamine cross-tolerance. | Single uncontrolled report; no measured receptor mechanism or long-term trajectory. |
+| Receptor regulation | A [DXM withdrawal rat model](https://doi.org/10.48048/tis.2026.12104) reports altered hippocampal GluN1 protein and behavior. | Protein abundance does not establish receptor function; no human reversal endpoint. |
+| Nutritional intervention | [Inulin studies](https://pubmed.ncbi.nlm.nih.gov/42022121/) report cognitive and signaling effects in ketamine-exposed mice. | Preclinical neurological outcomes, not reversal of drug tolerance. |
+| Neuroprotection | [NAC](https://pubmed.ncbi.nlm.nih.gov/28634445/) and [L-carnitine](https://pubmed.ncbi.nlm.nih.gov/23065140/) have been investigated in experimental injury models. | Prevention or attenuation is not reversal of an established human deficit. |
+| Circuit plasticity | [Transmitter phenotype experiments](https://pmc.ncbi.nlm.nih.gov/articles/PMC11427679/) show modifiable memory deficits in mice. | Cognitive and drug-associated behavioral outcomes can dissociate. |
+| Human neurological recovery | [Longitudinal ketamine research](https://pubmed.ncbi.nlm.nih.gov/31470241/) reports cognitive improvement over 12 weeks. | Observational findings are limited by selection, retesting, mood and exposure ascertainment. |
+
+**Interpretation:** Multiple interacting neuroadaptations remain plausible, but none is established as a causal mechanism of persistent human dissociative tolerance. Correcting documented nutritional deficiencies is appropriate for their established indications, not as a tolerance reversal protocol. No evidence-based supplement stack or drug rechallenge regimen is established.
+
+See the [full reversal evidence synthesis](research/2026-12-11-reversal-evidence-synthesis.md).
+
 ## Research figures
 
 ### Transmitter phenotype changes
@@ -95,6 +112,7 @@ Community sources such as Reddit and PsychonautWiki may help identify reported p
 | [Autonomous research plan](research/2026-12-06-autonomous-research-plan.md) | Hourly methodology, reporting and evidence standards |
 | [Selective retention audit](research/2026-12-11-recovery-retention-bias.md) | Cognitive recovery and treatment dropout bias |
 | [Human phenotype endpoint audit](research/2026-12-11-human-phenotype-endpoint-audit.md) | Objective exposure and recovery endpoints |
+| [Reversal evidence synthesis](research/2026-12-11-reversal-evidence-synthesis.md) | Cross-tolerance, nutritional research and clinical evidence limits |
 
 Browse [all research entries](research/), [all figures](diagrams/), and the [competing hypotheses and next questions](state/hypotheses.md).
 
