@@ -82,7 +82,7 @@ Full methodology: [Autonomous research plan](research/2026-12-06-autonomous-rese
 | Transmitter identity | GAD1/GAD67, SLC32A1/VGAT, SLC17A7/VGLUT1 |
 | Astrocytic glutamate transport | SLC1A2/EAAT2 |
 | Intracellular signaling | CAMK2B, ERK1/2, CREB, NF-κB |
-| Receptor regulation | GRIN1, GRIN2A D, trafficking, AP2, clathrin, PSD-95 |
+| Receptor regulation | GRIN1, GRIN2A through GRIN2D, trafficking, AP2, clathrin, PSD-95 |
 | Circuit remodeling | Inhibitory transmission, LTP/LTD, metaplasticity |
 | Persistent transcription | Gene expression and chromatin accessibility |
 | Cellular function | Mitochondrial metabolism and oxidative stress |
@@ -113,6 +113,7 @@ Community sources such as Reddit and PsychonautWiki may help identify reported p
 | [Selective retention audit](research/2026-12-11-recovery-retention-bias.md) | Cognitive recovery and treatment dropout bias |
 | [Human phenotype endpoint audit](research/2026-12-11-human-phenotype-endpoint-audit.md) | Objective exposure and recovery endpoints |
 | [Reversal evidence synthesis](research/2026-12-11-reversal-evidence-synthesis.md) | Cross tolerance, nutritional research and clinical evidence limits |
+| [Organ recovery endpoint boundary](research/2026-12-11-organ-recovery-endpoint-boundary.md) | Distinguishing physical recovery from neurological restoration |
 
 Browse [all research entries](research/), [all figures](diagrams/), and the [competing hypotheses and next questions](state/hypotheses.md).
 
