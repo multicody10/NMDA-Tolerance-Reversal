@@ -47,11 +47,11 @@ flowchart TD
     C --> D[Evaluate competing hypotheses]
     D --> E[Assess neurological recovery evidence]
     E --> F[Update hypotheses and next question]
-    F --> G{Substantive new finding?}
+    F --> G{Informative new finding or negative result?}
     G -->|Yes| H[Create report and relevant figures]
     H --> I[Commit to GitHub]
     I --> J[Publish new content to Discord]
-    G -->|No| K[No public update]
+    G -->|No| K[Seek distinct research question; record blockers]
     J --> A
     K --> A
 ```
@@ -93,6 +93,7 @@ Community sources such as Reddit and PsychonautWiki may help identify reported p
 | [Research figure annotations](research/2026-12-06-diagram-notes.md) | Scientific interpretation of visual artifacts |
 | [Endpoint and citation audit](research/2026-12-06-endpoint-audit.md) | DXM sensitization versus tolerance, cognitive recovery and intervention timing |
 | [Autonomous research plan](research/2026-12-06-autonomous-research-plan.md) | Hourly methodology, reporting and evidence standards |
+| [Selective retention audit](research/2026-12-11-recovery-retention-bias.md) | Cognitive recovery and treatment dropout bias |
 
 Browse [all research entries](research/), [all figures](diagrams/), and the [competing hypotheses and next questions](state/hypotheses.md).
 
@@ -114,11 +115,11 @@ DISCORD.md                Publishing configuration
 ## Publication policy
 
 - Read existing research before producing new entries.
-- Publish only substantive discoveries, corrections or new evidence that advances the investigation.
+- Publish substantive discoveries, corrections and informative negative or inconclusive research results.
 - Avoid redundant background, previously covered mechanisms and unchanged figures.
 - Keep research sections Discord-compatible and below the message length limit.
 - Publish new or changed SVGs as individual PNG attachments; unchanged diagrams are excluded from automatic posts.
-- If no substantive finding emerges, publish nothing.
+- Attempt a meaningful commit and Discord publication each completed iteration; never manufacture findings, duplicate material or create empty commits.
 - Keep all public research impersonal. Never include private medical histories, identifying details or credentials.
 
 See [Discord publishing instructions](DISCORD.md) for configuration and explicit replay options.
