@@ -120,3 +120,7 @@
 ## 2026-12-11 | Exposure ascertainment and attrition audit
 
 - Searched ketamine dependence longitudinal cognition, treatment dropout/noncompleters, adult DXM abstinence and recent longitudinal cognition. Checked indexed primary abstracts for PMID 42733446, 19919593, 31470241 and 32763531; full Swiss PMC retrieval blocked. Read the Dec 7 scoping review abstract and methods; search cutoff May 26, 2026. No verified direct adult DXM paired cessation trajectory. No accessible attrition sensitivity analysis verified for the legacy abstracts. Distinguish inaccessible methods from absent methods.
+
+## 2026-12-11 | Organ function and neural endpoint boundary
+
+- Searched ketamine cessation cohorts, objective daily function, urine toxicology, clinical follow up, and adult DXM cessation with cognition. Verified Yee 26199162 via institutional primary abstract, 28673061 via full PMC text, and Winstock via full publisher text. The 2017 paper describes inconsistent follow up denominators; do not calculate a recovery rate. No qualifying new DXM neural trajectory was found in this bounded search. Full Yee methods not verified.
