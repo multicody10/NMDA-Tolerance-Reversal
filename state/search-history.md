@@ -124,3 +124,7 @@
 ## 2026-12-11 | Organ function and neural endpoint boundary
 
 - Searched ketamine cessation cohorts, objective daily function, urine toxicology, clinical follow up, and adult DXM cessation with cognition. Verified Yee 26199162 via institutional primary abstract, 28673061 via full PMC text, and Winstock via full publisher text. The 2017 paper describes inconsistent follow up denominators; do not calculate a recovery rate. No qualifying new DXM neural trajectory was found in this bounded search. Full Yee methods not verified.
+
+## 2026-12-11 | Human brain morphometry
+
+- Searched chronic ketamine brain imaging, abstinence, longitudinal cognition and functional connectivity. Reviewed primary reports PMID 38816028, 34228135 and 32498030 and review PMID 35370568 for context. The 2024 report reused earlier imaging data. Conflicting caudate results and selection in MRI completion limit inference. No paired recovery trajectory established in these studies.
