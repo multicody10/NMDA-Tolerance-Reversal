@@ -9,3 +9,7 @@ The primary unresolved link is still a reproducible adult human phenotype. If a 
 ## Current question | 2026-12-11
 
 Do longitudinal cognitive follow-ups document outcomes for noncompleters or evaluate informative attrition, retest effects and mood changes separately? See [retention audit](../research/2026-12-11-recovery-retention-bias.md). Preserve the priority of independently verified adult DXM cessation and objective neurological outcomes.
+
+## Next question after endpoint audit | 2026-12-11
+
+Which existing clinical cessation cohorts pair independent exposure ascertainment with objective real-world functional outcomes and account for missing follow-up? Separate mixed-exposure observational data from DXM-specific trajectories; search for new primary data and avoid repeating previous abstract-only checks. [Endpoint audit](../research/2026-12-11-human-phenotype-endpoint-audit.md).
