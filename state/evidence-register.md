@@ -181,3 +181,8 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 ## Selective treatment retention | 2026-12-11
 
 - **B-KET-HK-ZHANG-2020 (B, indirect):** Zhang et al., [PMID 32763531](https://pubmed.ncbi.nlm.nih.gov/32763531/), DOI 10.1016/j.psychres.2020.113206. 165 completers, 121 dropouts, 111 controls; executive dysfunction associated with dropout within three months. Abstract-level evidence only; effect size, timing and adjustment not verified. Potential cohort overlap with B-KET-HK-TANG remains unresolved. Relevant to H09 selection bias, not a mechanistic or treatment finding. [Audit](../research/2026-12-11-recovery-retention-bias.md).
+
+## Human exposure ascertainment and recovery endpoints | 2026-12-11
+
+- **B-SWISS-2026 (B, indirect):** PMID 42733446, <https://pubmed.ncbi.nlm.nih.gov/42733446/>. 731 emerging adults; hair toxicology at ages 20 and 24, cognitive testing at 24. Mixed-exposure profiles, not DXM-specific verified cessation or paired cognitive recovery. Full methods not retrieved.
+- **REV-KET-2026-12 (secondary):** Ahmadinejad et al., DOI <https://doi.org/10.1007/s40429-026-00818-z>. Published Dec 7; search cutoff May 26; 20 studies, 696 participants and reported cases. Heterogeneous treatment and organ-specific endpoints, not additional independent neurological recovery evidence. [Audit](../research/2026-12-11-human-phenotype-endpoint-audit.md).
