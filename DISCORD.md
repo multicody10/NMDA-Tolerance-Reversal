@@ -1,8 +1,10 @@
 # Discord publishing
 
-Research entries are written in Discord-compatible Markdown under `research/`. Separate messages with a line containing `---`. The publisher sends new sections in order and attaches one PNG for each newly added or changed SVG; unchanged figures are skipped on pushes.
+Research entries are written in Discord compatible Markdown under `research/`. Separate messages with a line containing `---`. The publisher sends new sections in order and attaches one PNG for each newly added or changed SVG; unchanged figures are skipped on pushes.
 
-## One-time setup
+Use spaces in compound words, not hyphens, and do not use em dashes in original prose. Preserve scientific identifiers and URLs. Use angle brackets around study links to suppress previews.
+
+## One time setup
 
 1. Regenerate the Discord webhook token if it has been shared outside your private environment.
 2. Open the repository's **Settings → Secrets and variables → Actions**.

@@ -8,32 +8,32 @@ An open, cumulative research project investigating persistent neuroadaptations f
 
 ## Current findings
 
-The archived literature suggests that receptor upregulation alone is insufficient to explain all long-lasting adaptations following NMDA antagonist exposure. Several competing mechanisms merit investigation.
+The archived literature suggests that receptor upregulation alone is insufficient to explain all long lasting adaptations following NMDA antagonist exposure. Several competing mechanisms merit investigation.
 
 | Research finding | Experimental context | Interpretation |
 | --- | --- | --- |
 | Altered NMDA receptor expression and trafficking | Animal and cellular studies | Receptor abundance and function may change independently. |
 | Reduced EAAT2/GLT-1 expression | Mice, six months after ketamine cessation ([PMID 22627142](https://pubmed.ncbi.nlm.nih.gov/22627142/)) | Persistent astrocytic and glutamate transport changes warrant investigation. |
 | Reduced synaptic proteins and impaired plasticity | Chronic ketamine animal model ([PMID 32488127](https://pubmed.ncbi.nlm.nih.gov/32488127/)) | Challenges a universal receptor upregulation hypothesis. |
-| Reversible changes in transmitter phenotype | Mouse PCP and methamphetamine models ([PMCID PMC11427679](https://pmc.ncbi.nlm.nih.gov/articles/PMC11427679/)) | Activity-dependent changes in neurotransmitter expression can persist after exposure; experimental reversal improved memory. |
+| Reversible changes in transmitter phenotype | Mouse PCP and methamphetamine models ([PMCID PMC11427679](https://pmc.ncbi.nlm.nih.gov/articles/PMC11427679/)) | Activity dependent changes in neurotransmitter expression can persist after exposure; experimental reversal improved memory. |
 | Neuroprotective and cognitive effects of candidate agents | Selected preclinical studies | Protection or cognitive improvement does not establish tolerance reversal. |
 
-**Working hypothesis:** Persistent, activity-dependent neuronal and astrocytic remodeling may contribute to long-lasting neuroadaptation. Whether these changes explain persistent loss of DXM response in humans remains unknown. The mechanisms may differ by compound, brain region and exposure history.
+**Working hypothesis:** Persistent, activity dependent neuronal and astrocytic remodeling may contribute to long lasting neuroadaptation. Whether these changes explain persistent loss of DXM response in humans remains unknown. The mechanisms may differ by compound, brain region and exposure history.
 
 ## Reversal evidence assessment | 2026-12-11
 
-No supplement, medication or combination has demonstrated reversal of persistent human DXM or ketamine tolerance in controlled clinical evidence. Permanence and global cross-tolerance likewise remain unestablished.
+No supplement, medication or combination has demonstrated reversal of persistent human DXM or ketamine tolerance in controlled clinical evidence. Permanence and global cross tolerance likewise remain unestablished.
 
 | Evidence domain | Finding | Limitation |
 | --- | --- | --- |
-| Human cross-tolerance | A [2021 ACMT conference case abstract](https://pmc.ncbi.nlm.nih.gov/articles/PMC8011778/) describes apparent DXM-to-ketamine cross-tolerance. | Single uncontrolled report; no measured receptor mechanism or long-term trajectory. |
+| Human cross tolerance | A [2021 ACMT conference case abstract](https://pmc.ncbi.nlm.nih.gov/articles/PMC8011778/) describes apparent DXM to ketamine cross tolerance. | Single uncontrolled report; no measured receptor mechanism or long term trajectory. |
 | Receptor regulation | A [DXM withdrawal rat model](https://doi.org/10.48048/tis.2026.12104) reports altered hippocampal GluN1 protein and behavior. | Protein abundance does not establish receptor function; no human reversal endpoint. |
-| Nutritional intervention | [Inulin studies](https://pubmed.ncbi.nlm.nih.gov/42022121/) report cognitive and signaling effects in ketamine-exposed mice. | Preclinical neurological outcomes, not reversal of drug tolerance. |
+| Nutritional intervention | [Inulin studies](https://pubmed.ncbi.nlm.nih.gov/42022121/) report cognitive and signaling effects in ketamine exposed mice. | Preclinical neurological outcomes, not reversal of drug tolerance. |
 | Neuroprotection | [NAC](https://pubmed.ncbi.nlm.nih.gov/28634445/) and [L-carnitine](https://pubmed.ncbi.nlm.nih.gov/23065140/) have been investigated in experimental injury models. | Prevention or attenuation is not reversal of an established human deficit. |
-| Circuit plasticity | [Transmitter phenotype experiments](https://pmc.ncbi.nlm.nih.gov/articles/PMC11427679/) show modifiable memory deficits in mice. | Cognitive and drug-associated behavioral outcomes can dissociate. |
+| Circuit plasticity | [Transmitter phenotype experiments](https://pmc.ncbi.nlm.nih.gov/articles/PMC11427679/) show modifiable memory deficits in mice. | Cognitive and drug associated behavioral outcomes can dissociate. |
 | Human neurological recovery | [Longitudinal ketamine research](https://pubmed.ncbi.nlm.nih.gov/31470241/) reports cognitive improvement over 12 weeks. | Observational findings are limited by selection, retesting, mood and exposure ascertainment. |
 
-**Interpretation:** Multiple interacting neuroadaptations remain plausible, but none is established as a causal mechanism of persistent human dissociative tolerance. Correcting documented nutritional deficiencies is appropriate for their established indications, not as a tolerance reversal protocol. No evidence-based supplement stack or drug rechallenge regimen is established.
+**Interpretation:** Multiple interacting neuroadaptations remain plausible, but none is established as a causal mechanism of persistent human dissociative tolerance. Correcting documented nutritional deficiencies is appropriate for their established indications, not as a tolerance reversal protocol. No evidence based supplement stack or drug rechallenge regimen is established.
 
 See the [full reversal evidence synthesis](research/2026-12-11-reversal-evidence-synthesis.md).
 
@@ -41,7 +41,7 @@ See the [full reversal evidence synthesis](research/2026-12-11-reversal-evidence
 
 ### Transmitter phenotype changes
 
-![Drug-associated transmitter phenotype changes](diagrams/transmitter-phenotype.svg)
+![Drug associated transmitter phenotype changes](diagrams/transmitter-phenotype.svg)
 
 ### Intracellular signaling
 
@@ -82,7 +82,7 @@ Full methodology: [Autonomous research plan](research/2026-12-06-autonomous-rese
 | Transmitter identity | GAD1/GAD67, SLC32A1/VGAT, SLC17A7/VGLUT1 |
 | Astrocytic glutamate transport | SLC1A2/EAAT2 |
 | Intracellular signaling | CAMK2B, ERK1/2, CREB, NF-κB |
-| Receptor regulation | GRIN1, GRIN2A–D, trafficking, AP2, clathrin, PSD-95 |
+| Receptor regulation | GRIN1, GRIN2A D, trafficking, AP2, clathrin, PSD-95 |
 | Circuit remodeling | Inhibitory transmission, LTP/LTD, metaplasticity |
 | Persistent transcription | Gene expression and chromatin accessibility |
 | Cellular function | Mitochondrial metabolism and oxidative stress |
@@ -94,7 +94,7 @@ Full methodology: [Autonomous research plan](research/2026-12-06-autonomous-rese
 - Prioritize primary research, controlled human studies, longitudinal evidence and reproducible experimental findings.
 - Verify source identifiers, experimental models, intervention timing, actual endpoints, controls and limitations.
 - Distinguish direct evidence from indirect evidence, community observations and untested hypotheses.
-- Prefer post-exposure studies measuring recovery of established dysfunction over prevention-only studies.
+- Prefer post exposure studies measuring recovery of established dysfunction over prevention only studies.
 - Actively investigate contradictory evidence and conditions that would falsify competing hypotheses.
 - Do not equate neuroprotection, biomarker correction or cognitive recovery with restored dissociative sensitivity.
 
@@ -105,14 +105,14 @@ Community sources such as Reddit and PsychonautWiki may help identify reported p
 | Entry | Focus |
 | --- | --- |
 | [Initial research synthesis](research/2026-12-06-initial.md) | Foundational findings and competing mechanisms |
-| [Substance-specific evidence audit](research/2026-12-06-substance-evidence.md) | Experimental agents, measured endpoints and limitations |
+| [Substance specific evidence audit](research/2026-12-06-substance-evidence.md) | Experimental agents, measured endpoints and limitations |
 | [Persistent cellular and circuit changes](research/2026-12-06-persistent-circuit-findings.md) | Astrocytes, synaptic signaling and transmitter identity |
 | [Research figure annotations](research/2026-12-06-diagram-notes.md) | Scientific interpretation of visual artifacts |
 | [Endpoint and citation audit](research/2026-12-06-endpoint-audit.md) | DXM sensitization versus tolerance, cognitive recovery and intervention timing |
 | [Autonomous research plan](research/2026-12-06-autonomous-research-plan.md) | Hourly methodology, reporting and evidence standards |
 | [Selective retention audit](research/2026-12-11-recovery-retention-bias.md) | Cognitive recovery and treatment dropout bias |
 | [Human phenotype endpoint audit](research/2026-12-11-human-phenotype-endpoint-audit.md) | Objective exposure and recovery endpoints |
-| [Reversal evidence synthesis](research/2026-12-11-reversal-evidence-synthesis.md) | Cross-tolerance, nutritional research and clinical evidence limits |
+| [Reversal evidence synthesis](research/2026-12-11-reversal-evidence-synthesis.md) | Cross tolerance, nutritional research and clinical evidence limits |
 
 Browse [all research entries](research/), [all figures](diagrams/), and the [competing hypotheses and next questions](state/hypotheses.md).
 
@@ -133,10 +133,12 @@ DISCORD.md                Publishing configuration
 
 ## Publication policy
 
+All original prose uses compound words separated by spaces and avoids em dashes. Preserve exact scientific identifiers, author names, links, file paths, numeric ranges and Markdown syntax. Apply the same style to Discord messages and figure captions.
+
 - Read existing research before producing new entries.
 - Publish substantive discoveries, corrections and informative negative or inconclusive research results.
 - Avoid redundant background, previously covered mechanisms and unchanged figures.
-- Keep research sections Discord-compatible and below the message length limit. Wrap study URLs in angle brackets to suppress embeds.
+- Keep research sections Discord compatible and below the message length limit. Wrap study URLs in angle brackets to suppress embeds.
 - Publish new or changed SVGs as individual PNG attachments; unchanged diagrams are excluded from automatic posts.
 - Attempt a meaningful commit and Discord publication each completed iteration; never manufacture findings, duplicate material or create empty commits.
 - Keep all public research impersonal. Never include private medical histories, identifying details or credentials.
@@ -145,4 +147,4 @@ See [Discord publishing instructions](DISCORD.md) for configuration and explicit
 
 ## Scope and limitations
 
-The project evaluates scientific evidence and hypotheses about persistent neuroadaptation and neurological recovery. It does not establish a human diagnosis or provide dosing, drug rechallenge, self-experimentation protocols or methods for increasing recreational intoxication. Findings from related dissociatives and animal models cannot be assumed to explain human DXM tolerance.
+The project evaluates scientific evidence and hypotheses about persistent neuroadaptation and neurological recovery. It does not establish a human diagnosis or provide dosing, drug rechallenge, self experimentation protocols or methods for increasing recreational intoxication. Findings from related dissociatives and animal models cannot be assumed to explain human DXM tolerance.

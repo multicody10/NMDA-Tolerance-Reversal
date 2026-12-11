@@ -1,6 +1,6 @@
 # Research artifacts | Three additional diagrams
 
-The visual archive now includes three figures from the persistent-circuit discussion:
+The visual archive now includes three figures from the persistent circuit discussion:
 
 - **Intracellular signaling:** CaMKIIβ, ERK1/2, CREB and NF-κB in the chronic ketamine animal model. [Figure](../diagrams/intracellular-signaling.svg) | <https://pubmed.ncbi.nlm.nih.gov/32488127/>
 - **Transmitter phenotype:** glutamatergic prefrontal neurons acquiring GABAergic features in mice. [Figure](../diagrams/transmitter-phenotype.svg) | <https://pmc.ncbi.nlm.nih.gov/articles/PMC11427679/>

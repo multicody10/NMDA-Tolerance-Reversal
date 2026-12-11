@@ -6,7 +6,7 @@ The research cycle is scheduled hourly. New publications are not required every 
 
 **Autonomous research cycle**
 1. Read the existing research and hypothesis register.
-2. Select the highest-information unresolved question.
+2. Select the highest information unresolved question.
 3. Search primary literature, systematic reviews, clinical trials and relevant community reports.
 4. Verify sources, experimental endpoints and intervention timing.
 5. Evaluate competing mechanisms and actively seek contradictory evidence.
@@ -19,7 +19,7 @@ The research cycle is scheduled hourly. New publications are not required every 
 
 **Initial branches:** Neurotransmitter identity (GAD1/GAD67, VGAT, VGLUT1); astrocytic glutamate transport (EAAT2/SLC1A2); intracellular signaling (CaMKII, ERK, CREB); receptor trafficking and composition; inhibitory circuit remodeling and metaplasticity; transcriptional persistence; mitochondrial function; and DXM/DXO disposition.
 
-Investigate published studies of supplements, vitamins and pharmacological agents for neurological recovery, distinguishing prevention from post-exposure rescue. Track actual measured outcomes, controls, adverse effects, durability and translational limitations. Correcting a biomarker does not establish restored dissociative sensitivity.
+Investigate published studies of supplements, vitamins and pharmacological agents for neurological recovery, distinguishing prevention from post exposure rescue. Track actual measured outcomes, controls, adverse effects, durability and translational limitations. Correcting a biomarker does not establish restored dissociative sensitivity.
 
 **Evidence:** Distinguish controlled human intervention studies, longitudinal studies, case reports, animal experiments, cellular experiments and community anecdotes. Verify DOI, PMID and source links. Maintain competing hypotheses rather than treating indirect findings as proof.
 
@@ -38,7 +38,7 @@ Each substantive update includes:
 - Hypothesis update and next research question
 - Verified references
 
-**Repository structure:** Research discoveries in `research/`, SVG figures in `diagrams/`, and cumulative hypotheses/next questions in `state/`. State-only bookkeeping should not trigger Discord posts.
+**Repository structure:** Research discoveries in `research/`, SVG figures in `diagrams/`, and cumulative hypotheses/next questions in `state/`. State only bookkeeping should not trigger Discord posts.
 
 **Publishing:** Commit coherent updates to GitHub and let the existing workflow deliver new Markdown sections and changed diagrams to Discord. Avoid repeating background, previously covered findings or unchanged figures. If nothing substantive is found, publish nothing.
 

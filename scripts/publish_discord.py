@@ -16,8 +16,38 @@ ROOT = Path(__file__).resolve().parents[1]
 URL = os.environ.get("DISCORD_WEBHOOK_URL", "")
 MAX_CONTENT = 2000
 
+# Apply editorial style only to prose; keep links, identifiers and code intact.
+STYLE_EXCEPTIONS = set("""F1FO-ATPase GLT-1 IL-10 IL-1β IL-6 Kerdsan-Phusan L-carnitine MK-801 NF-κB PSD-95 Sánchez-Vidaña WAIS-R c-Fos 4-HNE D-cycloserine D-serine DL-TBOA Hai-Quyen Hyoung-Chun IFN-γ N-acetylcysteine S-ketamine TNF-α The-Vinh alpha-1 3-kinase 5-HT1A Bao-Chemg Chi-Hsiang Chia-Yuan Ching-Chun Hsin-Chien ICP-MS J-STAGE Kopes-Kerr Lei-Chen Melick-Shield N-methyl-d-aspartate-NR1 Nudmamud-Thanoi P2-G19 Shin-Hung Tatard-Leitman Ti-Fei Tung-Po Tzen-Wen Wen-Ling Wu-Chien Yao-Min Yee-Yung phospho-CaMKII dopamine-D1""".split())
+STYLE_PROTECTED = re.compile(r"\x60\x60\x60[\s\S]*?\x60\x60\x60|\x60[^\x60\n]+\x60|https?://[^\s<>]+|(?<=\]\()[^)\n]+|\b10\.\d{4,9}/[^\s<>\]|]+|(?:[\w.-]+/)+[\w.-]+\.(?:md|svg|py|yml|pdf)(?:#[\w.-]+)?")
+STYLE_WORD = re.compile(r"[^\W_]+(?:[-\u2010\u2011\u2013][^\W_]+)+")
+
+def editorial_style(text):
+    def word(match):
+        token = match.group()
+        if (token in STYLE_EXCEPTIONS
+                or re.fullmatch(r"[A-Z0-9]+(?:-[A-Z0-9]+)+", token)
+                or re.fullmatch(r"\d+(?:[-–]\d+)+", token)
+                or re.fullmatch(r"s\d+(?:-\d+)+-[a-zA-Z0-9]+", token)):
+            return token
+        for identifier in STYLE_EXCEPTIONS:
+            if token.startswith(identifier + "-"):
+                return identifier + re.sub(r"[-\u2010\u2011\u2013]", " ", token[len(identifier):])
+        return re.sub(r"[-\u2010\u2011\u2013]", " ", token)
+
+    def prose(value):
+        return re.sub(r"[ \t]*\u2014[ \t]*", ": ", STYLE_WORD.sub(word, value))
+
+    pieces = []
+    start = 0
+    for match in STYLE_PROTECTED.finditer(text):
+        pieces.extend((prose(text[start:match.start()]), match.group()))
+        start = match.end()
+    pieces.append(prose(text[start:]))
+    return "".join(pieces)
+
+
 def send(content, image=None):
-    payload = {"content": content, "allowed_mentions": {"parse": []}}
+    payload = {"content": editorial_style(content), "allowed_mentions": {"parse": []}}
     if image is None:
         body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
         content_type = "application/json"
@@ -54,7 +84,7 @@ def send(content, image=None):
 
 def chunks(text):
     for section in re.split(r"(?m)^---\s*$", text):
-        section = section.strip()
+        section = editorial_style(section.strip())
         if not section:
             continue
         # Keep message boundaries explicit to preserve Markdown/code fences.
@@ -81,7 +111,7 @@ def main():
         for previous_path in previous_paths:
             if previous_path.endswith('.md'):
                 previous = subprocess.check_output(['git', 'show', f'{args.base}:{previous_path}'], cwd=ROOT).decode('utf-8')
-                seen.update(s.strip() for s in re.split(r"(?m)^---\s*$", previous) if s.strip())
+                seen.update(editorial_style(s.strip()) for s in re.split(r"(?m)^---\s*$", previous) if s.strip())
     sections = []
     for path in paths:
         file = (ROOT / path).resolve()
@@ -109,7 +139,7 @@ def main():
                 image = Path(tmp) / (diagram.stem + '.png')
                 subprocess.run(['rsvg-convert', str(diagram), '-o', str(image)], check=True)
                 title = diagram.stem.replace('-', ' ').title()
-                send(f'**Research figure: {title}** — conceptual illustration; not clinical data.', image)
+                send(f'**Research figure: {title}**: conceptual illustration; not clinical data.', image)
                 time.sleep(0.6)
     print(f'Published {len(sections)} new research sections and {len(diagrams)} diagram attachment(s).')
     return 0
