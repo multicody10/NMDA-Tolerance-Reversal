@@ -13,3 +13,7 @@ Do longitudinal cognitive follow ups document outcomes for noncompleters or eval
 ## Next question after endpoint audit | 2026-12-11
 
 Which existing clinical cessation cohorts pair independent exposure ascertainment with objective real world functional outcomes and account for missing follow up? Separate mixed exposure observational data from DXM specific trajectories; search for new primary data and avoid repeating previous abstract only checks. [Endpoint audit](../research/2026-12-11-human-phenotype-endpoint-audit.md).
+
+## Next question after organ endpoint audit | 2026-12-11
+
+Seek paired objective cognition and everyday neurological function during documented cessation, with retested comparators and missing outcome analysis. Do not extend organ recovery searches unless a study directly links the physical and neural outcomes. [Endpoint boundary audit](../research/2026-12-11-organ-recovery-endpoint-boundary.md).
