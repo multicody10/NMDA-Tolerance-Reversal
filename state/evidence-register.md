@@ -192,3 +192,9 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 - **B-KET-URO-YEE-2015 (B, organ outcomes only):** PMID 26199162, <https://pubmed.ncbi.nlm.nih.gov/26199162/>. 463 recruited, 319 returned, 290 in initial care outcome group. Bladder capacity, symptoms and perceived health improved; uncontrolled care and attrition limit inference. No verified neurological trajectory.
 - **B-KET-URO-2017 (B, organ outcomes only):** PMID 28673061, <https://pmc.ncbi.nlm.nih.gov/articles/PMC5497195/>. 572 clinic patients, 96 with hydronephrosis, three imaging resolutions after reported cessation. Recruitment overlaps Yee; follow up denominator inconsistent within paper. No recovery rate or neural inference.
 - **C-KET-URO-WINSTOCK-2012 (C, survey):** <https://doi.org/10.1111/j.1464-410X.2012.11028.x>. Retrospective symptom histories in an online survey, not serial objective testing. [Endpoint boundary audit](../research/2026-12-11-organ-recovery-endpoint-boundary.md).
+
+## Human brain morphometry | 2026-12-11
+
+- **C-KET-MRI-2024 (C):** PMID 38816028, <https://pubmed.ncbi.nlm.nih.gov/38816028/>. 95 patients and 169 controls; lower cortical thickness in 26 of 68 regions; 44 patients reused from earlier imaging. No serial recovery measure.
+- **C-KET-CHESTERS-2021 (C):** PMID 34228135, <https://pubmed.ncbi.nlm.nih.gov/34228135/>. 17 users versus 19 controls with other drug exposure; lower regional volumes including caudate, no corrected cortical thickness differences. Imperfect exposure matching and no longitudinal measurement.
+- **C-KET-LIANG-2020 (C):** PMID 32498030, <https://pubmed.ncbi.nlm.nih.gov/32498030/>. Imaging sample 80 users and 46 controls, negative urine screening at imaging, greater combined caudate volume in users. MRI noncompleters performed worse on several cognitive measures. No serial scans or cellular localization. [Audit](../research/2026-12-11-human-brain-morphometry-audit.md).
