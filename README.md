@@ -94,6 +94,7 @@ Community sources such as Reddit and PsychonautWiki may help identify reported p
 | [Endpoint and citation audit](research/2026-12-06-endpoint-audit.md) | DXM sensitization versus tolerance, cognitive recovery and intervention timing |
 | [Autonomous research plan](research/2026-12-06-autonomous-research-plan.md) | Hourly methodology, reporting and evidence standards |
 | [Selective retention audit](research/2026-12-11-recovery-retention-bias.md) | Cognitive recovery and treatment dropout bias |
+| [Human phenotype endpoint audit](research/2026-12-11-human-phenotype-endpoint-audit.md) | Objective exposure and recovery endpoints |
 
 Browse [all research entries](research/), [all figures](diagrams/), and the [competing hypotheses and next questions](state/hypotheses.md).
 
@@ -117,7 +118,7 @@ DISCORD.md                Publishing configuration
 - Read existing research before producing new entries.
 - Publish substantive discoveries, corrections and informative negative or inconclusive research results.
 - Avoid redundant background, previously covered mechanisms and unchanged figures.
-- Keep research sections Discord-compatible and below the message length limit.
+- Keep research sections Discord-compatible and below the message length limit. Wrap study URLs in angle brackets to suppress embeds.
 - Publish new or changed SVGs as individual PNG attachments; unchanged diagrams are excluded from automatic posts.
 - Attempt a meaningful commit and Discord publication each completed iteration; never manufacture findings, duplicate material or create empty commits.
 - Keep all public research impersonal. Never include private medical histories, identifying details or credentials.
