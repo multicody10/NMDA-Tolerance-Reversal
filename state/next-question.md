@@ -17,3 +17,7 @@ Which existing clinical cessation cohorts pair independent exposure ascertainmen
 ## Next question after organ endpoint audit | 2026-12-11
 
 Seek paired objective cognition and everyday neurological function during documented cessation, with retested comparators and missing outcome analysis. Do not extend organ recovery searches unless a study directly links the physical and neural outcomes. [Endpoint boundary audit](../research/2026-12-11-organ-recovery-endpoint-boundary.md).
+
+## Next question after brain morphometry audit | 2026-12-11
+
+Seek longitudinal brain imaging paired with objective neurological measures during documented cessation. Prioritize direct cellular evidence separating neuronal injury from adaptive plasticity. Exclude peripheral organ endpoints and avoid treating imaging differences as a measure of tolerance. [Audit](../research/2026-12-11-human-brain-morphometry-audit.md).
