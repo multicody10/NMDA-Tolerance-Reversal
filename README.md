@@ -2,7 +2,7 @@
 
 An open, cumulative research project investigating persistent neuroadaptations following repeated dextromethorphan (DXM), ketamine, phencyclidine (PCP) and related dissociative NMDA receptor antagonist exposure.
 
-**Research objective:** Identify the mechanisms underlying persistent tolerance and evaluate published evidence for restoration of healthy neurological function, including pharmacological and nutritional research.
+**Research objective:** Establish whether persistent tolerance associated with DXM, ketamine and PCP is biologically reversible, identify its causal mechanisms and evaluate evidence for safe restoration of healthy central nervous system function. Brain research is the exclusive focus; peripheral organ outcomes are not proxies for neurological recovery.
 
 **Current status:** Active hypothesis generation and evidence synthesis. No clinically validated pharmacological method for reversing persistent human DXM tolerance has been established.
 
@@ -113,7 +113,8 @@ Community sources such as Reddit and PsychonautWiki may help identify reported p
 | [Selective retention audit](research/2026-12-11-recovery-retention-bias.md) | Cognitive recovery and treatment dropout bias |
 | [Human phenotype endpoint audit](research/2026-12-11-human-phenotype-endpoint-audit.md) | Objective exposure and recovery endpoints |
 | [Reversal evidence synthesis](research/2026-12-11-reversal-evidence-synthesis.md) | Cross tolerance, nutritional research and clinical evidence limits |
-| [Organ recovery endpoint boundary](research/2026-12-11-organ-recovery-endpoint-boundary.md) | Distinguishing physical recovery from neurological restoration |
+| [Organ recovery endpoint boundary](research/2026-12-11-organ-recovery-endpoint-boundary.md) | Historical scope audit |
+| [Human brain morphometry audit](research/2026-12-11-human-brain-morphometry-audit.md) | Anatomical associations, imaging limitations and neuronal injury |
 
 Browse [all research entries](research/), [all figures](diagrams/), and the [competing hypotheses and next questions](state/hypotheses.md).
 
