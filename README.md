@@ -26,7 +26,7 @@ No supplement, medication or combination has demonstrated reversal of persistent
 
 | Evidence domain | Finding | Limitation |
 | --- | --- | --- |
-| Human cross tolerance | A [2021 ACMT conference case abstract](https://pmc.ncbi.nlm.nih.gov/articles/PMC8011778/) describes apparent DXM to ketamine cross tolerance. | Single uncontrolled report; no measured receptor mechanism or long term trajectory. |
+| Human cross tolerance | A [2021 ACMT conference case abstract](https://pmc.ncbi.nlm.nih.gov/articles/PMC8011778/) describes apparent DXM to ketamine cross tolerance. | Inadequate emergency sedation in one report; no verified cessation, dissociation scale, measured receptor mechanism or long term trajectory. |
 | Receptor regulation | A [DXM withdrawal rat model](https://doi.org/10.48048/tis.2026.12104) reports altered hippocampal GluN1 protein and behavior. | Protein abundance does not establish receptor function; no human reversal endpoint. |
 | Nutritional intervention | [Inulin studies](https://pubmed.ncbi.nlm.nih.gov/42022121/) report cognitive and signaling effects in ketamine exposed mice. | Preclinical neurological outcomes, not reversal of drug tolerance. |
 | Neuroprotection | [NAC](https://pubmed.ncbi.nlm.nih.gov/28634445/) and [L-carnitine](https://pubmed.ncbi.nlm.nih.gov/23065140/) have been investigated in experimental injury models. | Prevention or attenuation is not reversal of an established human deficit. |
@@ -36,6 +36,20 @@ No supplement, medication or combination has demonstrated reversal of persistent
 **Interpretation:** Multiple interacting neuroadaptations remain plausible, but none is established as a causal mechanism of persistent human dissociative tolerance. Correcting documented nutritional deficiencies is appropriate for their established indications, not as a tolerance reversal protocol. No evidence based supplement stack or drug rechallenge regimen is established.
 
 See the [full reversal evidence synthesis](research/2026-12-11-reversal-evidence-synthesis.md).
+
+## Direct response, persistence and neurological recovery | 2026-12-12
+
+Several supervised ketamine studies found less dissociation across treatment sessions, while another found no clear decline. The studies do not establish persistence after a drug free interval or a receptor mechanism. The DXM to ketamine case involved emergency sedation, not a measured dissociation response. Track drug response, clinical function while off the drug, and adverse effects as separate outcomes.
+
+| Claim | Evidence needed |
+| --- | --- |
+| Attenuation during repeated exposure | Same outcome, measurement timing and administration context across sessions |
+| Persistent tolerance | Reduced response after a documented interval, with comparable exposure and assessment |
+| Cross tolerance | Prior exposure to one compound predicts a reduced response to another after accounting for drug concentrations, co exposures and clinical context |
+| Reversal | A previously established reduction improves compared with a suitable control, beyond time and differences in exposure or measurement |
+| Neurological recovery | Improvement in objective function while off the drug, beyond practice, selective follow up and other explanations |
+
+See the [direct response endpoint audit](research/2026-12-12-direct-response-endpoint-audit.md).
 
 ## Research figures
 
@@ -114,6 +128,7 @@ Community sources such as Reddit and PsychonautWiki may help identify reported p
 | [Human phenotype endpoint audit](research/2026-12-11-human-phenotype-endpoint-audit.md) | Objective exposure and recovery endpoints |
 | [Reversal evidence synthesis](research/2026-12-11-reversal-evidence-synthesis.md) | Cross tolerance, nutritional research and clinical evidence limits |
 | [Organ recovery endpoint boundary](research/2026-12-11-organ-recovery-endpoint-boundary.md) | Historical scope audit |
+| [Direct response endpoint audit](research/2026-12-12-direct-response-endpoint-audit.md) | Within course attenuation versus persistent or cross tolerance |
 | [Human brain morphometry audit](research/2026-12-11-human-brain-morphometry-audit.md) | Anatomical associations, imaging limitations and neuronal injury |
 
 Browse [all research entries](research/), [all figures](diagrams/), and the [competing hypotheses and next questions](state/hypotheses.md).

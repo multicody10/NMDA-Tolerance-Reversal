@@ -198,3 +198,14 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 - **C-KET-MRI-2024 (C):** PMID 38816028, <https://pubmed.ncbi.nlm.nih.gov/38816028/>. 95 patients and 169 controls; lower cortical thickness in 26 of 68 regions; 44 patients reused from earlier imaging. No serial recovery measure.
 - **C-KET-CHESTERS-2021 (C):** PMID 34228135, <https://pubmed.ncbi.nlm.nih.gov/34228135/>. 17 users versus 19 controls with other drug exposure; lower regional volumes including caudate, no corrected cortical thickness differences. Imperfect exposure matching and no longitudinal measurement.
 - **C-KET-LIANG-2020 (C):** PMID 32498030, <https://pubmed.ncbi.nlm.nih.gov/32498030/>. Imaging sample 80 users and 46 controls, negative urine screening at imaging, greater combined caudate volume in users. MRI noncompleters performed worse on several cognitive measures. No serial scans or cellular localization. [Audit](../research/2026-12-11-human-brain-morphometry-audit.md).
+
+## Direct drug response versus persistence | 2026-12-12
+
+| Dataset ID | Primary source | Endpoint | Inference limit |
+| --- | --- | --- | --- |
+| KET-PHILLIPS-2019 | Phillips et al., [PMID 30922101](https://pubmed.ncbi.nlm.nih.gov/30922101/); [PMID 33343241](https://pubmed.ncbi.nlm.nih.gov/33343241/) is a reprint, not independent | CADSS change fell from 18.0 to 4.6, first versus seventh infusion, 20 paired observations, p=.001 | Repeated phase open label; no comparable off treatment test of persistence |
+| KET-SHIROMA-2020 | Shiroma et al., [PMID 32591498](https://pubmed.ncbi.nlm.nih.gov/32591498/), PMC7319954 | No significant serial change in peak ketamine CADSS, p=.11; active comparator trial | Inconclusive for attenuation; not an equivalence or post cessation result |
+| KET-ABDALLAH-2022 | Abdallah et al., [PMID 35046508](https://pubmed.ncbi.nlm.nih.gov/35046508/), PMC8767037 | Peak CADSS attenuation from first to eighth session, Fig. 3B; randomized PTSD cohort | No response assessment after a gap at comparable exposure demonstrated by this contrast |
+| ESK-TRANSFORM2-CHEN | Chen et al., [PMID 35022754](https://pubmed.ncbi.nlm.nih.gov/35022754/), PMC9017766; secondary analysis of parent trials | Peak CADSS decreased during TRANSFORM-2 without clear loss of the depression score advantage | Same parent dataset; mood and acute dissociation are separate |
+| DXM-KET-ACMT-2021 | [ACMT abstract 096](https://pmc.ncbi.nlm.nih.gov/articles/PMC8011778/) | Inadequate emergency ketamine sedation in one patient with chronic DXM exposure | Uncontrolled acute observation, not quantified dissociation or documented persistent cross tolerance |
+| PCP-PRIMATE-1982 | [PMID 7117133](https://pubmed.ncbi.nlm.nih.gov/7117133/) | Small primate experiment; task measured tolerance no longer detected after four days without PCP | Learned behavior in three rhesus monkeys, not human dissociation or a recovery schedule |
