@@ -71,6 +71,65 @@ def source_label(url):
         return "GitHub"
     return host.removeprefix("www.") or "Source"
 
+
+SOURCE_PREFIX = re.compile(r"(?i)(?<!\S)(?:\*\*|__)?(?:sources?|references?|citations?)(?:\*\*|__)?\s*:(?:\*\*|__)?[ \t]*")
+MASKED_SOURCE = re.compile(r"\[[^\]\n]+\]\(<https?://[^\s<>]+>\)")
+
+def source_subtext(text):
+    """Format explicit citation lines without changing citations in running prose."""
+    lines = []
+    bibliography = False
+    in_fence = False
+    for line in text.split("\n"):
+        if line.lstrip().startswith("\x60\x60\x60"):
+            in_fence = not in_fence
+            bibliography = False
+            lines.append(line)
+            continue
+        if in_fence:
+            lines.append(line)
+            continue
+        stripped = line.strip()
+        prefix = SOURCE_PREFIX.match(stripped)
+        if prefix and not stripped[prefix.end():]:
+            bibliography = True
+            continue
+        links = list(MASKED_SOURCE.finditer(line))
+        if not stripped or stripped.startswith("#"):
+            bibliography = False
+        marker = SOURCE_PREFIX.search(line) if links else None
+        if marker and any(link.start() <= marker.start() < link.end() for link in links):
+            marker = None
+        subtext = stripped.startswith("-# ")
+        only_links = bool(links) and not re.sub(r"[\s,;.]|\band\b", "", MASKED_SOURCE.sub("", line))
+        if not links or not (marker or subtext or bibliography or only_links):
+            lines.append(line)
+            continue
+        if marker:
+            before = line[:marker.start()].rstrip()
+            if before and before != "-#":
+                lines.append(before)
+            body = line[marker.end():].strip()
+        else:
+            body = stripped.removeprefix("-# ").strip()
+        matches = list(MASKED_SOURCE.finditer(body))
+        if not matches:
+            lines.append("-# " + body)
+            continue
+        pieces = [body[:matches[0].start()], matches[0].group()]
+        end = matches[0].end()
+        for match in matches[1:]:
+            gap = body[end:match.start()].strip()
+            gap = re.sub(r"(?:[,;]\s*|\band\s*)+$", "", gap, flags=re.IGNORECASE).strip()
+            if gap:
+                pieces.append(" " + gap.lstrip(",;").strip())
+            pieces.extend((", ", match.group()))
+            end = match.end()
+        pieces.append(body[end:])
+        lines.append("-# " + "".join(pieces).strip())
+    return "\n".join(lines)
+
+
 def discord_format(text):
     def replace(match):
         masked = match.group("masked_angle") or match.group("masked_bare")
@@ -86,7 +145,7 @@ def discord_format(text):
             suffix = url[len(clean):]
             url = clean
         return f"[{source_label(url)}](<{url}>){suffix}"
-    return LINK_TOKEN.sub(replace, editorial_style(text))
+    return source_subtext(LINK_TOKEN.sub(replace, editorial_style(text)))
 
 
 def send(content, image=None):

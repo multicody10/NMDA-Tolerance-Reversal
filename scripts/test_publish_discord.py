@@ -31,7 +31,7 @@ class EditorialStyleTests(unittest.TestCase):
 
     def test_source_links(self):
         text = "Sources: <https://pubmed.ncbi.nlm.nih.gov/123/> https://pmc.ncbi.nlm.nih.gov/articles/PMC456/."
-        expected = "Sources: [PMID 123](<https://pubmed.ncbi.nlm.nih.gov/123/>) [PMC456](<https://pmc.ncbi.nlm.nih.gov/articles/PMC456/>)."
+        expected = "-# [PMID 123](<https://pubmed.ncbi.nlm.nih.gov/123/>), [PMC456](<https://pmc.ncbi.nlm.nih.gov/articles/PMC456/>)."
         self.assertEqual(discord_format(text), expected)
         self.assertEqual(discord_format(expected), expected)
         self.assertEqual(list(chunks(text)), [expected])
@@ -59,7 +59,25 @@ class EditorialStyleTests(unittest.TestCase):
         send("https://doi.org/10.1234/example")
         payload = json.loads(mock_open.call_args.args[0].data)
         self.assertEqual(payload["flags"], 4)
-        self.assertEqual(payload["content"], "[DOI](<https://doi.org/10.1234/example>)")
+        self.assertEqual(payload["content"], "-# [DOI](<https://doi.org/10.1234/example>)")
+
+
+
+    def test_subtext_annotations_and_commas(self):
+        raw = "Sources: <https://pubmed.ncbi.nlm.nih.gov/123/> <https://pmc.ncbi.nlm.nih.gov/articles/PMC456/> (abstract 096) and <https://pubmed.ncbi.nlm.nih.gov/789/>"
+        expected = "-# [PMID 123](<https://pubmed.ncbi.nlm.nih.gov/123/>), [PMC456](<https://pmc.ncbi.nlm.nih.gov/articles/PMC456/>) (abstract 096), [PMID 789](<https://pubmed.ncbi.nlm.nih.gov/789/>)"
+        self.assertEqual(discord_format(raw), expected)
+        self.assertEqual(discord_format(expected), expected)
+
+    def test_bibliography_and_inline_source(self):
+        raw = "Sources:\nInulin: <https://pubmed.ncbi.nlm.nih.gov/123/>\n\nClaim. Source: <https://doi.org/10.1234/example>."
+        expected = "-# Inulin: [PMID 123](<https://pubmed.ncbi.nlm.nih.gov/123/>)\n\nClaim.\n-# [DOI](<https://doi.org/10.1234/example>)."
+        self.assertEqual(discord_format(raw), expected)
+        self.assertEqual(discord_format(expected), expected)
+
+    def test_existing_inline_link_and_code(self):
+        raw = "Read [this paper](<https://doi.org/10.1234/example>) for context.\n\x60\x60\x60\nSources: <https://example.org>\n\x60\x60\x60"
+        self.assertEqual(discord_format(raw), raw)
 
 
 if __name__ == "__main__":
