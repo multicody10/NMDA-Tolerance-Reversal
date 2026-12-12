@@ -9,7 +9,7 @@ Higher level claims must cite the source and the measured endpoint. These rows a
 | Human case report | Olives et al., [PMID 30903576](https://pubmed.ncbi.nlm.nih.gov/30903576/) | Escalation and bromide related lab interference during ongoing use | Quantified parent/metabolite disposition and post cessation trajectory |
 | Human longitudinal observational | Tang et al., [PMID 31470241](https://pubmed.ncbi.nlm.nih.gov/31470241/) | Cognitive testing at baseline and 12 weeks after ketamine cessation | Causal recovery or DXM specific mechanism |
 | Animal experiment | Bates and Trujillo, [PMID 37290599](https://pubmed.ncbi.nlm.nih.gov/37290599/) | Rat DXM locomotor sensitization and separate post abstinence cognitive tasks | Human subjective response or generalized impairment |
-| Animal rescue experiment | Pratelli et al., [PMC11427679](https://pmc.ncbi.nlm.nih.gov/articles/PMC11427679/), Fig. 6 | Post PCP mouse memory and cell phenotype rescue without locomotor rescue | Human efficacy, long term clinical safety or DXM specificity |
+| Animal rescue experiment | Pratelli et al., [PMC11427679](https://pmc.ncbi.nlm.nih.gov/articles/PMC11427679/), Figs. 6 and 7 | Post PCP memory and transmitter phenotype improved with both interventions; locomotor sensitization attenuated only with delayed circuit manipulation | No attenuated response endpoint, human efficacy, long term clinical safety or DXM specificity |
 
 This targeted audit identified no controlled human intervention for established adult post DXM cognitive or neurological deficits. No cell culture or computational result currently fills that gap. Community reports are not clinical evidence. Prevention studies remain separately indexed in the [endpoint audit](../research/2026-12-06-endpoint-audit.md).
 
@@ -249,3 +249,9 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | --- | --- | --- | --- |
 | KET-LIVINGSTON-1978 | [PMID 698482](https://pubmed.ncbi.nlm.nih.gov/698482/), [PMC1668251](https://pmc.ncbi.nlm.nih.gov/articles/PMC1668251/), DOI 10.1111/j.1476-5381.1978.tb08641.x; treat the same authors' preliminary proceedings as related, not independent | Male Wistar rats, repeated ketamine or saline, same challenge on day 11; shorter sleep with faster decline of ketamine and norketamine. Brain concentration figures use four rats per group per time point. | No matched brain exposure experiment, selective receptor manipulation, prolonged gap or direct reversibility test. |
 | KET-MARIETTA-1976 | [PMID 1271278](https://pubmed.ncbi.nlm.nih.gov/1271278/), primary abstract verified | Prior ketamine increased microsomal metabolism. After intravenous ketamine, later rat responses were shorter but loss of righting duration and early brain and plasma exposure did not show a detected difference. | Denominators and null precision not verified; different endpoint conditions, no prolonged cessation or reversal test. |
+
+## Delayed circuit manipulation and endpoint direction | 2026-12-12
+
+| Dataset | Primary source | Result and limits |
+| --- | --- | --- |
+| PCP-PRATELLI-2024, same dataset family as prior entry | [Figure 1](https://www.nature.com/articles/s41467-024-52451-x#Fig1), [Figure 6](https://www.nature.com/articles/s41467-024-52451-x#Fig6), [Figure 7](https://www.nature.com/articles/s41467-024-52451-x#Fig7) | Selective GAD1 suppression before PCP blocked acquisition of locomotor sensitization; delayed prelimbic parvalbumin cell activation reduced the exaggerated motor response and improved memory. Delayed clozapine improved memory without detectable motor rescue. No exposure matched attenuated drug response or receptor mechanism; group rescue does not demonstrate durable individual reversal. |

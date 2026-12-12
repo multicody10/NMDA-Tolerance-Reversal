@@ -12,6 +12,10 @@
 
 The [anesthetic tolerance audit](../research/2026-12-12-ketamine-anesthetic-tolerance-disposition.md) separates a measured drop in response duration from downstream markers. Two experiments support faster metabolism, but the hypnosis finding differs by protocol. Next, look for a repeated ketamine experiment that pairs a central response with comparable parent drug and metabolite exposure in the brain, ideally with a selective receptor or circuit perturbation after the response has already declined. If only return of righting, analgesia, cognition, or motor sensitization was measured, name that endpoint rather than equating it with dissociation. Preserve the independent DXM mechanism and established reversal priorities.
 
+## Next comparison after the circuit rescue audit
+
+The [circuit rescue audit](../research/2026-12-12-prefrontal-circuit-rescue-endpoint-audit.md) identifies a delayed causal manipulation that changed PCP sensitization but does not test tolerance to DXM or ketamine. Carry forward the endpoint distinction. For the next focused pass, find a primary DXM or ketamine study with a diminished central response and check for a comparator and documented pre intervention attenuation under comparable exposure conditions. If a supplement study measures only memory, exposure prevention or a molecular marker, do not count it as reversal. Do not repeat the Figure 6 and 7 comparison without new data.
+
 ## Previous queue and supporting leads
 
 

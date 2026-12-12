@@ -125,6 +125,8 @@ Community sources such as Reddit and PsychonautWiki may help identify reported p
 
 Two rat experiments linked prior ketamine exposure to faster metabolism, but only one found shorter hypnosis. This makes drug exposure a plausible alternative to changes in neural sensitivity for selected responses, not a demonstrated cause of persistent human tolerance. See the [ketamine anesthetic tolerance audit](research/2026-12-12-ketamine-anesthetic-tolerance-disposition.md).
 
+In the [prefrontal circuit rescue audit](research/2026-12-12-prefrontal-circuit-rescue-endpoint-audit.md), a delayed circuit intervention attenuated exaggerated PCP motor responses in mice, whereas a separate intervention improved memory without measurably changing that motor response. This demonstrates that the outcome and the intervention matter. It does not show reversal of a diminished DXM or ketamine response.
+
 ## Research archive
 
 | Entry | Focus |
