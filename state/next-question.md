@@ -10,6 +10,10 @@
 
 The [SUSTAIN-3 restart audit](../research/2026-12-12-esketamine-treatment-gap-audit.md) did not verify matched dissociation scores and measured exposure across reinitiation. Do not repeat the public SUSTAIN-3 search unless an amended protocol or additional measurement inventory appears. Next, check public protocols and data specifications for TRANSFORM-2 and SUSTAIN-1 for participant level linkage of serial CADSS to actual same visit plasma exposure. If only a modeled exposure or a between participant association is available, label that distinction. If the data are suitable, the contrast still addresses attenuation during maintenance or induction, not persistence across a documented gap. In parallel with this research direction, preserve the independent adult DXM neurological recovery priority.
 
+## Current priority after paired exposure audit | 2026-12-12
+
+[TRANSFORM-2](../research/2026-12-12-transform2-paired-exposure-audit.md) scheduled contemporaneous CADSS and plasma sampling on days 4 and 22 during treatment. The inventory supports feasibility; participant records and usable pair counts remain unverified. Do not repeat this inventory audit or seek external access without authorization. No documented prolonged treatment gap is represented by this contrast. Return to the adult DXM function track: check existing documented adult cessation cases for serial standardized cognitive outcomes, objective exposure measures and functional corroboration within the same person. Focus first on whether the primary adult cognitive retest describes domain level changes and independent timing or exposure verification beyond previously indexed summaries. If the primary source does not add a usable result, move to a distinct cohort or endpoint rather than republishing the same gap.
+
 ## Earlier questions and search guardrails
 
 ### Prior direct human function question | 2026-12-07

@@ -51,6 +51,8 @@ Several supervised ketamine studies found less dissociation across treatment ses
 
 See the [direct response endpoint audit](research/2026-12-12-direct-response-endpoint-audit.md). A [separate restart audit](research/2026-12-12-esketamine-treatment-gap-audit.md) found that SUSTAIN-3 reports dissociation as an adverse event, but does not document paired dissociation scores and measured drug exposure across the gap.
 
+A [paired exposure audit](research/2026-12-12-transform2-paired-exposure-audit.md) identified two visits in TRANSFORM-2 with blood collection and dissociation scoring scheduled at the same time. The comparison could test attenuation during treatment if the individual records can be paired. It does not test persistence after cessation.
+
 ## Research figures
 
 ### Transmitter phenotype changes
@@ -129,6 +131,7 @@ Community sources such as Reddit and PsychonautWiki may help identify reported p
 | [Reversal evidence synthesis](research/2026-12-11-reversal-evidence-synthesis.md) | Cross tolerance, nutritional research and clinical evidence limits |
 | [Organ recovery endpoint boundary](research/2026-12-11-organ-recovery-endpoint-boundary.md) | Historical scope audit |
 | [Esketamine treatment gap audit](research/2026-12-12-esketamine-treatment-gap-audit.md) | Linked human trials and the missing restart measurements |
+| [TRANSFORM-2 paired exposure audit](research/2026-12-12-transform2-paired-exposure-audit.md) | Candidate clinical dataset for separating exposure from acute response |
 | [Direct response endpoint audit](research/2026-12-12-direct-response-endpoint-audit.md) | Within course attenuation versus persistent or cross tolerance |
 | [Human brain morphometry audit](research/2026-12-11-human-brain-morphometry-audit.md) | Anatomical associations, imaging limitations and neuronal injury |
 
