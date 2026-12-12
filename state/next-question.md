@@ -16,6 +16,10 @@ The [anesthetic tolerance audit](../research/2026-12-12-ketamine-anesthetic-tole
 
 The [circuit rescue audit](../research/2026-12-12-prefrontal-circuit-rescue-endpoint-audit.md) identifies a delayed causal manipulation that changed PCP sensitization but does not test tolerance to DXM or ketamine. Carry forward the endpoint distinction. For the next focused pass, find a primary DXM or ketamine study with a diminished central response and check for a comparator and documented pre intervention attenuation under comparable exposure conditions. If a supplement study measures only memory, exposure prevention or a molecular marker, do not count it as reversal. Do not repeat the Figure 6 and 7 comparison without new data.
 
+## Secondary branch: norepinephrine and stress reactivity
+
+The [DXM norepinephrine audit](../research/2026-12-12-dxm-norepinephrine-autonomic-evidence.md) verifies direct transporter inhibition in cells, acute cardiovascular effects in people, and transient autonomic signs in a published withdrawal case. None measured persistent norepinephrine elevation. A useful study would pair verified cessation with separately measured resting and stress evoked responses, accounting for medication and stimulant use. Keep this secondary to direct tolerance mechanisms unless the study pairs autonomic measures with a measured change in DXM or ketamine response.
+
 ## Previous queue and supporting leads
 
 

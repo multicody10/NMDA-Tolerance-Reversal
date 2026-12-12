@@ -127,6 +127,8 @@ Two rat experiments linked prior ketamine exposure to faster metabolism, but onl
 
 In the [prefrontal circuit rescue audit](research/2026-12-12-prefrontal-circuit-rescue-endpoint-audit.md), a delayed circuit intervention attenuated exaggerated PCP motor responses in mice, whereas a separate intervention improved memory without measurably changing that motor response. This demonstrates that the outcome and the intervention matter. It does not show reversal of a diminished DXM or ketamine response.
 
+The [DXM norepinephrine audit](research/2026-12-12-dxm-norepinephrine-autonomic-evidence.md) distinguishes transporter inhibition in cells and acute human cardiovascular effects from any sustained change after cessation. Persistent baseline norepinephrine elevation and its relationship to tolerance remain unverified.
+
 ## Research archive
 
 | Entry | Focus |

@@ -255,3 +255,11 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Dataset | Primary source | Result and limits |
 | --- | --- | --- |
 | PCP-PRATELLI-2024, same dataset family as prior entry | [Figure 1](https://www.nature.com/articles/s41467-024-52451-x#Fig1), [Figure 6](https://www.nature.com/articles/s41467-024-52451-x#Fig6), [Figure 7](https://www.nature.com/articles/s41467-024-52451-x#Fig7) | Selective GAD1 suppression before PCP blocked acquisition of locomotor sensitization; delayed prelimbic parvalbumin cell activation reduced the exaggerated motor response and improved memory. Delayed clozapine improved memory without detectable motor rescue. No exposure matched attenuated drug response or receptor mechanism; group rescue does not demonstrate durable individual reversal. |
+
+## DXM norepinephrine transporter and human autonomic outcomes | 2026-12-12
+
+| Dataset | Primary source | Endpoint and limit |
+| --- | --- | --- |
+| DXM-RICKLI-NET | [PMC5773950](https://pmc.ncbi.nlm.nih.gov/articles/PMC5773950/) | Human NET and SERT uptake inhibition in cultured cells. No lasting post exposure effect or in vivo basal norepinephrine measure. |
+| DXM-REISSIG-2012 | [PMID 22526529](https://pubmed.ncbi.nlm.nih.gov/22526529/), [PMC3652430](https://pmc.ncbi.nlm.nih.gov/articles/PMC3652430/) | Controlled acute study, 12 participants. Blood pressure and heart rate assessed before dosing and up to six hours afterward; increased cardiovascular measures and subjective stimulation. No norepinephrine assay, dependence cohort or cessation trajectory. |
+| D-DXM-MUTSCHLER-2010, previously indexed | [PMC2925345](https://pmc.ncbi.nlm.nih.gov/articles/PMC2925345/) | Raised blood pressure, heart rate and sweating day one normalized day two in one case. No serial catecholamine measure or verified longer term autonomic trajectory. |
