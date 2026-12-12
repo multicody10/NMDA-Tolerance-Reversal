@@ -28,6 +28,10 @@ The [Yale chart series](../research/2026-12-12-iv-ketamine-restart-mood-versus-d
 
 The [Sumra analysis](../research/2026-12-12-ketamine-metabolite-dissociation-endpoint-audit.md) shows why raw dissociation scores and changes from baseline must not be substituted for one another. Require a common pre infusion and peak scale, measured parent and metabolite exposure at the same visits, and a prespecified within person comparison. Keep public trial inventories ahead of new broad searches. Check the interval before calling any contrast a persistence or reversal test.
 
+## Follow up after the DXM metabolism audit
+
+The [DXM metabolism studies](../research/2026-12-12-dxm-metabolism-versus-tolerance.md) establish that acute effects can change as disposition changes but cannot explain acquired tolerance. Look for existing supervised records with repeated parent DXM and dextrorphan assays, the same response endpoint and a documented interval. Differentiate total from unconjugated dextrorphan and document co medication and assay timing. If no such DXM dataset is publicly described, record the bounded gap and return to the parallel ketamine cohort inventory rather than repeating the same two abstracts.
+
 ## Previous queue and supporting leads
 
 

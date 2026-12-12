@@ -275,3 +275,10 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Dataset | Source and linkage | Endpoint | Limit |
 | --- | --- | --- | --- |
 | KET-GRUNEBAUM-SUMRA | [Sumra et al., PMID 38573154](https://pubmed.ncbi.nlm.nih.gov/38573154/), [full article](https://pmc.ncbi.nlm.nih.gov/articles/PMC11053360/); secondary analysis of the Grunebaum trial, not new enrollment | 40 assigned ketamine, 28 sampled immediately after infusion. Norketamine and next day CADSS change rho = −.36, p = .064; after omitting one observation rho = −.47, p = .013, n = 27. Dehydronorketamine associated with raw 40 minute CADSS but did not show a clear association with 40 minute change. | Exploratory correlations without covariate adjustment or multiplicity correction; one active infusion, no comparable exposure across sessions or gap. |
+
+## Human acute DXM disposition and response | 2026-12-12
+
+| Dataset | Source | Endpoint | Limits |
+| --- | --- | --- | --- |
+| DXM-ZAWERTAILO-PHENOTYPE | [PMID 9690700](https://pubmed.ncbi.nlm.nih.gov/9690700/), primary abstract | Pilot, four typical and two poor CYP2D6 metabolizers; tracking, sedation and other reported effects differed at the same administered amount. | No within person tolerance contrast; exposure matching and complete methods not verified. |
+| DXM-ZAWERTAILO-PERTURBATION | [PMID 20041473](https://pubmed.ncbi.nlm.nih.gov/20041473/), primary abstract; same research group, participant overlap not established | Eight healthy volunteers, single blind within person comparison, six hour measurements. Altered metabolism shifted parent DXM and dextrorphan in opposite directions and changed acute subjective effects. | No attribution to either compound individually, direct receptor measure, established tolerance or drug cessation trajectory. |

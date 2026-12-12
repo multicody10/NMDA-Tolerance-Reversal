@@ -133,6 +133,8 @@ A [Yale intravenous ketamine cohort audit](research/2026-12-12-iv-ketamine-resta
 
 A [ketamine metabolite audit](research/2026-12-12-ketamine-metabolite-dissociation-endpoint-audit.md) found that a next day norketamine association depended on one observation, and that a dehydronorketamine association depended on whether dissociation was measured as a raw score or a change from baseline. These exploratory single infusion results do not identify a cause of tolerance.
 
+A [human DXM metabolism audit](research/2026-12-12-dxm-metabolism-versus-tolerance.md) found that acute effects differ with CYP2D6 activity and the parent drug to metabolite profile. The studies do not demonstrate acquired metabolic change, persistent tolerance or reversal.
+
 ## Research archive
 
 | Entry | Focus |
