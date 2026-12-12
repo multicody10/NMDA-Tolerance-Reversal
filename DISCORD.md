@@ -4,6 +4,15 @@ Research entries are written in Discord compatible Markdown under `research/`. S
 
 Use spaces in compound words, not hyphens, and do not use em dashes in original prose. Preserve scientific identifiers and URLs. Use descriptive masked source links with angle brackets around the destination, for example `[PMID 12345678](<https://pubmed.ncbi.nlm.nih.gov/12345678/>)` or `[Study title](<https://doi.org/10.1234/example>)`. The publisher automatically masks bare and angle bracketed HTTP(S) links using short source labels, preserves existing labels, and sets Discord's SUPPRESS_EMBEDS flag. Explicit source and reference lines are rendered as Discord subtext (`-# `), without a `Sources:` or `References:` prefix. Multiple links are separated by plain text commas outside the link markup, for example `-# [PMID 123](<https://pubmed.ncbi.nlm.nih.gov/123/>), [PMID 456](<https://pubmed.ncbi.nlm.nih.gov/456/>)`. Citation annotations and ordinary inline prose links are retained. Citation lines immediately follow their paragraph without an empty line above, and one empty line follows each citation group before the next paragraph. Across separate Discord messages, a zero width space preserves the blank line when either message has room within the character limit. Use `#` for the report title and `##` for major sections such as Question, Human evidence, Interpretation and Next question, with body text on the next line. The publisher automatically promotes these structural bold labels to headings. Do not insert empty lines immediately before major headings; retain blank lines between ordinary paragraphs and after citation groups before ordinary prose. Keep minor bold lead-ins and the Search note inline. Message limits are checked after formatting. Existing research Markdown is not rewritten.
 
+## Each new finding
+
+Put the evidence and its citations first. Then add both of these headings below that finding:
+
+- **Criticism:** Be blunt, sardonic and specific about what the evidence fails to show. Swear when it makes the point better, not just louder. Name the missing control, weak endpoint or unjustified leap. Criticize claims and methods, not people, and do not invent a flaw to meet the tone.
+- **Wishful Thinking:** Say what might follow if the result holds up, how it could help explain or reverse established DXM or ketamine tolerance, and what observation would support or kill the idea. Label speculation as speculation. Do not frame it as personal treatment advice.
+
+Use `### Criticism` and `### Wishful Thinking` under a finding, or `##` for a standalone section. Preserve these headings in Discord, use a message break if needed to stay under 2,000 characters, and do not replay prior posts just to retrofit the format.
+
 ## One time setup
 
 1. Regenerate the Discord webhook token if it has been shared outside your private environment.
