@@ -36,6 +36,10 @@ The [DXM metabolism studies](../research/2026-12-12-dxm-metabolism-versus-tolera
 
 The [AXS-05 evidence audit](../research/2026-12-12-dxm-repeated-exposure-regulatory-audit.md) identifies repeated plasma assays in mice and a large human mood trial, not a paired human DXM tolerance dataset. Do not count the FDA review editions as independent datasets. Reopen this lead only if participant level data specifications or a new publication verify aligned response and analyte measurements. Return to existing ketamine trial protocols and look for the same scale at baseline and peak across maintenance or restart, with measured drug and metabolites. Preserve the independent DXM question.
 
+## Follow up after identifying aligned IV ketamine visits
+
+[Singh NCT01627782](../research/2026-12-12-iv-ketamine-aligned-exposure-and-response.md) reports parent drug and norketamine plasma sampling and acute dissociation on days 1 and 15 of the blinded course. Audit the public supplement or dataset inventory for exact collection times, participant linkage, usable paired observations and delayed phase measurements. Do not treat group summaries as an exposure adjusted within person result or repeat the abstract search. If no suitable data are publicly verified, retain the bounded feasibility result and return to a distinct candidate.
+
 ## Previous queue and supporting leads
 
 

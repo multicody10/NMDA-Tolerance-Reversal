@@ -289,3 +289,9 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | --- | --- | --- | --- |
 | DXM-AXS-TM003 | [FDA Table 6](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/215430Orig1s000MultidisciplineR.pdf#page=47), [methods](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/215430Orig1s000MultidisciplineR.pdf#page=52); study 036629-1, same study across review editions | Adult CD-1 mice, day 1 and day 90 group plasma measures. Parent DXM and dextrorphan declined with the combination but not substantially with DXM alone. Main groups generally 16 per sex; separate satellite groups, per time point usable sample count not verified. | No brain exposure, paired tolerance outcome, or documented challenge after the four week recovery interval. |
 | DXM-AXS-GEMINI | Iosifescu et al., [PMID 35649167](https://pubmed.ncbi.nlm.nih.gov/35649167/), NCT04019704 | 327 randomized, six week depression outcome under combination versus placebo. | No verified repeated matched exposure and dissociation, interruption test or DXM only comparison. |
+
+## Measured IV ketamine and acute response in the same trial | 2026-12-12
+
+| Dataset | Primary source | Endpoint | Limit |
+| --- | --- | --- | --- |
+| KET-SINGH-IV-FREQUENCY | [PMID 27056608](https://pubmed.ncbi.nlm.nih.gov/27056608/), DOI 10.1176/appi.ajp.2016.16010037, [NCT01627782](https://clinicaltrials.gov/study/NCT01627782) | 68 randomized, 67 treated. Day 1 and 15 plasma ketamine and norketamine summaries were similar; 40 minute mean CADSS fell from 9.6 to 4.3 and 5.3 to 3.4 in the two active arms. | Clinical trial total is not the paired analytic denominator. No verified joint individual comparison, matched concentration at score time, or paired exposure and CADSS across a documented gap. |

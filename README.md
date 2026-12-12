@@ -137,6 +137,8 @@ A [human DXM metabolism audit](research/2026-12-12-dxm-metabolism-versus-toleran
 
 A [repeated DXM exposure audit](research/2026-12-12-dxm-repeated-exposure-regulatory-audit.md) found a mouse DXM only arm without a substantial fall in plasma parent or dextrorphan exposure by day 90. The corresponding human drug development record did not link repeated dissociation measurements to exposure. Neither tests persistent tolerance or reversal.
 
+A [paired visit IV ketamine audit](research/2026-12-12-iv-ketamine-aligned-exposure-and-response.md) found less dissociation with similar group plasma summaries for ketamine and norketamine on days 1 and 15 in the same trial. This is a useful lead for attenuation during treatment, not an individual exposure matched analysis or a restart result.
+
 ## Research archive
 
 | Entry | Focus |
