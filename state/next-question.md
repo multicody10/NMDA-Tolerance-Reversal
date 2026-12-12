@@ -1,4 +1,15 @@
-# Next discriminating question | 2026-12-12
+# Research priorities and next discriminating question | 2026-12-12
+
+## Active queue: mechanism and reversal
+
+**First question:** Among the primary DXM and ketamine studies already indexed, did any selective receptor or circuit perturbation change an established reduction in a directly measured drug response, or did it change only a surrogate such as protein abundance, memory or locomotion? Check the experimental sequence, exposure measurements and controls before attributing tolerance to the perturbation. Treat PCP evidence as comparative only.
+
+**Reversal evidence:** Give priority to controlled studies in which the deficit was established before an intervention began, including any published work on supplements or combinations. Record the dose independent outcome definition, comparator, exposure measurements where relevant, safety and durability. Distinguish direct reversal, prevention and objective neurological recovery. No protocols for personal use.
+
+**Keep separate:** Within treatment response changes and persistence after a documented gap can support different conclusions. The archived human exposure and cessation leads remain open, but acute toxicity reports are out of scope unless they directly distinguish an active tolerance hypothesis.
+
+## Previous queue and supporting leads
+
 
 **Do existing clinical datasets measure the same acute response at comparable drug exposure before and after a documented treatment gap?** The latest [direct response audit](../research/2026-12-12-direct-response-endpoint-audit.md) found human results for repeated sessions, but not a comparable measurement after verified cessation. Prioritize existing supervised clinical datasets and their supplements or registry results. Do not propose a personal drug rechallenge.
 

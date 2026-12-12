@@ -2,7 +2,12 @@
 
 An open, cumulative research project investigating persistent neuroadaptations following repeated dextromethorphan (DXM), ketamine, phencyclidine (PCP) and related dissociative NMDA receptor antagonist exposure.
 
-**Research objective:** Establish whether persistent tolerance associated with DXM, ketamine and PCP is biologically reversible, identify its causal mechanisms and evaluate evidence for safe restoration of healthy central nervous system function. Brain research is the exclusive focus; peripheral organ outcomes are not proxies for neurological recovery.
+## Research objectives
+
+1. **Identify what causes DXM and ketamine tolerance.** Distinguish changes in drug or metabolite exposure from changes in receptors, subunits, signaling molecules and the circuits they affect. Prioritize mechanisms shown to change a measured tolerance outcome, not just a marker that changes after exposure.
+2. **Determine whether established tolerance can be reversed.** Evaluate interventions, including supplements and combinations, against controlled evidence collected after tolerance was established. Distinguish reversal from prevention, symptom relief or ordinary changes during cessation. Evidence for one compound or outcome does not establish reversal for the other.
+
+PCP and other compounds are comparators where they help test a specific mechanism. Objective brain function during cessation is tracked separately from drug response. Acute toxicity and peripheral outcomes are not proxies for either goal.
 
 **Current status:** Active hypothesis generation and evidence synthesis. No clinically validated pharmacological method for reversing persistent human DXM tolerance has been established.
 
