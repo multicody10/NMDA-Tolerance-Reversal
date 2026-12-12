@@ -74,6 +74,7 @@ def source_label(url):
 
 SOURCE_PREFIX = re.compile(r"(?i)(?<!\S)(?:\*\*|__)?(?:sources?|references?|citations?)(?:\*\*|__)?\s*:(?:\*\*|__)?[ \t]*")
 MASKED_SOURCE = re.compile(r"\[[^\]\n]+\]\(<https?://[^\s<>]+>\)")
+DISCORD_HEADING = re.compile(r"^#{1,3}[ \t]+\S")
 
 
 def is_source_line(line):
@@ -110,7 +111,7 @@ def space_discord_messages(sections):
     messages = list(sections)
     for i in range(len(messages) - 1):
         if (not is_source_line(sections[i].rstrip().split("\n")[-1])
-                or sections[i + 1].startswith("## ")):
+                or DISCORD_HEADING.match(sections[i + 1])):
             continue
         # Discord may trim empty trailing lines; a zero width space keeps the line.
         if len(messages[i].encode("utf-16-le")) // 2 + 2 <= MAX_CONTENT:
@@ -185,24 +186,34 @@ MAJOR_SECTION = re.compile(
 )
 
 def section_headings(text):
+    """Keep Discord headings flush with adjacent text without touching code blocks."""
     lines = []
     in_fence = False
+    after_heading = False
+
+    def is_spacer(line):
+        return not line.strip().strip("\u200b").strip()
+
     for line in text.split("\n"):
+        if after_heading and is_spacer(line):
+            continue
+        after_heading = False
         if line.lstrip().startswith("\x60\x60\x60"):
             in_fence = not in_fence
             lines.append(line)
             continue
-        match = None if in_fence else MAJOR_SECTION.fullmatch(line)
-        if match:
-            while lines and not lines[-1].strip():
-                lines.pop()
-            lines.append("## " + match.group(1))
-            if match.group(2):
-                lines.append(match.group(2))
-        elif not in_fence and line.startswith("## "):
-            while lines and not lines[-1].strip():
-                lines.pop()
+        if in_fence:
             lines.append(line)
+            continue
+        match = MAJOR_SECTION.fullmatch(line)
+        if match or DISCORD_HEADING.match(line):
+            while lines and is_spacer(lines[-1]):
+                lines.pop()
+            lines.append("## " + match.group(1) if match else line)
+            if match and match.group(2):
+                lines.append(match.group(2))
+            else:
+                after_heading = True
         else:
             lines.append(line)
     return "\n".join(lines)
