@@ -1,6 +1,7 @@
 import unittest
 
-from publish_discord import editorial_style, chunks
+from publish_discord import editorial_style, chunks, discord_format, send
+from unittest.mock import patch
 
 
 class EditorialStyleTests(unittest.TestCase):
@@ -26,6 +27,39 @@ class EditorialStyleTests(unittest.TestCase):
     def test_message_limit_after_formatting(self):
         with self.assertRaises(ValueError):
             list(chunks("a" * 2001))
+
+
+    def test_source_links(self):
+        text = "Sources: <https://pubmed.ncbi.nlm.nih.gov/123/> https://pmc.ncbi.nlm.nih.gov/articles/PMC456/."
+        expected = "Sources: [PMID 123](<https://pubmed.ncbi.nlm.nih.gov/123/>) [PMC456](<https://pmc.ncbi.nlm.nih.gov/articles/PMC456/>)."
+        self.assertEqual(discord_format(text), expected)
+        self.assertEqual(discord_format(expected), expected)
+        self.assertEqual(list(chunks(text)), [expected])
+
+    def test_existing_labels_and_code(self):
+        text = "[Study](https://doi.org/10.1234/a(b)) [report](research/test.md) " + "\x60<https://example.org>\x60"
+        expected = "[Study](<https://doi.org/10.1234/a(b)>) [report](research/test.md) " + "\x60<https://example.org>\x60"
+        self.assertEqual(discord_format(text), expected)
+        self.assertEqual(discord_format(expected), expected)
+
+    def test_link_normalized_deduplication(self):
+        self.assertEqual(discord_format("https://pubmed.ncbi.nlm.nih.gov/123/"),
+                         discord_format("<https://pubmed.ncbi.nlm.nih.gov/123/>"))
+
+    def test_message_limit_includes_link_markup(self):
+        url = "https://doi.org/10.1234/example"
+        with self.assertRaises(ValueError):
+            list(chunks("a" * (2000 - len(url) - 1) + " " + url))
+
+    @patch("publish_discord.urllib.request.urlopen")
+    @patch("publish_discord.URL", "https://discord.com/api/webhooks/123/example")
+    def test_webhook_suppresses_embeds(self, mock_open):
+        import json
+        mock_open.return_value.__enter__.return_value.status = 204
+        send("https://doi.org/10.1234/example")
+        payload = json.loads(mock_open.call_args.args[0].data)
+        self.assertEqual(payload["flags"], 4)
+        self.assertEqual(payload["content"], "[DOI](<https://doi.org/10.1234/example>)")
 
 
 if __name__ == "__main__":

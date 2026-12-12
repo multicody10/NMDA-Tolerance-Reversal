@@ -46,8 +46,51 @@ def editorial_style(text):
     return "".join(pieces)
 
 
+
+# Preserve code, existing link labels and relative Markdown destinations.
+LINK_URL = r"https?://(?:[^\s<>()\[\]]|\([^\s<>()]*\))+"
+LINK_TOKEN = re.compile(
+    r"\x60\x60\x60[\s\S]*?\x60\x60\x60|\x60[^\x60\n]+\x60"
+    r"|\[(?P<label>[^\]\n]+)\]\((?:<(?P<masked_angle>https?://[^\s<>]+)>|(?P<masked_bare>" + LINK_URL + r"))\)"
+    r"|\[[^\]\n]+\]\([^\n)]*\)"
+    r"|<(?P<angle>https?://[^\s<>]+)>|(?P<bare>" + LINK_URL + r")"
+)
+
+def source_label(url):
+    parsed = urllib.parse.urlsplit(url)
+    host = (parsed.hostname or "").lower()
+    path = parsed.path.strip("/")
+    if host == "pubmed.ncbi.nlm.nih.gov" and path.isdigit():
+        return "PMID " + path
+    match = re.search(r"(?:^|/)(PMC\d+)(?:/|$)", path, re.IGNORECASE)
+    if host in ("pmc.ncbi.nlm.nih.gov", "www.ncbi.nlm.nih.gov") and match:
+        return match.group(1).upper()
+    if host in ("doi.org", "dx.doi.org"):
+        return "DOI"
+    if host == "github.com":
+        return "GitHub"
+    return host.removeprefix("www.") or "Source"
+
+def discord_format(text):
+    def replace(match):
+        masked = match.group("masked_angle") or match.group("masked_bare")
+        if masked:
+            return f'[{match.group("label")}](<{masked}>)'
+        url = match.group("angle") or match.group("bare")
+        if not url:
+            return match.group()
+        suffix = ""
+        if match.group("bare"):
+            # Do not include sentence punctuation in a bare URL.
+            clean = url.rstrip(".,;:!?")
+            suffix = url[len(clean):]
+            url = clean
+        return f"[{source_label(url)}](<{url}>){suffix}"
+    return LINK_TOKEN.sub(replace, editorial_style(text))
+
+
 def send(content, image=None):
-    payload = {"content": editorial_style(content), "allowed_mentions": {"parse": []}}
+    payload = {"content": discord_format(content), "flags": 4, "allowed_mentions": {"parse": []}}
     if image is None:
         body = json.dumps(payload, ensure_ascii=False).encode("utf-8")
         content_type = "application/json"
@@ -84,7 +127,7 @@ def send(content, image=None):
 
 def chunks(text):
     for section in re.split(r"(?m)^---\s*$", text):
-        section = editorial_style(section.strip())
+        section = discord_format(section.strip())
         if not section:
             continue
         # Keep message boundaries explicit to preserve Markdown/code fences.
@@ -111,7 +154,7 @@ def main():
         for previous_path in previous_paths:
             if previous_path.endswith('.md'):
                 previous = subprocess.check_output(['git', 'show', f'{args.base}:{previous_path}'], cwd=ROOT).decode('utf-8')
-                seen.update(editorial_style(s.strip()) for s in re.split(r"(?m)^---\s*$", previous) if s.strip())
+                seen.update(discord_format(s.strip()) for s in re.split(r"(?m)^---\s*$", previous) if s.strip())
     sections = []
     for path in paths:
         file = (ROOT / path).resolve()

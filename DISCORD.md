@@ -2,7 +2,7 @@
 
 Research entries are written in Discord compatible Markdown under `research/`. Separate messages with a line containing `---`. The publisher sends new sections in order and attaches one PNG for each newly added or changed SVG; unchanged figures are skipped on pushes.
 
-Use spaces in compound words, not hyphens, and do not use em dashes in original prose. Preserve scientific identifiers and URLs. Use angle brackets around study links to suppress previews.
+Use spaces in compound words, not hyphens, and do not use em dashes in original prose. Preserve scientific identifiers and URLs. Use descriptive masked source links with angle brackets around the destination, for example `[PMID 12345678](<https://pubmed.ncbi.nlm.nih.gov/12345678/>)` or `[Study title](<https://doi.org/10.1234/example>)`. The publisher automatically masks bare and angle bracketed HTTP(S) links using short source labels, preserves existing labels, and sets Discord's SUPPRESS_EMBEDS flag. Message limits are checked after formatting. Existing research Markdown is not rewritten.
 
 ## One time setup
 
