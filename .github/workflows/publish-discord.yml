@@ -73,7 +73,7 @@ jobs:
           if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
             [[ -z "$RESEARCH_FILE" ]] || files+=("$RESEARCH_FILE")
           elif [[ "$HEAD_COMMIT_MESSAGE" =~ ^\[replay\ discord\]\ (research/[A-Za-z0-9._-]+\.md)$ ]]; then
-            # Explicit replay uses the current formatter and bypasses archive deduplication.
+            # Explicit replay uses the current formatter and bypasses archive deduplication, including citation spacing.
             files+=("${BASH_REMATCH[1]}")
             DIAGRAMS=false
           elif [[ -n "$BEFORE_SHA" && ! "$BEFORE_SHA" =~ ^0+$ ]]; then
