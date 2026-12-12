@@ -143,6 +143,8 @@ A [registry and data inventory follow up](research/2026-12-12-iv-ketamine-regist
 
 A [five case IV ketamine restart audit](research/2026-12-12-iv-ketamine-matched-restart-case-audit.md) found that the study scheduled CADSS at every infusion across multiple courses, but published selected scores and adverse event descriptions, not comparable end of course and restart pairs or drug concentrations.
 
+The [KADS subcutaneous restart audit](research/2026-12-12-kads-subcutaneous-restart-dissociation-audit.md) verifies a four week gap, but the published CADSS figure covers only extension sessions and does not give a paired contrast or matched concentrations across the break.
+
 ## Research archive
 
 | Entry | Focus |

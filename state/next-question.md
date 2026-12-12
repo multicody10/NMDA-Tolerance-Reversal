@@ -48,6 +48,10 @@ The [registry audit](../research/2026-12-12-iv-ketamine-registry-sampling-audit.
 
 The [five case audit](../research/2026-12-12-iv-ketamine-matched-restart-case-audit.md) distinguishes serial CADSS collection from publication of usable restart pairs. Verify whether the KADS open label extension supplement compares fixed time dissociation scores across the trial to extension gap within participants and reports interpretable denominators. Keep the subcutaneous evidence separate. Reopen the five cases only for dated visit scores or defensible exposure metadata.
 
+## Follow up after checking the KADS supplement
+
+The [KADS audit](../research/2026-12-12-kads-subcutaneous-restart-dissociation-audit.md) confirms Supplementary Figure S8 is restricted to extension sessions and does not link scores across the four week trial medication gap. Reopen only with additional primary records. Return to the mechanism priority and look for direct attenuation with a selective perturbation following established tolerance.
+
 ## Previous queue and supporting leads
 
 

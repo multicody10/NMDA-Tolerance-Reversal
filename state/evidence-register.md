@@ -307,3 +307,9 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Dataset | Primary source | Measured outcomes | Limits |
 | --- | --- | --- | --- |
 | KET-GDANSK-IV-RESTART | Gałuszko Węgielnik et al., [PMID 34925081](https://pubmed.ncbi.nlm.nih.gov/34925081/), [full text](https://doi.org/10.3389/fpsyt.2021.705190), NCT04226963 registry | Five patients with two or three courses. Fixed time CADSS collected each session; selected absolute scores reported. Table 1 gives serial MADRS. | No usable published CADSS pairs at the relevant visits, exact gap lengths for the full sample, or drug and metabolite concentration measures. Related papers using the same registry are not independent. |
+
+## Subcutaneous ketamine trial extension | 2026-12-12
+
+| Dataset | Primary records | Measured outcomes | Limits |
+| --- | --- | --- | --- |
+| KET-KADS-SC, linked trial and extension | [Trial DOI](https://doi.org/10.1192/bjp.2023.79); [extension PMID 42403004](https://pubmed.ncbi.nlm.nih.gov/42403004/); [supplement](https://doi.org/10.1192/bjp.2026.10692.sm001), Figure S8 | 130 entered extension, 64 previously assigned ketamine. Four weeks after stopping trial medication. CADSS change at 60 and 120 minutes by regimen, sessions 9 through 16. | No published paired CADSS denominator or contrast spanning the break, or linked exposure. Depression models are not dissociation models. |
