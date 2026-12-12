@@ -229,3 +229,10 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Dataset | Source | Endpoint and timing | Limits |
 | --- | --- | --- | --- |
 | DXM-JP-KATSUKI-2026 | [PMID 42694914](https://pubmed.ncbi.nlm.nih.gov/42694914/), [full report](https://onlinelibrary.wiley.com/doi/full/10.1002/pcn5.70406), eight emergency departments | 78 enrolled, 40 aged at least 20. Physician classification at discharge; median general ward stay two days. Discharge outcomes differ by one recovery count between Tables 3 and 4. | Nonconsecutive enrollment, no required analytical DXM assay, no prespecified objective recovery criteria, no serial cognition or verified cessation. Post discharge department field does not measure neurological outcomes. |
+
+## Pediatric acute cerebellar injury and recovery | 2026-12-12
+
+| Dataset | Primary source | Endpoint | Limit |
+| --- | --- | --- | --- |
+| DXM-DANCE-SHARMA | [PMID 39151957](https://pubmed.ncbi.nlm.nih.gov/39151957/), [full report](https://pmc.ncbi.nlm.nih.gov/articles/PMC11878978/); online and issue versions are one series | 3 acute cases, normal two week examinations reported for all three; repeat MRI reported for one, with resolved cerebellar diffusion restriction | No systematic repeat imaging, standardized long term function, analytically verified exposure trajectory, or isolated intervention effect |
+| DXM-DANCE-ANGURANA | [PMID 42560973](https://pubmed.ncbi.nlm.nih.gov/42560973/), DOI 10.1080/15563650.2026.2707982; primary abstract only | 2 acute cases from 2025, initial cerebellar MRI and reported rapid clinical recovery | Repeat MRI, exact exam timing and objective exposure measurements not verified; no adult chronic tolerance information |

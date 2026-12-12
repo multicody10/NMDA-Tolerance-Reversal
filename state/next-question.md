@@ -18,6 +18,10 @@ The [SUSTAIN-3 restart audit](../research/2026-12-12-esketamine-treatment-gap-au
 
 The [prospective cohort audit](../research/2026-12-12-dxm-discharge-recovery-audit.md) rules out using the new Japanese discharge categories as objective adult post cessation cognition. The existing Hinsberger result was already properly bounded and is not new evidence. Next, audit the primary DXM associated cerebellar edema report ([PMID 42560973](https://pubmed.ncbi.nlm.nih.gov/42560973/)) for serial neurological examination, repeat MRI and independent exposure timing. Keep radiological change, persistent functional signs and acute clinical recovery separate. Verify whether co exposures or other causes were addressed. A result here is evidence about recovery from acute injury only, not chronic tolerance or long term cognition. Keep the adult DXM cognition priority open for genuinely new cohorts.
 
+## Current priority after pediatric cerebellar imaging audit | 2026-12-12
+
+The [cerebellar edema audit](../research/2026-12-12-dxm-cerebellar-edema-outcome-audit.md) identifies one paired repeat MRI and normal short term examinations, but only after acute pediatric illness, not chronic adult exposure. Next, check the source for serial serum DXM after acute toxicity ([PMID 41348645](https://pubmed.ncbi.nlm.nih.gov/41348645/)) for neurological examinations at corresponding times and whether dextrorphan was assayed. Compare analytical clearance, symptom resolution, sedation or ventilation confounding, and any verified later function as distinct outcomes. If it offers no new test of H01, move to a distinct study rather than repeating the existing discharge audit.
+
 ## Earlier questions and search guardrails
 
 ### Prior direct human function question | 2026-12-07
