@@ -141,6 +141,8 @@ A [paired visit IV ketamine audit](research/2026-12-12-iv-ketamine-aligned-expos
 
 A [registry and data inventory follow up](research/2026-12-12-iv-ketamine-registry-sampling-audit.md) confirmed a nominal 40 minute blood draw on both scored IV ketamine visits and documented a smaller day 15 sample. Detailed data are catalogued, but person level linkage, measured concentration at each assessment, and any gap comparison remain unverified.
 
+A [five case IV ketamine restart audit](research/2026-12-12-iv-ketamine-matched-restart-case-audit.md) found that the study scheduled CADSS at every infusion across multiple courses, but published selected scores and adverse event descriptions, not comparable end of course and restart pairs or drug concentrations.
+
 ## Research archive
 
 | Entry | Focus |

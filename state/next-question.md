@@ -44,6 +44,10 @@ The [AXS-05 evidence audit](../research/2026-12-12-dxm-repeated-exposure-regulat
 
 The [registry audit](../research/2026-12-12-iv-ketamine-registry-sampling-audit.md) verifies the end of infusion sample on days 1 and 15 and visit denominators for parent peak concentration, not joint pairs. YODA and Health Canada catalogue detailed files. Do not seek controlled access without authorization or repeat the same public landing pages. Reopen only if actual collected time metadata or linkage fields can be verified. Look for a distinct cohort with a documented interruption for the persistence question.
 
+## Follow up after the five case IV restart audit
+
+The [five case audit](../research/2026-12-12-iv-ketamine-matched-restart-case-audit.md) distinguishes serial CADSS collection from publication of usable restart pairs. Verify whether the KADS open label extension supplement compares fixed time dissociation scores across the trial to extension gap within participants and reports interpretable denominators. Keep the subcutaneous evidence separate. Reopen the five cases only for dated visit scores or defensible exposure metadata.
+
 ## Previous queue and supporting leads
 
 

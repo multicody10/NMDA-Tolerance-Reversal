@@ -301,3 +301,9 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Dataset | Primary records and linkage | Added information | Limits |
 | --- | --- | --- | --- |
 | KET-SINGH-IV-FREQUENCY, same cohort | [NCT01627782 results API](https://clinicaltrials.gov/api/v2/studies/NCT01627782), [YODA](https://yoda.yale.edu/clinical-trial/nct01627782-a-double-blind-randomized-placebo-controlled-parallel-group-dose-frequency-study-of-ketamine-in-subjects-with-treatment-resistant-depression/), [Health Canada submission 222855](https://clinical-information.canada.ca/ci-rc/item/222855) | Nominal end of infusion draw and score at 40 minutes on days 1 and 15. Parent peak concentration visit counts 16/16 initially and 14/15 on day 15. Data and methods catalogued for KETIVTRD2002. | Registry outcome counts are not a longitudinal pair count. No public specification verified, no actual time linkage, no verified comparison across a treatment interruption. |
+
+## IV ketamine restart case series | 2026-12-12
+
+| Dataset | Primary source | Measured outcomes | Limits |
+| --- | --- | --- | --- |
+| KET-GDANSK-IV-RESTART | Gałuszko Węgielnik et al., [PMID 34925081](https://pubmed.ncbi.nlm.nih.gov/34925081/), [full text](https://doi.org/10.3389/fpsyt.2021.705190), NCT04226963 registry | Five patients with two or three courses. Fixed time CADSS collected each session; selected absolute scores reported. Table 1 gives serial MADRS. | No usable published CADSS pairs at the relevant visits, exact gap lengths for the full sample, or drug and metabolite concentration measures. Related papers using the same registry are not independent. |
