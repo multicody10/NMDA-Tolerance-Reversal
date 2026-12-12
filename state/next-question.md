@@ -56,6 +56,10 @@ The [KADS audit](../research/2026-12-12-kads-subcutaneous-restart-dissociation-a
 
 The [Rocha abstract audit](../research/2026-12-12-ketamine-rat-discrimination-after-interruption.md) identifies a response shift across interruption in two behavioral tests, not an intervention for established human tolerance. Audit the Pouget macaque eye movement series (PMID 20309530) for comparable measurements across documented gaps, task practice controls and exposure data. Reopen Rocha only for primary methods or results not available in the abstract.
 
+## Follow up after the spreading depolarization audit
+
+The [Amemori and Bureš audit](../research/2026-12-12-ketamine-spreading-depolarization-response.md) identifies a direct acute electrical attenuation outcome. Check whether later tissue studies measured attenuation across repeated waves at constant ketamine exposure or only compared initial suppression and downstream injury. The public Pouget abstract does not verify a documented gap; reopen when full methods are available.
+
 ## Previous queue and supporting leads
 
 

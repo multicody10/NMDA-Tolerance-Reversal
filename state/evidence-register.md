@@ -319,3 +319,9 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Dataset | Primary source | Measured outcomes | Limits |
 | --- | --- | --- | --- |
 | KET-ROCHA-RAT-1996 | [PMID 11224408](https://pubmed.ncbi.nlm.nih.gov/11224408/), [DOI](https://doi.org/10.1097/00008877-199603000-00007); abstract | Rat ketamine discrimination and self administration response curves; no shift after added exposure, roughly twofold shift toward greater sensitivity after two weeks without ketamine, opposite shift when training resumed. | Training related attenuation inferred. Denominators, uncertainty, controls and comparable exposure not verified. No receptor perturbation, tested rescue agent or human outcome. |
+
+## Acute electrical ketamine response | 2026-12-12
+
+| Dataset | Primary source | Measured outcomes | Limits |
+| --- | --- | --- | --- |
+| KET-AMEMORI-RAT-1990 | [PMID 2397416](https://pubmed.ncbi.nlm.nih.gov/2397416/), abstract | 15 rats total; suppression of evoked spreading depolarization weakened across repeated waves and exposure. | Arm counts and actual tissue exposure not verified; no direct currents, post cessation follow up or rescue intervention. |

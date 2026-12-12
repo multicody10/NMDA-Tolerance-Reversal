@@ -147,6 +147,8 @@ The [KADS subcutaneous restart audit](research/2026-12-12-kads-subcutaneous-rest
 
 In a [rat behavioral study](research/2026-12-12-ketamine-rat-discrimination-after-interruption.md), response curves shifted toward greater ketamine sensitivity after a period without exposure and back with resumed training. The result is specific to learned behavior and does not establish human dissociation recovery or a receptor mechanism.
 
+A [rat electrophysiology audit](research/2026-12-12-ketamine-spreading-depolarization-response.md) identifies acute loss of ketamine suppression of spreading depolarization with repeated waves. The receptor explanation remains unverified; this is neither persistent tolerance nor a reversal study.
+
 ## Research archive
 
 | Entry | Focus |
