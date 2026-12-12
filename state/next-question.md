@@ -6,6 +6,10 @@
 - **Neurological recovery track:** Preserve the independent priority of adult DXM cessation with serial objective cognition and everyday function, exposure verification, retested comparators and a missing outcome analysis. Do not substitute imaging, peripheral outcomes or acute subjective effects for this endpoint.
 - **Decision rule:** An exposure matched response shift persisting after the gap would prioritize downstream pharmacodynamics over a simple disposition explanation. A study measuring only within course change or only mood follow up cannot adjudicate persistence. Even a persistent shift does not establish permanence, generality to other outcomes or other compounds, or a specific cell or receptor mechanism.
 
+## Current priority after restart dataset audit | 2026-12-12
+
+The [SUSTAIN-3 restart audit](../research/2026-12-12-esketamine-treatment-gap-audit.md) did not verify matched dissociation scores and measured exposure across reinitiation. Do not repeat the public SUSTAIN-3 search unless an amended protocol or additional measurement inventory appears. Next, check public protocols and data specifications for TRANSFORM-2 and SUSTAIN-1 for participant level linkage of serial CADSS to actual same visit plasma exposure. If only a modeled exposure or a between participant association is available, label that distinction. If the data are suitable, the contrast still addresses attenuation during maintenance or induction, not persistence across a documented gap. In parallel with this research direction, preserve the independent adult DXM neurological recovery priority.
+
 ## Earlier questions and search guardrails
 
 ### Prior direct human function question | 2026-12-07

@@ -49,7 +49,7 @@ Several supervised ketamine studies found less dissociation across treatment ses
 | Reversal | A previously established reduction improves compared with a suitable control, beyond time and differences in exposure or measurement |
 | Neurological recovery | Improvement in objective function while off the drug, beyond practice, selective follow up and other explanations |
 
-See the [direct response endpoint audit](research/2026-12-12-direct-response-endpoint-audit.md).
+See the [direct response endpoint audit](research/2026-12-12-direct-response-endpoint-audit.md). A [separate restart audit](research/2026-12-12-esketamine-treatment-gap-audit.md) found that SUSTAIN-3 reports dissociation as an adverse event, but does not document paired dissociation scores and measured drug exposure across the gap.
 
 ## Research figures
 
@@ -128,6 +128,7 @@ Community sources such as Reddit and PsychonautWiki may help identify reported p
 | [Human phenotype endpoint audit](research/2026-12-11-human-phenotype-endpoint-audit.md) | Objective exposure and recovery endpoints |
 | [Reversal evidence synthesis](research/2026-12-11-reversal-evidence-synthesis.md) | Cross tolerance, nutritional research and clinical evidence limits |
 | [Organ recovery endpoint boundary](research/2026-12-11-organ-recovery-endpoint-boundary.md) | Historical scope audit |
+| [Esketamine treatment gap audit](research/2026-12-12-esketamine-treatment-gap-audit.md) | Linked human trials and the missing restart measurements |
 | [Direct response endpoint audit](research/2026-12-12-direct-response-endpoint-audit.md) | Within course attenuation versus persistent or cross tolerance |
 | [Human brain morphometry audit](research/2026-12-11-human-brain-morphometry-audit.md) | Anatomical associations, imaging limitations and neuronal injury |
 
