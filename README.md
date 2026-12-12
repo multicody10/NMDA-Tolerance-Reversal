@@ -133,6 +133,7 @@ Community sources such as Reddit and PsychonautWiki may help identify reported p
 | [Esketamine treatment gap audit](research/2026-12-12-esketamine-treatment-gap-audit.md) | Linked human trials and the missing restart measurements |
 | [TRANSFORM-2 paired exposure audit](research/2026-12-12-transform2-paired-exposure-audit.md) | Candidate clinical dataset for separating exposure from acute response |
 | [DXM cerebellar edema audit](research/2026-12-12-dxm-cerebellar-edema-outcome-audit.md) | Short term neurological and MRI outcomes after acute pediatric illness |
+| [DXM parent drug and symptoms audit](research/2026-12-12-dxm-parent-drug-and-neuropsychiatric-course.md) | Psychiatric symptoms outlasted measurable parent DXM in one acute case; active metabolite and long term outcomes were unmeasured |
 | [DXM discharge recovery audit](research/2026-12-12-dxm-discharge-recovery-audit.md) | Prospective emergency cohort: what discharge and follow up actually measure |
 | [Direct response endpoint audit](research/2026-12-12-direct-response-endpoint-audit.md) | Within course attenuation versus persistent or cross tolerance |
 | [Human brain morphometry audit](research/2026-12-11-human-brain-morphometry-audit.md) | Anatomical associations, imaging limitations and neuronal injury |

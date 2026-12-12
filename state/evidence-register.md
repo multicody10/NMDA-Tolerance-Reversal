@@ -236,3 +236,9 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | --- | --- | --- | --- |
 | DXM-DANCE-SHARMA | [PMID 39151957](https://pubmed.ncbi.nlm.nih.gov/39151957/), [full report](https://pmc.ncbi.nlm.nih.gov/articles/PMC11878978/); online and issue versions are one series | 3 acute cases, normal two week examinations reported for all three; repeat MRI reported for one, with resolved cerebellar diffusion restriction | No systematic repeat imaging, standardized long term function, analytically verified exposure trajectory, or isolated intervention effect |
 | DXM-DANCE-ANGURANA | [PMID 42560973](https://pubmed.ncbi.nlm.nih.gov/42560973/), DOI 10.1080/15563650.2026.2707982; primary abstract only | 2 acute cases from 2025, initial cerebellar MRI and reported rapid clinical recovery | Repeat MRI, exact exam timing and objective exposure measurements not verified; no adult chronic tolerance information |
+
+## Acute adult serum DXM and neurological course | 2026-12-12
+
+| Dataset | Primary source | Endpoint | Limit |
+| --- | --- | --- | --- |
+| DXM-YAMADA-2025 | [PMID 41348645](https://pubmed.ncbi.nlm.nih.gov/41348645/), [PMC12746697](https://pmc.ncbi.nlm.nih.gov/articles/PMC12746697/), DOI 10.12659/AJCR.949204; full case, Table 1 | One adult with acute serotonin toxicity, four reported serum parent drug samples and clinical observations. Clonus improved day 2 without a sample; psychiatric symptoms remained when parent fell below detection on day 5. | Dextrorphan and numeric DXM detection limit not reported; no objective cognition trajectory, verified post discharge outcome, or chronic tolerance contrast. |

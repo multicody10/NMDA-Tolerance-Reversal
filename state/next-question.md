@@ -22,6 +22,10 @@ The [prospective cohort audit](../research/2026-12-12-dxm-discharge-recovery-aud
 
 The [cerebellar edema audit](../research/2026-12-12-dxm-cerebellar-edema-outcome-audit.md) identifies one paired repeat MRI and normal short term examinations, but only after acute pediatric illness, not chronic adult exposure. Next, check the source for serial serum DXM after acute toxicity ([PMID 41348645](https://pubmed.ncbi.nlm.nih.gov/41348645/)) for neurological examinations at corresponding times and whether dextrorphan was assayed. Compare analytical clearance, symptom resolution, sedation or ventilation confounding, and any verified later function as distinct outcomes. If it offers no new test of H01, move to a distinct study rather than repeating the existing discharge audit.
 
+## Current priority after the acute serum DXM audit | 2026-12-12
+
+The [serum DXM case audit](../research/2026-12-12-dxm-parent-drug-and-neuropsychiatric-course.md) identifies psychiatric symptoms after parent drug fell below detection but not after confirmed loss of all active exposure. It does not test chronic disposition or adult cognitive recovery. Leave acute toxicology here unless a new source pairs parent and metabolites with standardized serial function beyond hospitalization. For a distinct lead, screen supervised intravenous ketamine continuation and restart trial protocols for the same acute dissociation measure and contemporaneous parent and metabolite assays before and after a verified interruption. Distinguish relapse latency from interval length, and timing after infusion from time since prior exposure. Do not repeat the audited intranasal studies. Keep the separate adult DXM cognition priority open.
+
 ## Earlier questions and search guardrails
 
 ### Prior direct human function question | 2026-12-07
