@@ -1,6 +1,6 @@
 import unittest
 
-from publish_discord import editorial_style, chunks, discord_format, send
+from publish_discord import editorial_style, chunks, discord_format, send, space_discord_messages
 from unittest.mock import patch
 
 
@@ -78,6 +78,30 @@ class EditorialStyleTests(unittest.TestCase):
     def test_existing_inline_link_and_code(self):
         raw = "Read [this paper](<https://doi.org/10.1234/example>) for context.\n\x60\x60\x60\nSources: <https://example.org>\n\x60\x60\x60"
         self.assertEqual(discord_format(raw), raw)
+
+
+
+    def test_source_spacing(self):
+        raw = "First paragraph.\n\n\nSources: <https://pubmed.ncbi.nlm.nih.gov/123/>\nSecond paragraph.\n\nSources: <https://pubmed.ncbi.nlm.nih.gov/456/>\n\n\nThird paragraph."
+        expected = "First paragraph.\n-# [PMID 123](<https://pubmed.ncbi.nlm.nih.gov/123/>)\n\nSecond paragraph.\n-# [PMID 456](<https://pubmed.ncbi.nlm.nih.gov/456/>)\n\nThird paragraph."
+        self.assertEqual(discord_format(raw), expected)
+        self.assertEqual(discord_format(expected), expected)
+
+    def test_source_group_and_code_spacing(self):
+        raw = "Paragraph.\n\nSources:\n<https://pubmed.ncbi.nlm.nih.gov/123/>\n<https://pubmed.ncbi.nlm.nih.gov/456/>\n\n\x60\x60\x60\n-# [Example](<https://example.org>)\ncode\n\x60\x60\x60"
+        expected = "Paragraph.\n-# [PMID 123](<https://pubmed.ncbi.nlm.nih.gov/123/>)\n-# [PMID 456](<https://pubmed.ncbi.nlm.nih.gov/456/>)\n\n\x60\x60\x60\n-# [Example](<https://example.org>)\ncode\n\x60\x60\x60"
+        self.assertEqual(discord_format(raw), expected)
+        self.assertEqual(discord_format(expected), expected)
+
+    def test_source_spacing_across_messages(self):
+        first = discord_format("Paragraph.\n\nSources: <https://pubmed.ncbi.nlm.nih.gov/123/>")
+        sections = [first, "Next paragraph."]
+        self.assertEqual(space_discord_messages(sections), [first + "\n\u200b", "Next paragraph."])
+        self.assertEqual(discord_format(first + "\n\u200b"), first + "\n\u200b")
+        full = "a" * (1999 - len(first)) + "\n" + first
+        self.assertEqual(len(full), 2000)
+        self.assertEqual(space_discord_messages([full, "Next paragraph."]), [full, "\u200b\nNext paragraph."])
+        self.assertEqual(space_discord_messages([first]), [first])
 
 
 if __name__ == "__main__":

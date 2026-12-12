@@ -75,6 +75,50 @@ def source_label(url):
 SOURCE_PREFIX = re.compile(r"(?i)(?<!\S)(?:\*\*|__)?(?:sources?|references?|citations?)(?:\*\*|__)?\s*:(?:\*\*|__)?[ \t]*")
 MASKED_SOURCE = re.compile(r"\[[^\]\n]+\]\(<https?://[^\s<>]+>\)")
 
+
+def is_source_line(line):
+    return line.startswith("-# ") and bool(MASKED_SOURCE.search(line))
+
+def space_source_lines(text):
+    """Keep citations attached to prose, with one blank line after a citation group."""
+    result = []
+    in_fence = False
+    after_source = False
+    for line in text.split("\n"):
+        if not in_fence and is_source_line(line):
+            while result and not result[-1].strip():
+                result.pop()
+            result.append(line)
+            after_source = True
+            continue
+        if after_source:
+            if line == "\u200b":
+                result.append(line)
+                after_source = False
+                continue
+            if not line.strip():
+                continue
+            result.append("")
+            after_source = False
+        result.append(line)
+        if line.lstrip().startswith("\x60\x60\x60"):
+            in_fence = not in_fence
+    return "\n".join(result)
+
+def space_discord_messages(sections):
+    """Preserve a visible blank line even across separate Discord messages."""
+    messages = list(sections)
+    for i in range(len(messages) - 1):
+        if not is_source_line(sections[i].rstrip().split("\n")[-1]):
+            continue
+        # Discord may trim empty trailing lines; a zero width space keeps the line.
+        if len(messages[i].encode("utf-16-le")) // 2 + 2 <= MAX_CONTENT:
+            messages[i] += "\n\u200b"
+        elif len(messages[i + 1].encode("utf-16-le")) // 2 + 2 <= MAX_CONTENT:
+            messages[i + 1] = "\u200b\n" + messages[i + 1]
+    return messages
+
+
 def source_subtext(text):
     """Format explicit citation lines without changing citations in running prose."""
     lines = []
@@ -127,7 +171,7 @@ def source_subtext(text):
             end = match.end()
         pieces.append(body[end:])
         lines.append("-# " + "".join(pieces).strip())
-    return "\n".join(lines)
+    return space_source_lines("\n".join(lines))
 
 
 def discord_format(text):
@@ -232,7 +276,7 @@ def main():
             diagrams = [ROOT / name for name in changed if name.endswith('.svg')]
         else:
             diagrams = sorted((ROOT / 'diagrams').glob('*.svg'))
-    for section in sections:
+    for section in space_discord_messages(sections):
         send(section)
         time.sleep(0.6)
     if diagrams:
