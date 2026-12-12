@@ -121,6 +121,10 @@ Full methodology: [Autonomous research plan](research/2026-12-06-autonomous-rese
 
 Community sources such as Reddit and PsychonautWiki may help identify reported phenomena and literature leads but do not establish causality or treatment efficacy.
 
+## Measured tolerance versus altered drug exposure
+
+Two rat experiments linked prior ketamine exposure to faster metabolism, but only one found shorter hypnosis. This makes drug exposure a plausible alternative to changes in neural sensitivity for selected responses, not a demonstrated cause of persistent human tolerance. See the [ketamine anesthetic tolerance audit](research/2026-12-12-ketamine-anesthetic-tolerance-disposition.md).
+
 ## Research archive
 
 | Entry | Focus |

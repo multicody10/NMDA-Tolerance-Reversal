@@ -242,3 +242,10 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Dataset | Primary source | Endpoint | Limit |
 | --- | --- | --- | --- |
 | DXM-YAMADA-2025 | [PMID 41348645](https://pubmed.ncbi.nlm.nih.gov/41348645/), [PMC12746697](https://pmc.ncbi.nlm.nih.gov/articles/PMC12746697/), DOI 10.12659/AJCR.949204; full case, Table 1 | One adult with acute serotonin toxicity, four reported serum parent drug samples and clinical observations. Clonus improved day 2 without a sample; psychiatric symptoms remained when parent fell below detection on day 5. | Dextrorphan and numeric DXM detection limit not reported; no objective cognition trajectory, verified post discharge outcome, or chronic tolerance contrast. |
+
+## Direct rat response and ketamine disposition | 2026-12-12
+
+| Dataset | Primary source | Endpoint | Limit |
+| --- | --- | --- | --- |
+| KET-LIVINGSTON-1978 | [PMID 698482](https://pubmed.ncbi.nlm.nih.gov/698482/), [PMC1668251](https://pmc.ncbi.nlm.nih.gov/articles/PMC1668251/), DOI 10.1111/j.1476-5381.1978.tb08641.x; treat the same authors' preliminary proceedings as related, not independent | Male Wistar rats, repeated ketamine or saline, same challenge on day 11; shorter sleep with faster decline of ketamine and norketamine. Brain concentration figures use four rats per group per time point. | No matched brain exposure experiment, selective receptor manipulation, prolonged gap or direct reversibility test. |
+| KET-MARIETTA-1976 | [PMID 1271278](https://pubmed.ncbi.nlm.nih.gov/1271278/), primary abstract verified | Prior ketamine increased microsomal metabolism. After intravenous ketamine, later rat responses were shorter but loss of righting duration and early brain and plasma exposure did not show a detected difference. | Denominators and null precision not verified; different endpoint conditions, no prolonged cessation or reversal test. |
