@@ -263,3 +263,9 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | DXM-RICKLI-NET | [PMC5773950](https://pmc.ncbi.nlm.nih.gov/articles/PMC5773950/) | Human NET and SERT uptake inhibition in cultured cells. No lasting post exposure effect or in vivo basal norepinephrine measure. |
 | DXM-REISSIG-2012 | [PMID 22526529](https://pubmed.ncbi.nlm.nih.gov/22526529/), [PMC3652430](https://pmc.ncbi.nlm.nih.gov/articles/PMC3652430/) | Controlled acute study, 12 participants. Blood pressure and heart rate assessed before dosing and up to six hours afterward; increased cardiovascular measures and subjective stimulation. No norepinephrine assay, dependence cohort or cessation trajectory. |
 | D-DXM-MUTSCHLER-2010, previously indexed | [PMC2925345](https://pmc.ncbi.nlm.nih.gov/articles/PMC2925345/) | Raised blood pressure, heart rate and sweating day one normalized day two in one case. No serial catecholamine measure or verified longer term autonomic trajectory. |
+
+## Intravenous ketamine restart endpoint separation | 2026-12-12
+
+| Dataset | Primary source and linkage | Endpoint | Limits |
+| --- | --- | --- | --- |
+| KET-YALE-WILKINSON | [PMID 30063304](https://pubmed.ncbi.nlm.nih.gov/30063304/), [PMC6296748](https://pmc.ncbi.nlm.nih.gov/articles/PMC6296748/); 54 treated, 44 with mood disorders starting four infusions, 14 selected continuation patients from the same series | Early mean CADSS at 40 minutes declined over four visits. Later case narratives documented a range of responses to renewed treatment using depression outcomes. | No verified usable paired acute CADSS count, no reported concentration comparison, and no matched dissociation assessment across a documented restart. Cannot test a receptor mechanism or reversal of dissociative tolerance. |

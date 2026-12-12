@@ -20,6 +20,10 @@ The [circuit rescue audit](../research/2026-12-12-prefrontal-circuit-rescue-endp
 
 The [DXM norepinephrine audit](../research/2026-12-12-dxm-norepinephrine-autonomic-evidence.md) verifies direct transporter inhibition in cells, acute cardiovascular effects in people, and transient autonomic signs in a published withdrawal case. None measured persistent norepinephrine elevation. A useful study would pair verified cessation with separately measured resting and stress evoked responses, accounting for medication and stimulant use. Keep this secondary to direct tolerance mechanisms unless the study pairs autonomic measures with a measured change in DXM or ketamine response.
 
+## Follow up after the Yale intravenous restart audit
+
+The [Yale chart series](../research/2026-12-12-iv-ketamine-restart-mood-versus-dissociation.md) is not a paired exposure and dissociation dataset across treatment interruption. Do not treat its acute session averages or later mood responses as reversal. Check another supervised intravenous cohort for documented off treatment intervals, individual dissociation scores at the same time in both sessions, parent drug or metabolite assays and usable pair counts. Preserve the independent DXM track.
+
 ## Previous queue and supporting leads
 
 

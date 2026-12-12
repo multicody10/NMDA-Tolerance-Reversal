@@ -129,6 +129,8 @@ In the [prefrontal circuit rescue audit](research/2026-12-12-prefrontal-circuit-
 
 The [DXM norepinephrine audit](research/2026-12-12-dxm-norepinephrine-autonomic-evidence.md) distinguishes transporter inhibition in cells and acute human cardiovascular effects from any sustained change after cessation. Persistent baseline norepinephrine elevation and its relationship to tolerance remain unverified.
 
+A [Yale intravenous ketamine cohort audit](research/2026-12-12-iv-ketamine-restart-mood-versus-dissociation.md) found early dissociation scores and later antidepressant responses after relapse, but not paired dissociation and drug exposure across restart. Regaining mood benefit is not evidence of dissociative tolerance reversal.
+
 ## Research archive
 
 | Entry | Focus |
