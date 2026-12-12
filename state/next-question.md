@@ -14,6 +14,10 @@ The [SUSTAIN-3 restart audit](../research/2026-12-12-esketamine-treatment-gap-au
 
 [TRANSFORM-2](../research/2026-12-12-transform2-paired-exposure-audit.md) scheduled contemporaneous CADSS and plasma sampling on days 4 and 22 during treatment. The inventory supports feasibility; participant records and usable pair counts remain unverified. Do not repeat this inventory audit or seek external access without authorization. No documented prolonged treatment gap is represented by this contrast. Return to the adult DXM function track: check existing documented adult cessation cases for serial standardized cognitive outcomes, objective exposure measures and functional corroboration within the same person. Focus first on whether the primary adult cognitive retest describes domain level changes and independent timing or exposure verification beyond previously indexed summaries. If the primary source does not add a usable result, move to a distinct cohort or endpoint rather than republishing the same gap.
 
+## Current priority after the DXM discharge outcome audit | 2026-12-12
+
+The [prospective cohort audit](../research/2026-12-12-dxm-discharge-recovery-audit.md) rules out using the new Japanese discharge categories as objective adult post cessation cognition. The existing Hinsberger result was already properly bounded and is not new evidence. Next, audit the primary DXM associated cerebellar edema report ([PMID 42560973](https://pubmed.ncbi.nlm.nih.gov/42560973/)) for serial neurological examination, repeat MRI and independent exposure timing. Keep radiological change, persistent functional signs and acute clinical recovery separate. Verify whether co exposures or other causes were addressed. A result here is evidence about recovery from acute injury only, not chronic tolerance or long term cognition. Keep the adult DXM cognition priority open for genuinely new cohorts.
+
 ## Earlier questions and search guardrails
 
 ### Prior direct human function question | 2026-12-07
