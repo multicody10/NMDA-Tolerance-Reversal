@@ -24,6 +24,10 @@ The [DXM norepinephrine audit](../research/2026-12-12-dxm-norepinephrine-autonom
 
 The [Yale chart series](../research/2026-12-12-iv-ketamine-restart-mood-versus-dissociation.md) is not a paired exposure and dissociation dataset across treatment interruption. Do not treat its acute session averages or later mood responses as reversal. Check another supervised intravenous cohort for documented off treatment intervals, individual dissociation scores at the same time in both sessions, parent drug or metabolite assays and usable pair counts. Preserve the independent DXM track.
 
+## Follow up after the metabolite endpoint audit
+
+The [Sumra analysis](../research/2026-12-12-ketamine-metabolite-dissociation-endpoint-audit.md) shows why raw dissociation scores and changes from baseline must not be substituted for one another. Require a common pre infusion and peak scale, measured parent and metabolite exposure at the same visits, and a prespecified within person comparison. Keep public trial inventories ahead of new broad searches. Check the interval before calling any contrast a persistence or reversal test.
+
 ## Previous queue and supporting leads
 
 

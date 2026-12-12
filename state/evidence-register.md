@@ -269,3 +269,9 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Dataset | Primary source and linkage | Endpoint | Limits |
 | --- | --- | --- | --- |
 | KET-YALE-WILKINSON | [PMID 30063304](https://pubmed.ncbi.nlm.nih.gov/30063304/), [PMC6296748](https://pmc.ncbi.nlm.nih.gov/articles/PMC6296748/); 54 treated, 44 with mood disorders starting four infusions, 14 selected continuation patients from the same series | Early mean CADSS at 40 minutes declined over four visits. Later case narratives documented a range of responses to renewed treatment using depression outcomes. | No verified usable paired acute CADSS count, no reported concentration comparison, and no matched dissociation assessment across a documented restart. Cannot test a receptor mechanism or reversal of dissociative tolerance. |
+
+## Ketamine metabolites and acute dissociation endpoint definition | 2026-12-12
+
+| Dataset | Source and linkage | Endpoint | Limit |
+| --- | --- | --- | --- |
+| KET-GRUNEBAUM-SUMRA | [Sumra et al., PMID 38573154](https://pubmed.ncbi.nlm.nih.gov/38573154/), [full article](https://pmc.ncbi.nlm.nih.gov/articles/PMC11053360/); secondary analysis of the Grunebaum trial, not new enrollment | 40 assigned ketamine, 28 sampled immediately after infusion. Norketamine and next day CADSS change rho = −.36, p = .064; after omitting one observation rho = −.47, p = .013, n = 27. Dehydronorketamine associated with raw 40 minute CADSS but did not show a clear association with 40 minute change. | Exploratory correlations without covariate adjustment or multiplicity correction; one active infusion, no comparable exposure across sessions or gap. |

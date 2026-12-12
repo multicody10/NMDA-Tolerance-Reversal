@@ -131,6 +131,8 @@ The [DXM norepinephrine audit](research/2026-12-12-dxm-norepinephrine-autonomic-
 
 A [Yale intravenous ketamine cohort audit](research/2026-12-12-iv-ketamine-restart-mood-versus-dissociation.md) found early dissociation scores and later antidepressant responses after relapse, but not paired dissociation and drug exposure across restart. Regaining mood benefit is not evidence of dissociative tolerance reversal.
 
+A [ketamine metabolite audit](research/2026-12-12-ketamine-metabolite-dissociation-endpoint-audit.md) found that a next day norketamine association depended on one observation, and that a dehydronorketamine association depended on whether dissociation was measured as a raw score or a change from baseline. These exploratory single infusion results do not identify a cause of tolerance.
+
 ## Research archive
 
 | Entry | Focus |
