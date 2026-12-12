@@ -109,7 +109,8 @@ def space_discord_messages(sections):
     """Preserve a visible blank line even across separate Discord messages."""
     messages = list(sections)
     for i in range(len(messages) - 1):
-        if not is_source_line(sections[i].rstrip().split("\n")[-1]):
+        if (not is_source_line(sections[i].rstrip().split("\n")[-1])
+                or sections[i + 1].startswith("## ")):
             continue
         # Discord may trim empty trailing lines; a zero width space keeps the line.
         if len(messages[i].encode("utf-16-le")) // 2 + 2 <= MAX_CONTENT:
@@ -174,6 +175,39 @@ def source_subtext(text):
     return space_source_lines("\n".join(lines))
 
 
+
+# Promote structural labels, not every bold lead-in, to Discord headings.
+MAJOR_SECTION = re.compile(
+    r"^\*\*(Question|Research question|Human evidence|Animal evidence|Evidence|"
+    r"Interpretation|Next question|Findings|Key findings|Conclusion|Limitations|"
+    r"Mechanism|Clinical evidence|Preclinical evidence):\*\*[ \t]*(.*)$",
+    re.IGNORECASE,
+)
+
+def section_headings(text):
+    lines = []
+    in_fence = False
+    for line in text.split("\n"):
+        if line.lstrip().startswith("\x60\x60\x60"):
+            in_fence = not in_fence
+            lines.append(line)
+            continue
+        match = None if in_fence else MAJOR_SECTION.fullmatch(line)
+        if match:
+            while lines and not lines[-1].strip():
+                lines.pop()
+            lines.append("## " + match.group(1))
+            if match.group(2):
+                lines.append(match.group(2))
+        elif not in_fence and line.startswith("## "):
+            while lines and not lines[-1].strip():
+                lines.pop()
+            lines.append(line)
+        else:
+            lines.append(line)
+    return "\n".join(lines)
+
+
 def discord_format(text):
     def replace(match):
         masked = match.group("masked_angle") or match.group("masked_bare")
@@ -189,7 +223,7 @@ def discord_format(text):
             suffix = url[len(clean):]
             url = clean
         return f"[{source_label(url)}](<{url}>){suffix}"
-    return source_subtext(LINK_TOKEN.sub(replace, editorial_style(text)))
+    return section_headings(source_subtext(LINK_TOKEN.sub(replace, editorial_style(text))))
 
 
 def send(content, image=None):

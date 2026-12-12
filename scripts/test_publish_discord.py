@@ -104,5 +104,26 @@ class EditorialStyleTests(unittest.TestCase):
         self.assertEqual(space_discord_messages([first]), [first])
 
 
+
+    def test_major_headings_and_citation_spacing(self):
+        raw = "# Report\n\n**Question:** What changed?\n\n**Human evidence:** Evidence.\n\nSources: <https://pubmed.ncbi.nlm.nih.gov/123/>\n\n**Different effects.** More evidence.\n\n**Interpretation:** Results.\n\n**Next question:** What next?\n\n**Search:** Methods."
+        expected = "# Report\n## Question\nWhat changed?\n## Human evidence\nEvidence.\n-# [PMID 123](<https://pubmed.ncbi.nlm.nih.gov/123/>)\n\n**Different effects.** More evidence.\n## Interpretation\nResults.\n## Next question\nWhat next?\n\n**Search:** Methods."
+        self.assertEqual(discord_format(raw), expected)
+        self.assertEqual(discord_format(expected), expected)
+
+    def test_heading_after_sources(self):
+        raw = "Evidence.\n\nSources: <https://pubmed.ncbi.nlm.nih.gov/123/>\n\n**Interpretation:** Results."
+        expected = "Evidence.\n-# [PMID 123](<https://pubmed.ncbi.nlm.nih.gov/123/>)\n## Interpretation\nResults."
+        self.assertEqual(discord_format(raw), expected)
+        self.assertEqual(discord_format(expected), expected)
+        sections = expected.split("\n## ")
+        sections[1] = "## " + sections[1]
+        self.assertEqual(space_discord_messages(sections), sections)
+
+    def test_headings_inside_code_untouched(self):
+        raw = "\x60\x60\x60\n**Question:** example\n\n## Example\n\x60\x60\x60"
+        self.assertEqual(discord_format(raw), raw)
+
+
 if __name__ == "__main__":
     unittest.main()
