@@ -282,3 +282,10 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | --- | --- | --- | --- |
 | DXM-ZAWERTAILO-PHENOTYPE | [PMID 9690700](https://pubmed.ncbi.nlm.nih.gov/9690700/), primary abstract | Pilot, four typical and two poor CYP2D6 metabolizers; tracking, sedation and other reported effects differed at the same administered amount. | No within person tolerance contrast; exposure matching and complete methods not verified. |
 | DXM-ZAWERTAILO-PERTURBATION | [PMID 20041473](https://pubmed.ncbi.nlm.nih.gov/20041473/), primary abstract; same research group, participant overlap not established | Eight healthy volunteers, single blind within person comparison, six hour measurements. Altered metabolism shifted parent DXM and dextrorphan in opposite directions and changed acute subjective effects. | No attribution to either compound individually, direct receptor measure, established tolerance or drug cessation trajectory. |
+
+## Repeated DXM exposure in public drug development records | 2026-12-12
+
+| Dataset | Source and linkage | Endpoint | Limit |
+| --- | --- | --- | --- |
+| DXM-AXS-TM003 | [FDA Table 6](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/215430Orig1s000MultidisciplineR.pdf#page=47), [methods](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/215430Orig1s000MultidisciplineR.pdf#page=52); study 036629-1, same study across review editions | Adult CD-1 mice, day 1 and day 90 group plasma measures. Parent DXM and dextrorphan declined with the combination but not substantially with DXM alone. Main groups generally 16 per sex; separate satellite groups, per time point usable sample count not verified. | No brain exposure, paired tolerance outcome, or documented challenge after the four week recovery interval. |
+| DXM-AXS-GEMINI | Iosifescu et al., [PMID 35649167](https://pubmed.ncbi.nlm.nih.gov/35649167/), NCT04019704 | 327 randomized, six week depression outcome under combination versus placebo. | No verified repeated matched exposure and dissociation, interruption test or DXM only comparison. |

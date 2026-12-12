@@ -135,6 +135,8 @@ A [ketamine metabolite audit](research/2026-12-12-ketamine-metabolite-dissociati
 
 A [human DXM metabolism audit](research/2026-12-12-dxm-metabolism-versus-tolerance.md) found that acute effects differ with CYP2D6 activity and the parent drug to metabolite profile. The studies do not demonstrate acquired metabolic change, persistent tolerance or reversal.
 
+A [repeated DXM exposure audit](research/2026-12-12-dxm-repeated-exposure-regulatory-audit.md) found a mouse DXM only arm without a substantial fall in plasma parent or dextrorphan exposure by day 90. The corresponding human drug development record did not link repeated dissociation measurements to exposure. Neither tests persistent tolerance or reversal.
+
 ## Research archive
 
 | Entry | Focus |

@@ -32,6 +32,10 @@ The [Sumra analysis](../research/2026-12-12-ketamine-metabolite-dissociation-end
 
 The [DXM metabolism studies](../research/2026-12-12-dxm-metabolism-versus-tolerance.md) establish that acute effects can change as disposition changes but cannot explain acquired tolerance. Look for existing supervised records with repeated parent DXM and dextrorphan assays, the same response endpoint and a documented interval. Differentiate total from unconjugated dextrorphan and document co medication and assay timing. If no such DXM dataset is publicly described, record the bounded gap and return to the parallel ketamine cohort inventory rather than repeating the same two abstracts.
 
+## Follow up after the repeated DXM regulatory audit
+
+The [AXS-05 evidence audit](../research/2026-12-12-dxm-repeated-exposure-regulatory-audit.md) identifies repeated plasma assays in mice and a large human mood trial, not a paired human DXM tolerance dataset. Do not count the FDA review editions as independent datasets. Reopen this lead only if participant level data specifications or a new publication verify aligned response and analyte measurements. Return to existing ketamine trial protocols and look for the same scale at baseline and peak across maintenance or restart, with measured drug and metabolites. Preserve the independent DXM question.
+
 ## Previous queue and supporting leads
 
 
