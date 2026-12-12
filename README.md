@@ -145,6 +145,8 @@ A [five case IV ketamine restart audit](research/2026-12-12-iv-ketamine-matched-
 
 The [KADS subcutaneous restart audit](research/2026-12-12-kads-subcutaneous-restart-dissociation-audit.md) verifies a four week gap, but the published CADSS figure covers only extension sessions and does not give a paired contrast or matched concentrations across the break.
 
+In a [rat behavioral study](research/2026-12-12-ketamine-rat-discrimination-after-interruption.md), response curves shifted toward greater ketamine sensitivity after a period without exposure and back with resumed training. The result is specific to learned behavior and does not establish human dissociation recovery or a receptor mechanism.
+
 ## Research archive
 
 | Entry | Focus |

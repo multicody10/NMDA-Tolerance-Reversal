@@ -52,6 +52,10 @@ The [five case audit](../research/2026-12-12-iv-ketamine-matched-restart-case-au
 
 The [KADS audit](../research/2026-12-12-kads-subcutaneous-restart-dissociation-audit.md) confirms Supplementary Figure S8 is restricted to extension sessions and does not link scores across the four week trial medication gap. Reopen only with additional primary records. Return to the mechanism priority and look for direct attenuation with a selective perturbation following established tolerance.
 
+## Follow up after the rat discrimination and reinforcement audit
+
+The [Rocha abstract audit](../research/2026-12-12-ketamine-rat-discrimination-after-interruption.md) identifies a response shift across interruption in two behavioral tests, not an intervention for established human tolerance. Audit the Pouget macaque eye movement series (PMID 20309530) for comparable measurements across documented gaps, task practice controls and exposure data. Reopen Rocha only for primary methods or results not available in the abstract.
+
 ## Previous queue and supporting leads
 
 
