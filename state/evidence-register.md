@@ -295,3 +295,9 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Dataset | Primary source | Endpoint | Limit |
 | --- | --- | --- | --- |
 | KET-SINGH-IV-FREQUENCY | [PMID 27056608](https://pubmed.ncbi.nlm.nih.gov/27056608/), DOI 10.1176/appi.ajp.2016.16010037, [NCT01627782](https://clinicaltrials.gov/study/NCT01627782) | 68 randomized, 67 treated. Day 1 and 15 plasma ketamine and norketamine summaries were similar; 40 minute mean CADSS fell from 9.6 to 4.3 and 5.3 to 3.4 in the two active arms. | Clinical trial total is not the paired analytic denominator. No verified joint individual comparison, matched concentration at score time, or paired exposure and CADSS across a documented gap. |
+
+## IV ketamine schedule and metadata verification | 2026-12-12
+
+| Dataset | Primary records and linkage | Added information | Limits |
+| --- | --- | --- | --- |
+| KET-SINGH-IV-FREQUENCY, same cohort | [NCT01627782 results API](https://clinicaltrials.gov/api/v2/studies/NCT01627782), [YODA](https://yoda.yale.edu/clinical-trial/nct01627782-a-double-blind-randomized-placebo-controlled-parallel-group-dose-frequency-study-of-ketamine-in-subjects-with-treatment-resistant-depression/), [Health Canada submission 222855](https://clinical-information.canada.ca/ci-rc/item/222855) | Nominal end of infusion draw and score at 40 minutes on days 1 and 15. Parent peak concentration visit counts 16/16 initially and 14/15 on day 15. Data and methods catalogued for KETIVTRD2002. | Registry outcome counts are not a longitudinal pair count. No public specification verified, no actual time linkage, no verified comparison across a treatment interruption. |

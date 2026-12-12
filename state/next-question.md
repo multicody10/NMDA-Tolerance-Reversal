@@ -40,6 +40,10 @@ The [AXS-05 evidence audit](../research/2026-12-12-dxm-repeated-exposure-regulat
 
 [Singh NCT01627782](../research/2026-12-12-iv-ketamine-aligned-exposure-and-response.md) reports parent drug and norketamine plasma sampling and acute dissociation on days 1 and 15 of the blinded course. Audit the public supplement or dataset inventory for exact collection times, participant linkage, usable paired observations and delayed phase measurements. Do not treat group summaries as an exposure adjusted within person result or repeat the abstract search. If no suitable data are publicly verified, retain the bounded feasibility result and return to a distinct candidate.
 
+## Follow up after the IV ketamine registry audit
+
+The [registry audit](../research/2026-12-12-iv-ketamine-registry-sampling-audit.md) verifies the end of infusion sample on days 1 and 15 and visit denominators for parent peak concentration, not joint pairs. YODA and Health Canada catalogue detailed files. Do not seek controlled access without authorization or repeat the same public landing pages. Reopen only if actual collected time metadata or linkage fields can be verified. Look for a distinct cohort with a documented interruption for the persistence question.
+
 ## Previous queue and supporting leads
 
 

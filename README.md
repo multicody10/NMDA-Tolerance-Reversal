@@ -139,6 +139,8 @@ A [repeated DXM exposure audit](research/2026-12-12-dxm-repeated-exposure-regula
 
 A [paired visit IV ketamine audit](research/2026-12-12-iv-ketamine-aligned-exposure-and-response.md) found less dissociation with similar group plasma summaries for ketamine and norketamine on days 1 and 15 in the same trial. This is a useful lead for attenuation during treatment, not an individual exposure matched analysis or a restart result.
 
+A [registry and data inventory follow up](research/2026-12-12-iv-ketamine-registry-sampling-audit.md) confirmed a nominal 40 minute blood draw on both scored IV ketamine visits and documented a smaller day 15 sample. Detailed data are catalogued, but person level linkage, measured concentration at each assessment, and any gap comparison remain unverified.
+
 ## Research archive
 
 | Entry | Focus |
