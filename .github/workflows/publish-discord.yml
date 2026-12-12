@@ -63,6 +63,7 @@ jobs:
           BEFORE_SHA: ${{ github.event.before }}
           EVENT_NAME: ${{ github.event_name }}
           RESEARCH_FILE: ${{ inputs.research_file }}
+          HEAD_COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
           DIAGRAMS: ${{ steps.changes.outputs.diagrams }}
         shell: bash
         run: |
@@ -71,6 +72,9 @@ jobs:
           files=()
           if [[ "$EVENT_NAME" == "workflow_dispatch" ]]; then
             [[ -z "$RESEARCH_FILE" ]] || files+=("$RESEARCH_FILE")
+          elif [[ "$HEAD_COMMIT_MESSAGE" =~ ^\[replay\ discord\]\ (research/[A-Za-z0-9._-]+\.md)$ ]]; then
+            files+=("${BASH_REMATCH[1]}")
+            DIAGRAMS=false
           elif [[ -n "$BEFORE_SHA" && ! "$BEFORE_SHA" =~ ^0+$ ]]; then
             args+=(--base "$BEFORE_SHA")
             mapfile -d '' -t files < <(git diff --name-only -z --diff-filter=ACMR "$BEFORE_SHA" HEAD -- 'research/*.md')

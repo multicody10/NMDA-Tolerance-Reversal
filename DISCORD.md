@@ -25,3 +25,5 @@ python scripts/publish_discord.py --diagrams research/2026-12-06-initial.md
 ```
 
 No user mentions are enabled in the generated messages.
+
+For a targeted replay via Git when manual dispatch is unavailable, a push that triggers this workflow may use the exact single line commit message `[replay discord] research/<filename>.md`. This explicitly republishes only that file, without diagrams or archive deduplication. Use only for requested replays.
