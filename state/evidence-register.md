@@ -370,3 +370,11 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | --- | --- | --- | --- |
 | DXM-REZAEE-CROSSOVER-2025 | [DOI 10.1002/jcph.70049](https://doi.org/10.1002/jcph.70049) | 23 adults, randomized crossover. Mean unconjugated dextrorphan exposure over 24 hours: 17.4 ng·h/mL after direct dextrorphan versus 32.5 after DXM (p = .003). Cumulative cough suppression did not differ significantly in pairwise comparisons. | The modeled relative cough potency had 96% relative standard error. Visits assess acute cough, not acquired tolerance or reversal. |
 | DXM-MOGHADAMNIA-COUGH-2003 | [PMID 12848776](https://pubmed.ncbi.nlm.nih.gov/12848776/) | Older crossover analysis used total dextrorphan for its cough model. | Do not compare its modeled concentrations directly with unconjugated concentrations or transfer cough estimates to central effects. |
+
+## Ketamine cue and subunit target evidence | 2026-12-13
+
+| Dataset | Primary source | Endpoint | Limits |
+| --- | --- | --- | --- |
+| KET-DE-VRY-CUE-2003 | [PMID 12799525](https://pubmed.ncbi.nlm.nih.gov/12799525/), abstract | Ro 25-6981 greater than 80% ketamine lever responding, ifenprodil 33%. | Acute generalization; no reversal, persistent adaptation or matched brain exposure. |
+| KET-NARITA-CUE-2001 | [PMID 11438305](https://pubmed.ncbi.nlm.nih.gov/11438305/), abstract and preview | Ifenprodil did not substitute; DXM fully substituted in Fischer 344 rats. | Does not isolate GluN2A or test cross tolerance; no direct comparison to the De Vry protocol. |
+| NMDA-HANSEN-ASSEMBLY-2014 | [Figure 3 and Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC3957490/) | In recombinant receptors without added zinc, maximum ifenprodil current inhibition 88% in GluN2B/GluN2B and 32% in GluN2A/GluN2B assemblies. | Recombinant channel pharmacology, not in vivo probe engagement or an adaptation after ketamine. |

@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Next comparison: test subunit function, not cue substitution
+
+The [GluN2B target audit](../research/2026-12-13-ketamine-cue-glun2b-target-audit.md) retains GluN2B as a mechanistic lead, not a reversal candidate. Look for primary studies pairing a measured reduction in direct response with subunit resolved currents or receptor assembly after repeated exposure. A selective change after the deficit is established carries more weight than acute cue substitution. Keep the parallel DXM disposition and intervention evidence tracks open.
+
 ## Active queue: mechanism and reversal
 
 **First question:** Among the primary DXM and ketamine studies already indexed, did any selective receptor or circuit perturbation change an established reduction in a directly measured drug response, or did it change only a surrogate such as protein abundance, memory or locomotion? Check the experimental sequence, exposure measurements and controls before attributing tolerance to the perturbation. Treat PCP evidence as comparative only.

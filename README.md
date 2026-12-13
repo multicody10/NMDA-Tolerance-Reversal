@@ -13,6 +13,8 @@ PCP and other compounds are comparators where they help test a specific mechanis
 
 The [cumulative reversal roadmap](research/2026-12-13-dissociative-tolerance-reversal-roadmap.md) sets the evidence threshold and ranks the research needed to identify and validate an intervention.
 
+The [GluN2B target audit](research/2026-12-13-ketamine-cue-glun2b-target-audit.md) separates acute ketamine cue substitution from evidence that a target causes or reverses established tolerance.
+
 ## Current findings
 
 The archived literature suggests that receptor upregulation alone is insufficient to explain all long lasting adaptations following NMDA antagonist exposure. Several competing mechanisms merit investigation.
