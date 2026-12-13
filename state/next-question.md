@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Next comparison: a measured loss of drug response
+
+The [neonatal current audit](../research/2026-12-13-ketamine-neonatal-nmda-current-audit.md) does not connect the current rebound to attenuated ketamine response. Check the adult rat intracranial self stimulation experiment [PMC4058412](https://pmc.ncbi.nlm.nih.gov/articles/PMC4058412/) for what the last ketamine test actually measures. Separate its timing and endpoint from the later cocaine positive control. Seek linked physiological measurements or keep the behavioral and current datasets separate.
+
 ## Next comparison: test subunit function, not cue substitution
 
 The [GluN2B target audit](../research/2026-12-13-ketamine-cue-glun2b-target-audit.md) retains GluN2B as a mechanistic lead, not a reversal candidate. Look for primary studies pairing a measured reduction in direct response with subunit resolved currents or receptor assembly after repeated exposure. A selective change after the deficit is established carries more weight than acute cue substitution. Keep the parallel DXM disposition and intervention evidence tracks open.

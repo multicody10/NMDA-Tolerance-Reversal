@@ -378,3 +378,10 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | KET-DE-VRY-CUE-2003 | [PMID 12799525](https://pubmed.ncbi.nlm.nih.gov/12799525/), abstract | Ro 25-6981 greater than 80% ketamine lever responding, ifenprodil 33%. | Acute generalization; no reversal, persistent adaptation or matched brain exposure. |
 | KET-NARITA-CUE-2001 | [PMID 11438305](https://pubmed.ncbi.nlm.nih.gov/11438305/), abstract and preview | Ifenprodil did not substitute; DXM fully substituted in Fischer 344 rats. | Does not isolate GluN2A or test cross tolerance; no direct comparison to the De Vry protocol. |
 | NMDA-HANSEN-ASSEMBLY-2014 | [Figure 3 and Table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC3957490/) | In recombinant receptors without added zinc, maximum ifenprodil current inhibition 88% in GluN2B/GluN2B and 32% in GluN2A/GluN2B assemblies. | Recombinant channel pharmacology, not in vivo probe engagement or an adaptation after ketamine. |
+
+## Repeated ketamine and neonatal receptor currents | 2026-12-13
+
+| Dataset | Primary source | Measured outcomes | Limits |
+| --- | --- | --- | --- |
+| KET-JIN-NEONATAL-2021 | [Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC8360360/) | Extrasynaptic anterior cingulate currents in neonatal slices at 3, 8 and 12 hours were about 105%, 148% and 150% of the 12 hour saline control. | The post exposure time course did not include adolescents or directly isolate GluN2B within the late current. No paired attenuation or reversal outcome. |
+| KET-KOKANE-NEONATAL-2017 | [PMID 28782587](https://pubmed.ncbi.nlm.nih.gov/28782587/), abstract | Related prior study reports increased neonatal currents up to 6 hours with a GluN2B contribution. | Same research group, not independent corroboration. Does not identify the later extrasynaptic receptor assembly or test tolerance. |

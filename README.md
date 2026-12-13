@@ -15,6 +15,8 @@ The [cumulative reversal roadmap](research/2026-12-13-dissociative-tolerance-rev
 
 The [GluN2B target audit](research/2026-12-13-ketamine-cue-glun2b-target-audit.md) separates acute ketamine cue substitution from evidence that a target causes or reverses established tolerance.
 
+The [neonatal NMDA current audit](research/2026-12-13-ketamine-neonatal-nmda-current-audit.md) found a functional current rebound after repeated ketamine in developing rat cortex, without a measured decline in drug response or a test of reversal.
+
 ## Current findings
 
 The archived literature suggests that receptor upregulation alone is insufficient to explain all long lasting adaptations following NMDA antagonist exposure. Several competing mechanisms merit investigation.
