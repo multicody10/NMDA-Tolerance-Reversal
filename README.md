@@ -151,6 +151,8 @@ A [rat electrophysiology audit](research/2026-12-12-ketamine-spreading-depolariz
 
 A [mouse slice comparison](research/2026-12-13-ketamine-repeated-wave-slice-comparison.md) found that ketamine slowed and shortened repeated depolarization waves more strongly during initial exposure. Those outcomes are distinct from complete wave blockade in the rat experiment, so repeated electrical activity does not establish one universal tolerance mechanism.
 
+An [NMDA current audit](research/2026-12-13-ketamine-channel-block-versus-release.md) finds that repeated activation can deepen acute ketamine block while drug is present and help release block after washout under different membrane conditions. Neither result demonstrates an acquired change in sensitivity after repeated exposure.
+
 ## Research archive
 
 | Entry | Focus |

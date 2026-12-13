@@ -331,3 +331,10 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Dataset | Primary source | Measured outcomes | Limits |
 | --- | --- | --- | --- |
 | KET-REINHART-SLICE-2018 | [PMID 29653188](https://pubmed.ncbi.nlm.nih.gov/29653188/), [Figure 2 and Supplementary Figure 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC6261532/) | Nine preparations in Figure 2, with progressively slower propagation and shorter electrical shifts during acute exposure. Longer preincubation: first versus third wave p = .27 and .51, respectively. | Nominal bath concentration does not establish tissue equilibration; different endpoint and preparation from complete blockade in rats. No post cessation tolerance or reversal. |
+
+## Acute NMDA channel current kinetics | 2026-12-13
+
+| Dataset | Primary source | Measured outcomes | Limits |
+| --- | --- | --- | --- |
+| KET-MACDONALD-1987 | [PMID 2443623](https://pubmed.ncbi.nlm.nih.gov/2443623/), abstract | Cultured mouse hippocampal neurons: repeated activation deepened block while ketamine was present, and agonist with depolarization could relieve block. | Acute current and occupancy, not acquired tolerance. |
+| KET-MA-LHB-2023 | [Figure 4 and Extended Data Figure 8](https://pmc.ncbi.nlm.nih.gov/articles/PMC10600008/) | Evoked NMDA currents in mouse lateral habenula slices: paired input and depolarization after washout restored 80% of baseline; input alone did not give comparable recovery. | Specific slice conditions, no reduction of a later ketamine response after repeated exposure. |
