@@ -8,6 +8,10 @@
 
 **Keep separate:** Within treatment response changes and persistence after a documented gap can support different conclusions. The archived human exposure and cessation leads remain open, but acute toxicity reports are out of scope unless they directly distinguish an active tolerance hypothesis.
 
+## Follow up after the direct dextrorphan crossover audit
+
+The [crossover audit](../research/2026-12-13-dxm-dextrorphan-crossover-assay-audit.md) identifies two ways to get a false exposure match: assume equal metabolite exposure from different arms or mix total and unconjugated assays. Check the original AVR-103 assay method or supporting FDA analytical tables to classify the reported dextrorphan analyte. If unspecified, label it as such. Do not carry cough model parameters into dissociation or reversal studies.
+
 ## Next comparison after the rat ketamine disposition audit
 
 The [anesthetic tolerance audit](../research/2026-12-12-ketamine-anesthetic-tolerance-disposition.md) separates a measured drop in response duration from downstream markers. Two experiments support faster metabolism, but the hypnosis finding differs by protocol. Next, look for a repeated ketamine experiment that pairs a central response with comparable parent drug and metabolite exposure in the brain, ideally with a selective receptor or circuit perturbation after the response has already declined. If only return of righting, analgesia, cognition, or motor sensitization was measured, name that endpoint rather than equating it with dissociation. Preserve the independent DXM mechanism and established reversal priorities.

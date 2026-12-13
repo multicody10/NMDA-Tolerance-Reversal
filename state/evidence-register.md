@@ -363,3 +363,10 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Dataset | Primary records | Measured outcomes | Limits |
 | --- | --- | --- | --- |
 | DXM-AVR-103 | [FDA NDA 21-879](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2010/021879Orig1s000ClinPharmR.pdf#page=217); 00-AVR-103 in study inventory, 99-AVR-103 in detailed tables | Healthy volunteers classified as extensive metabolizers. DXM alone arm: day 1 and day 8 parent and dextrorphan profiles. 65 enrolled; detailed review reports 47 completing and included in pharmacokinetic analyses across all arms. | Descriptive group summaries without verified monotherapy pair counts or timed central effects; not a gap or reversal comparison. |
+
+## Human DXM and dextrorphan analyte comparison | 2026-12-13
+
+| Dataset | Primary record | Measured outcomes | Limits |
+| --- | --- | --- | --- |
+| DXM-REZAEE-CROSSOVER-2025 | [DOI 10.1002/jcph.70049](https://doi.org/10.1002/jcph.70049) | 23 adults, randomized crossover. Mean unconjugated dextrorphan exposure over 24 hours: 17.4 ng·h/mL after direct dextrorphan versus 32.5 after DXM (p = .003). Cumulative cough suppression did not differ significantly in pairwise comparisons. | The modeled relative cough potency had 96% relative standard error. Visits assess acute cough, not acquired tolerance or reversal. |
+| DXM-MOGHADAMNIA-COUGH-2003 | [PMID 12848776](https://pubmed.ncbi.nlm.nih.gov/12848776/) | Older crossover analysis used total dextrorphan for its cough model. | Do not compare its modeled concentrations directly with unconjugated concentrations or transfer cough estimates to central effects. |

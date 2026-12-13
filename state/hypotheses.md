@@ -145,3 +145,5 @@ Assigned 2026-12-06 to preserve the existing mechanism specific register. The li
 **Primate linkage audit, 2026-12-13:** [The archival report](../research/2026-12-13-dextrorphan-primate-source-linkage.md) likely overlaps the Aceto meeting abstract. It does not strengthen the mechanistic claim as an independent replication or provide a late response after cessation.
 
 **Human parent DXM exposure audit, 2026-12-13:** [FDA records](../research/2026-12-13-human-dxm-monotherapy-exposure-audit.md) show serial parent and metabolite assays after DXM alone. Similar group peak means do not establish individual comparability or explain response without a timed effect measure.
+
+**H02 analyte audit, 2026-12-13:** The [direct dextrorphan crossover](../research/2026-12-13-dxm-dextrorphan-crossover-assay-audit.md) verifies lower unconjugated exposure after direct administration than after DXM. The acute cough model does not validate a central effect or receptor mechanism. Track total and unconjugated assays separately; neither is automatically a measure of brain exposure.

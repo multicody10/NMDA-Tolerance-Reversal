@@ -161,6 +161,8 @@ The [primate source linkage audit](research/2026-12-13-dextrorphan-primate-sourc
 
 The [human DXM monotherapy exposure audit](research/2026-12-13-human-dxm-monotherapy-exposure-audit.md) identifies serial parent and metabolite assays in the FDA development records, but no matched brain response scores. Group average concentrations do not establish comparable individual exposure.
 
+The [direct dextrorphan crossover audit](research/2026-12-13-dxm-dextrorphan-crossover-assay-audit.md) found lower unconjugated dextrorphan exposure after direct administration than after DXM. The study measured cough and cannot rank neurological potency. Total and unconjugated metabolite assays must remain distinct.
+
 ## Research archive
 
 | Entry | Focus |
