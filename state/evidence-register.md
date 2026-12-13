@@ -406,3 +406,9 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | --- | --- | --- | --- |
 | KET-KANTROWITZ-POMA-2020 | [Figure 2 and supplemental table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7608251/) | Higher dose arm reduced overall BPRS versus placebo; no detectable CADSS effect. | Volunteers selected for imaging response, no established tolerance. |
 | KET-KANTROWITZ-TS134-2020 | [Figure 2 and supplemental table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC7608251/) | Lower dose arm reduced BPRS positive symptoms versus post hoc pooled placebo; no detectable CADSS effect. | Pooled placebo shares controls with the pomaglumetad analysis. No tolerance or reversal comparison. |
+
+## Conditioned ketamine response
+
+| Dataset ID | Primary source | Measured endpoint and limits |
+| --- | --- | --- |
+| KET-SILVA-CARDOSO-2021 | [PMID 33786719](https://pubmed.ncbi.nlm.nih.gov/33786719/); [2017 USP proceedings](https://www.hu.usp.br/wp-content/uploads/sites/113/2016/05/Anais-XIReuniaoAnual-2017.pdf#page=34) are related | Rat sedative tolerance in familiar vs unfamiliar context and associated regional dopamine changes; no verified matched drug concentrations, causal dopamine test, durable change, or human dissociation endpoint. [Audit](../research/2026-12-13-ketamine-conditioned-sedative-tolerance.md). |

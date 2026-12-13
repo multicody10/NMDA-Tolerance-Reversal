@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Ketamine mechanism: separate conditioning from recovery
+
+The [conditioned sedation audit](../research/2026-12-13-ketamine-conditioned-sedative-tolerance.md) adds a testable explanation for changes on trained rat tasks. Distinguish time away from drug, time away from the task, and context at assessment. Prioritize evidence from separately measured untrained endpoints and comparable exposure before promoting a receptor or intervention hypothesis. Keep the human DXM and reversal evidence tracks separate.
+
 ## Intervention evidence: separate symptom domains
 
 The [mGlu2/3 endpoint audit](../research/2026-12-13-ketamine-mglu23-endpoint-audit.md) keeps acute psychiatric symptoms and imaging separate from dissociation. Require a direct response and a prior measured decline before ranking a post exposure intervention. Next prioritize the parallel DXM adult response and disposition branch rather than another acute ketamine pretreatment comparison.

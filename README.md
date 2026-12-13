@@ -25,6 +25,8 @@ The [mGlu2/3 endpoint audit](research/2026-12-13-ketamine-mglu23-endpoint-audit.
 
 The [FDA dextrorphan assay audit](research/2026-12-13-dxm-fda-dextrorphan-assay-classification.md) established that the repeated DXM study used hydrolyzed plasma. Its metabolite values cannot be compared directly with unconjugated dextrorphan assays.
 
+The [conditioned sedation audit](research/2026-12-13-ketamine-conditioned-sedative-tolerance.md) identifies learned context as an alternative explanation for one rat ketamine response, not a validated reversal mechanism.
+
 ## Current findings
 
 The archived literature suggests that receptor upregulation alone is insufficient to explain all long lasting adaptations following NMDA antagonist exposure. Several competing mechanisms merit investigation.
