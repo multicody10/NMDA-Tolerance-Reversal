@@ -72,6 +72,10 @@ The [channel current audit](../research/2026-12-13-ketamine-channel-block-versus
 
 The [Elersič reanalysis](../research/2026-12-13-ketamine-falls-and-distance-reanalysis.md) reproduced the rate result and verified that absolute falls decreased less consistently. Reopen for new event timing or independent controlled replication, not another ratio audit. Return to the DXM track and look for a directly reduced repeated response that was measured alongside comparable exposure.
 
+## Follow up after the direct dextrorphan response audit
+
+The [dextrorphan audit](../research/2026-12-13-dextrorphan-direct-response-tolerance.md) finds behavioral attenuation under repeated direct metabolite exposure. Check the original Martin and Jasinski primate records for linkage to the Aceto meeting abstract and a quantified response after cessation. Keep parent DXM separate unless it was actually administered and measured.
+
 ## Previous queue and supporting leads
 
 

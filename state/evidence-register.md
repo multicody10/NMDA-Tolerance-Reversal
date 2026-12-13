@@ -344,3 +344,10 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Dataset | Primary records | Measured outcomes | Limits |
 | --- | --- | --- | --- |
 | KET-ELERSIC-WISTAR-2024 | [PLOS ONE](https://doi.org/10.1371/journal.pone.0299379), [author data v2](https://doi.org/10.6084/m9.figshare.23898696.v2) | Eight paired S15 rats; first 15 minutes, falls per meter fell in seven, falls declined in five, distance grew in eight. Published rate p = .022 reproduced; exploratory count p = .108. | Rate and aggregate fall counts are different outcomes; no delayed gap, matched concentrations or validated reversal. |
+
+## Repeated direct dextrorphan response | 2026-12-13
+
+| Dataset | Primary source | Measured outcomes | Limits |
+| --- | --- | --- | --- |
+| DXO-CARNEY-RAT-1981 | [PMID 7214094](https://pubmed.ncbi.nlm.nih.gov/7214094/), [full paper](https://doi.org/10.1111/j.1476-5381.1981.tb09120.x) | Six male rats; threefold right shift in suppression of food reinforced responding, p < .05; no detected levorphanol shift. | During maintenance, no exposure assays or independent practice control; no human dissociation or reversal. |
+| DXO-ACETO-RHESUS-2006 | [CPDD abstract 5](https://d2p55c5k0gw6a2.cloudfront.net/wp-content/uploads/2015/04/2006abstractbook.pdf#page=3) | Three rhesus macaques; initial ataxia and body sag reported to diminish by day 10. Withdrawal reported separately. | Conference abstract, escalating regimen, no quantified exposure or later response; prior primate series linkage unverified. |

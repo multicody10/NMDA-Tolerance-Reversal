@@ -155,6 +155,8 @@ An [NMDA current audit](research/2026-12-13-ketamine-channel-block-versus-releas
 
 An [eight rat data reanalysis](research/2026-12-13-ketamine-falls-and-distance-reanalysis.md) reproduced the lower falls per meter result after repeated S ketamine. Distance increased in all eight, and absolute falls fell in only five. The motor endpoint is sensitive to how movement is counted.
 
+A [direct dextrorphan response audit](research/2026-12-13-dextrorphan-direct-response-tolerance.md) found a reduced effect on trained responding in rats and a small primate report of attenuated motor effects. Neither establishes persistent parent DXM tolerance, its receptor mechanism or reversal.
+
 ## Research archive
 
 | Entry | Focus |
