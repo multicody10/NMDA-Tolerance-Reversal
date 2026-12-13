@@ -412,3 +412,9 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Dataset ID | Primary source | Measured endpoint and limits |
 | --- | --- | --- |
 | KET-SILVA-CARDOSO-2021 | [PMID 33786719](https://pubmed.ncbi.nlm.nih.gov/33786719/); [2017 USP proceedings](https://www.hu.usp.br/wp-content/uploads/sites/113/2016/05/Anais-XIReuniaoAnual-2017.pdf#page=34) are related | Rat sedative tolerance in familiar vs unfamiliar context and associated regional dopamine changes; no verified matched drug concentrations, causal dopamine test, durable change, or human dissociation endpoint. [Audit](../research/2026-12-13-ketamine-conditioned-sedative-tolerance.md). |
+
+## NMDA pore sensitivity reference controls
+
+| Primary source | Contrast | Interpretation |
+| --- | --- | --- |
+| [PMC10902181](https://pmc.ncbi.nlm.nih.gov/articles/PMC10902181/), Tables 1 and 2 | Recombinant GluN1/GluN2B: N615K reduced block by parent DXM and ketamine, N616K increased potency for both in 1 mM magnesium. See [audit](../research/2026-12-13-dxm-ketamine-pore-sensitivity-controls.md). | Causal receptor perturbation in a genetic model; not acquired tolerance or reversal. No dextrorphan measurement. |

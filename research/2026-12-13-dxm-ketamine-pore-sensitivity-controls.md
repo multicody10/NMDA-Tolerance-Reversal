@@ -1,0 +1,8 @@
+# One NMDA pore, different drug responses
+## Finding: Nearby variants changed drug block in opposite directions
+In frog oocytes expressing GluN1/GluN2B, with 1 mM extracellular magnesium, DXM and ketamine inhibited 90% and 86% of wild type current at the highest tested concentrations for each drug. With GluN2B-N615K the values fell to 33% and 6.5% (18 and 16 oocytes). The neighboring N616K variant instead increased potency for both, lowering the fitted concentration needed for half inhibition from 22 to 4.5 µM for DXM and from 14 to 2.5 µM for ketamine. Table 1 and Fig. 3 resolve a typo in the Results, which names N616K for both increased and reduced DXM potency.
+-# [Primary study, Tables 1 and 2 and Figs. 3 and 4](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10902181/>)
+### Criticism
+This is a genetic perturbation in frog cells, not a receptor change discovered after repeated exposure. Calling the paper's genetic rescue assay “tolerance reversal” would be a hell of a category error. The study did not test dextrorphan, adult native receptor assemblies, or behavior. Reduced block at the highest tested concentration also does not prove that no higher concentration could block the variant.
+### Wishful Thinking
+These are useful reference patterns for asking whether an acquired change occurs at the receptor itself. In adult models with independently verified attenuation, compare native current responses to parent DXM, dextrorphan and ketamine at controlled exposure before prioritizing a shared pore mechanism. If native block is unchanged while the intact response fades, downgrade altered pore sensitivity and prioritize circuit compensation or disposition. A change in native current alone would still not demonstrate reversal.

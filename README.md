@@ -27,6 +27,8 @@ The [FDA dextrorphan assay audit](research/2026-12-13-dxm-fda-dextrorphan-assay-
 
 The [conditioned sedation audit](research/2026-12-13-ketamine-conditioned-sedative-tolerance.md) identifies learned context as an alternative explanation for one rat ketamine response, not a validated reversal mechanism.
 
+The [NMDA pore sensitivity comparison](research/2026-12-13-dxm-ketamine-pore-sensitivity-controls.md) provides genetic reference patterns for altered receptor block by DXM and ketamine, not evidence that repeated exposure produces those changes.
+
 ## Current findings
 
 The archived literature suggests that receptor upregulation alone is insufficient to explain all long lasting adaptations following NMDA antagonist exposure. Several competing mechanisms merit investigation.
