@@ -141,3 +141,5 @@ Assigned 2026-12-06 to preserve the existing mechanism specific register. The li
 **Motor endpoint audit, 2026-12-13:** The [Elersič reanalysis](../research/2026-12-13-ketamine-falls-and-distance-reanalysis.md) showed longer distance in all eight S15 rats and fewer falls in only five. A rate can detect changes per meter without establishing fewer total falls. No gap or receptor mechanism was tested.
 
 **Direct metabolite response audit, 2026-12-13:** [Dextrorphan attenuation](../research/2026-12-13-dextrorphan-direct-response-tolerance.md) can occur in animal behavior without administration of parent DXM. This removes conversion from parent DXM as a prerequisite in these models but leaves dextrorphan disposition, task practice and central adaptation unresolved.
+
+**Primate linkage audit, 2026-12-13:** [The archival report](../research/2026-12-13-dextrorphan-primate-source-linkage.md) likely overlaps the Aceto meeting abstract. It does not strengthen the mechanistic claim as an independent replication or provide a late response after cessation.

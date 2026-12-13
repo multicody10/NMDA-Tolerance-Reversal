@@ -76,6 +76,10 @@ The [Elersič reanalysis](../research/2026-12-13-ketamine-falls-and-distance-rea
 
 The [dextrorphan audit](../research/2026-12-13-dextrorphan-direct-response-tolerance.md) finds behavioral attenuation under repeated direct metabolite exposure. Check the original Martin and Jasinski primate records for linkage to the Aceto meeting abstract and a quantified response after cessation. Keep parent DXM separate unless it was actually administered and measured.
 
+## Follow up after the primate source linkage audit
+
+The [linkage audit](../research/2026-12-13-dextrorphan-primate-source-linkage.md) ties the Aceto meeting abstract to earlier reports with the same design and outcomes. Reopen only if original records establish distinct animal cohorts or a later measurement of the same response. Return to supervised repeated parent DXM studies with quantified response and exposure.
+
 ## Previous queue and supporting leads
 
 
