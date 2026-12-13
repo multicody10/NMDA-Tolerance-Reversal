@@ -424,3 +424,9 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Dataset ID | Primary source | Outcome and limit |
 | --- | --- | --- |
 | KET-STEVENS-HAIN-1981 | [PMID 7325355](https://pubmed.ncbi.nlm.nih.gov/7325355/) and [Figure 2](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1365-2044.1981.tb08695.x#page=3) | One child, 18 visits, supplemental intravenous drug in 11. Authors suggest improved anesthesia after gaps. No standardized amount, route, matched exposure or dissociation outcome. [Audit](../research/2026-12-13-ketamine-pediatric-anesthesia-gap.md). |
+
+## Adult use history and acute dissociation
+
+| Primary source | Measured contrast | Limits |
+| --- | --- | --- |
+| [PMID 11331033](https://pubmed.ncbi.nlm.nih.gov/11331033/), Table 3 | 18 frequent and 19 infrequent users; acute adapted scale difference −4.43 points (approximate Welch 95% CI −20.1 to +11.3); visit at day 3 assessed residual symptoms. [Audit](../research/2026-12-13-ketamine-frequent-user-dissociation-contrast.md). | Self reported amounts, no measured exposure, no equivalence or within person tolerance and reversal test; absolute scale coding unverified. |

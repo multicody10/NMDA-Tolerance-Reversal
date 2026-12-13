@@ -31,6 +31,8 @@ The [NMDA pore sensitivity comparison](research/2026-12-13-dxm-ketamine-pore-sen
 
 The [pediatric anesthesia gap audit](research/2026-12-13-ketamine-pediatric-anesthesia-gap.md) verifies a historical report of better anesthesia after interruptions, but amounts and routes varied and the outcome was not dissociation.
 
+The [frequent user dissociation comparison](research/2026-12-13-ketamine-frequent-user-dissociation-contrast.md) finds a wide uncertainty interval and unverified exposure, so similar scores do not establish acquired ketamine tolerance.
+
 ## Current findings
 
 The archived literature suggests that receptor upregulation alone is insufficient to explain all long lasting adaptations following NMDA antagonist exposure. Several competing mechanisms merit investigation.

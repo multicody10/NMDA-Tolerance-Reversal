@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Human ketamine evidence: verify acute contrasts in people with prior use
+
+The [frequent user comparison](../research/2026-12-13-ketamine-frequent-user-dissociation-contrast.md) measured a direct dissociation endpoint but did not verify exposure; the later visit measured residual symptoms. Keep optional retrospective analyses focused on paired, comparable exposure and review scale coding before pooling clinical and observational data.
+
 ## Human evidence: adjudicate historical interruption claims
 
 The [pediatric anesthesia gap audit](../research/2026-12-13-ketamine-pediatric-anesthesia-gap.md) puts interrupted pediatric anesthesia in its own tier. Do not pool procedure success, time without movement, sleep, or current use with direct dissociation scores. For subsequent historical leads, verify the primary report and distinguish actual response at comparable exposure from changes in amounts or route.
