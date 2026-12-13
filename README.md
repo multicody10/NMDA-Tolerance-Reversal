@@ -35,6 +35,8 @@ The [frequent user dissociation comparison](research/2026-12-13-ketamine-frequen
 
 The [DXM spinal fluid audit](research/2026-12-13-dxm-als-csf-exposure-audit.md) verifies paired human blood and spinal fluid samples but finds no analyte specific link to timed neurological response.
 
+The [human brain compartment audit](research/2026-12-13-dxm-human-brain-compartment-audit.md) separates serum, spinal fluid, and tissue concentration for parent DXM. Published dextrorphan maxima do not establish a matched tissue ratio.
+
 ## Current findings
 
 The archived literature suggests that receptor upregulation alone is insufficient to explain all long lasting adaptations following NMDA antagonist exposure. Several competing mechanisms merit investigation.

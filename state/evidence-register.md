@@ -436,3 +436,10 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Primary source | Observation | Limits |
 | --- | --- | --- |
 | [PMID 7998781](https://pubmed.ncbi.nlm.nih.gov/7998781/) | Thirteen adults with ALS; seven paired cerebrospinal fluid and plasma measurements at steady state; dextrorphan ratio median 7%, reported range 0 to 12.7%. | Cited urine protocol measures both forms, no verified matrix specific preparation. Memory retests not timed acute response, no cessation comparison. [Audit](../research/2026-12-13-dxm-als-csf-exposure-audit.md). |
+
+## DXM: human tissue and compartment comparisons
+
+| Primary source | Observation | Limits |
+| --- | --- | --- |
+| [PMID 8622162](https://pubmed.ncbi.nlm.nih.gov/8622162/) | 181 neurosurgery patients, 212 courses; parent brain tissue concentration reported at 68 times serum; spinal fluid about one quarter of serum. | Matched counts and assay details not verified; metabolite maxima cannot establish a paired ratio. Tolerability, not acquired tolerance. [Audit](../research/2026-12-13-dxm-human-brain-compartment-audit.md). |
+| [PMID 7562518](https://pubmed.ncbi.nlm.nih.gov/7562518/) | Acute rat disposition study reports close correspondence of unconjugated, not conjugated, plasma dextrorphan with brain dextrorphan. | Not a human or repeated exposure study. |

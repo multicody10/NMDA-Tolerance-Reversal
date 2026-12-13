@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## DXM exposure: distinguish tissue, fluid, and active exposure
+
+The [human brain compartment audit](../research/2026-12-13-dxm-human-brain-compartment-audit.md) finds that parent DXM partitions differently into brain tissue and spinal fluid in neurosurgical patients. Verify sampling times and within person denominators before using the human estimates. Keep unconjugated dextrorphan separate and do not treat tissue concentration as unbound exposure.
+
 ## DXM exposure: verify blood to central compartment comparisons
 
 The [ALS monotherapy audit](../research/2026-12-13-dxm-als-csf-exposure-audit.md) adds human cerebrospinal fluid and plasma data with uncertain metabolite preparation. Do not pool the ratio with explicitly unconjugated assays. Prioritize studies that validate the analyte and have a timed response at comparable exposure, not more single compartment steady state summaries.
