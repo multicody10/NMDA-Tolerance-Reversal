@@ -357,3 +357,9 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Dataset | Primary records | Added information | Limits |
 | --- | --- | --- | --- |
 | DXO-ACETO-RHESUS-2006, likely historical overlap | [Monograph 152, p. 168](https://archives.nida.nih.gov/sites/default/files/monograph152.pdf#page=179), [CPDD abstract 5](https://d2p55c5k0gw6a2.cloudfront.net/wp-content/uploads/2015/04/2006abstractbook.pdf#page=3) | Matching duration and escalation details, acute attenuation and worsening withdrawal after naltrexone; monograph explicitly cites an earlier report. | No animal identifiers verified. Group as likely overlapping rather than counting replication. No delayed response contrast or matched concentrations. |
+
+## Human repeated DXM monotherapy exposure | 2026-12-13
+
+| Dataset | Primary records | Measured outcomes | Limits |
+| --- | --- | --- | --- |
+| DXM-AVR-103 | [FDA NDA 21-879](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2010/021879Orig1s000ClinPharmR.pdf#page=217); 00-AVR-103 in study inventory, 99-AVR-103 in detailed tables | Healthy volunteers classified as extensive metabolizers. DXM alone arm: day 1 and day 8 parent and dextrorphan profiles. 65 enrolled; detailed review reports 47 completing and included in pharmacokinetic analyses across all arms. | Descriptive group summaries without verified monotherapy pair counts or timed central effects; not a gap or reversal comparison. |

@@ -80,6 +80,10 @@ The [dextrorphan audit](../research/2026-12-13-dextrorphan-direct-response-toler
 
 The [linkage audit](../research/2026-12-13-dextrorphan-primate-source-linkage.md) ties the Aceto meeting abstract to earlier reports with the same design and outcomes. Reopen only if original records establish distinct animal cohorts or a later measurement of the same response. Return to supervised repeated parent DXM studies with quantified response and exposure.
 
+## Follow up after the human DXM monotherapy assay audit
+
+The [FDA audit](../research/2026-12-13-human-dxm-monotherapy-exposure-audit.md) verifies day 1 and day 8 monotherapy assays but no paired central response. Check the direct DXM versus dextrorphan crossover, DOI 10.1002/jcph.70049, for exact analytes, comparator and endpoint. Do not claim a cough outcome or single drug visit measures dissociation or acquired tolerance.
+
 ## Previous queue and supporting leads
 
 

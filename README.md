@@ -159,6 +159,8 @@ A [direct dextrorphan response audit](research/2026-12-13-dextrorphan-direct-res
 
 The [primate source linkage audit](research/2026-12-13-dextrorphan-primate-source-linkage.md) found an archival dextrorphan report with the same study design and outcomes as the meeting abstract. Treat them as likely overlapping, not independent replication.
 
+The [human DXM monotherapy exposure audit](research/2026-12-13-human-dxm-monotherapy-exposure-audit.md) identifies serial parent and metabolite assays in the FDA development records, but no matched brain response scores. Group average concentrations do not establish comparable individual exposure.
+
 ## Research archive
 
 | Entry | Focus |
