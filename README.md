@@ -17,6 +17,8 @@ The [GluN2B target audit](research/2026-12-13-ketamine-cue-glun2b-target-audit.m
 
 The [neonatal NMDA current audit](research/2026-12-13-ketamine-neonatal-nmda-current-audit.md) found a functional current rebound after repeated ketamine in developing rat cortex, without a measured decline in drug response or a test of reversal.
 
+The [adult rat ketamine timing audit](research/2026-12-13-ketamine-icss-tolerance-timing.md) finds reduced suppression of a trained response during repeated exposure. The later positive control used a different drug and cannot establish recovery of ketamine sensitivity.
+
 ## Current findings
 
 The archived literature suggests that receptor upregulation alone is insufficient to explain all long lasting adaptations following NMDA antagonist exposure. Several competing mechanisms merit investigation.

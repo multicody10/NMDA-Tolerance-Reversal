@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Next comparison: does attenuation depend on the task?
+
+The [intracranial self stimulation audit](../research/2026-12-13-ketamine-icss-tolerance-timing.md) closes the apparent gap test: ketamine was tested before the two days without it, and the later positive control used cocaine. Compare adult response attenuation across trained and untrained outcomes with measured brain exposure. Do not pool behavioral attenuation with neonatal currents. If no matched exposure dataset qualifies, advance the parallel intervention evidence screen.
+
 ## Next comparison: a measured loss of drug response
 
 The [neonatal current audit](../research/2026-12-13-ketamine-neonatal-nmda-current-audit.md) does not connect the current rebound to attenuated ketamine response. Check the adult rat intracranial self stimulation experiment [PMC4058412](https://pmc.ncbi.nlm.nih.gov/articles/PMC4058412/) for what the last ketamine test actually measures. Separate its timing and endpoint from the later cocaine positive control. Seek linked physiological measurements or keep the behavioral and current datasets separate.

@@ -385,3 +385,9 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | --- | --- | --- | --- |
 | KET-JIN-NEONATAL-2021 | [Figure 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC8360360/) | Extrasynaptic anterior cingulate currents in neonatal slices at 3, 8 and 12 hours were about 105%, 148% and 150% of the 12 hour saline control. | The post exposure time course did not include adolescents or directly isolate GluN2B within the late current. No paired attenuation or reversal outcome. |
 | KET-KOKANE-NEONATAL-2017 | [PMID 28782587](https://pubmed.ncbi.nlm.nih.gov/28782587/), abstract | Related prior study reports increased neonatal currents up to 6 hours with a GluN2B contribution. | Same research group, not independent corroboration. Does not identify the later extrasynaptic receptor assembly or test tolerance. |
+
+## Repeated ketamine and intracranial self stimulation | 2026-12-13
+
+| Dataset | Primary source | Measured outcomes | Limits |
+| --- | --- | --- | --- |
+| KET-HILLHOUSE-ICSS-2014 | [PMID 24522331, Figures 4–7](https://pmc.ncbi.nlm.nih.gov/articles/PMC4058412/) | Six male rats met training criteria. Ketamine suppressed lever responding less during repeated treatment. A single ketamine test on day 22 still reduced responding at some frequencies. Day 25 assessed cocaine. | Day 22 not comparable to the cumulative tests; no ketamine test after the planned interruption, measured exposure, receptor readout or intervention. |
