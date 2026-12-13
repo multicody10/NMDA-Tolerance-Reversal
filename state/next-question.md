@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Intervention evidence: first response versus trajectory
+
+The [lamotrigine audit](../research/2026-12-13-ketamine-lamotrigine-response-audit.md) classifies the human evidence as acute modulation or an observational difference during treatment. For the next intervention comparison, require treatment after a measured decline, a comparator and a direct response endpoint. In existing serial cohorts, distinguish the first session response from how it changes across treatment. Do not infer a reversal from a lower average dissociation score.
+
 ## Next comparison: does attenuation depend on the task?
 
 The [intracranial self stimulation audit](../research/2026-12-13-ketamine-icss-tolerance-timing.md) closes the apparent gap test: ketamine was tested before the two days without it, and the later positive control used cocaine. Compare adult response attenuation across trained and untrained outcomes with measured brain exposure. Do not pool behavioral attenuation with neonatal currents. If no matched exposure dataset qualifies, advance the parallel intervention evidence screen.

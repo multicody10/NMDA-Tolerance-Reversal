@@ -1,0 +1,8 @@
+# Can lamotrigine distinguish acute effects from tolerance?
+## Finding: The same dissociation measure changed in some comparisons
+In a crossover study of 16 healthy completers, Anand et al. found lower acute dissociation ratings after lamotrigine pretreatment. Group mean parent ketamine concentrations were similar at the two sampled times. A randomized study in 26 patients with depression did not detect a difference in dissociation scores at the end of infusion. In a separate 62 person chart review, the IV ketamine subgroup had lower average dissociation ratings among people already taking lamotrigine (1.3 versus 3.8 over the first five sessions).
+-# [Anand et al., Figures 1 and 3](<https://jamanetwork.com/journals/jamapsychiatry/fullarticle/481584>), [Mathew et al.](<https://pmc.ncbi.nlm.nih.gov/articles/PMC3883127/>), [Joseph et al., Figure S1](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10459873/>)
+### Criticism
+Lower dissociation before tolerance is established is the wrong direction and the wrong experiment for reversal. The chart review was not randomized, and only eight people across both treatment routes were already taking lamotrigine. A lower average across sessions does not show that the scores declined faster. Similar parent drug means in the crossover do not establish equivalent exposure or directly measure glutamate release.
+### Wishful Thinking
+Keep lamotrigine in the acute response evidence tier, not on the reversal list. Existing serial clinical records could help distinguish a lower first session score from a steeper decline across treatment. If the difference is present from the first visit and the slopes are similar, it supports an acute interaction rather than a change in how tolerance develops.

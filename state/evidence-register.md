@@ -391,3 +391,11 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Dataset | Primary source | Measured outcomes | Limits |
 | --- | --- | --- | --- |
 | KET-HILLHOUSE-ICSS-2014 | [PMID 24522331, Figures 4–7](https://pmc.ncbi.nlm.nih.gov/articles/PMC4058412/) | Six male rats met training criteria. Ketamine suppressed lever responding less during repeated treatment. A single ketamine test on day 22 still reduced responding at some frequencies. Day 25 assessed cocaine. | Day 22 not comparable to the cumulative tests; no ketamine test after the planned interruption, measured exposure, receptor readout or intervention. |
+
+## Human ketamine dissociation with lamotrigine | 2026-12-13
+
+| Dataset | Primary source | Measured outcomes | Limits |
+| --- | --- | --- | --- |
+| KET-ANAND-LTG-2000 | [Figures 1 and 3](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/481584) | 16 healthy completers; lower acute dissociation with pretreatment, similar group mean parent ketamine at sampled times. | Acute crossover, not matched metabolite exposure or established tolerance reversal. |
+| KET-MATHEW-LTG-2010 | [Phase 1 results](https://pmc.ncbi.nlm.nih.gov/articles/PMC3883127/) | 26 randomized to pretreatment; no detectable difference in end of infusion dissociation. | A null comparison does not establish equivalence. Later riluzole phase assessed depressive relapse, not tolerance. |
+| KET-JOSEPH-LTG-2023 | [Results and Figure S1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10459873/) | 62 in historical cohort, eight already on lamotrigine. In the IV subgroup, mean CADSS over five sessions was 1.3 with versus 3.8 without (reported p = .02). | Observational, unadjusted p values for multiple comparisons, no verified reversal or controlled medication change after tolerance. |

@@ -19,6 +19,8 @@ The [neonatal NMDA current audit](research/2026-12-13-ketamine-neonatal-nmda-cur
 
 The [adult rat ketamine timing audit](research/2026-12-13-ketamine-icss-tolerance-timing.md) finds reduced suppression of a trained response during repeated exposure. The later positive control used a different drug and cannot establish recovery of ketamine sensitivity.
 
+The [lamotrigine response audit](research/2026-12-13-ketamine-lamotrigine-response-audit.md) classifies mixed human evidence as acute response modulation, not a reversal of established tolerance.
+
 ## Current findings
 
 The archived literature suggests that receptor upregulation alone is insufficient to explain all long lasting adaptations following NMDA antagonist exposure. Several competing mechanisms merit investigation.
