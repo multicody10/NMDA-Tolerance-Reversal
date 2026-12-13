@@ -399,3 +399,10 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | KET-ANAND-LTG-2000 | [Figures 1 and 3](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/481584) | 16 healthy completers; lower acute dissociation with pretreatment, similar group mean parent ketamine at sampled times. | Acute crossover, not matched metabolite exposure or established tolerance reversal. |
 | KET-MATHEW-LTG-2010 | [Phase 1 results](https://pmc.ncbi.nlm.nih.gov/articles/PMC3883127/) | 26 randomized to pretreatment; no detectable difference in end of infusion dissociation. | A null comparison does not establish equivalence. Later riluzole phase assessed depressive relapse, not tolerance. |
 | KET-JOSEPH-LTG-2023 | [Results and Figure S1](https://pmc.ncbi.nlm.nih.gov/articles/PMC10459873/) | 62 in historical cohort, eight already on lamotrigine. In the IV subgroup, mean CADSS over five sessions was 1.3 with versus 3.8 without (reported p = .02). | Observational, unadjusted p values for multiple comparisons, no verified reversal or controlled medication change after tolerance. |
+
+## Human mGlu2/3 acute ketamine response | 2026-12-13
+
+| Dataset | Primary source | Measured outcomes | Limits |
+| --- | --- | --- | --- |
+| KET-KANTROWITZ-POMA-2020 | [Figure 2 and supplemental table 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC7608251/) | Higher dose arm reduced overall BPRS versus placebo; no detectable CADSS effect. | Volunteers selected for imaging response, no established tolerance. |
+| KET-KANTROWITZ-TS134-2020 | [Figure 2 and supplemental table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC7608251/) | Lower dose arm reduced BPRS positive symptoms versus post hoc pooled placebo; no detectable CADSS effect. | Pooled placebo shares controls with the pomaglumetad analysis. No tolerance or reversal comparison. |

@@ -21,6 +21,8 @@ The [adult rat ketamine timing audit](research/2026-12-13-ketamine-icss-toleranc
 
 The [lamotrigine response audit](research/2026-12-13-ketamine-lamotrigine-response-audit.md) classifies mixed human evidence as acute response modulation, not a reversal of established tolerance.
 
+The [mGlu2/3 endpoint audit](research/2026-12-13-ketamine-mglu23-endpoint-audit.md) separates effects on acute psychiatric symptom ratings from a detectable effect on dissociation. Neither is evidence of reversal.
+
 ## Current findings
 
 The archived literature suggests that receptor upregulation alone is insufficient to explain all long lasting adaptations following NMDA antagonist exposure. Several competing mechanisms merit investigation.

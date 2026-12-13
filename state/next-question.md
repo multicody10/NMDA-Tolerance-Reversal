@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Intervention evidence: separate symptom domains
+
+The [mGlu2/3 endpoint audit](../research/2026-12-13-ketamine-mglu23-endpoint-audit.md) keeps acute psychiatric symptoms and imaging separate from dissociation. Require a direct response and a prior measured decline before ranking a post exposure intervention. Next prioritize the parallel DXM adult response and disposition branch rather than another acute ketamine pretreatment comparison.
+
 ## Intervention evidence: first response versus trajectory
 
 The [lamotrigine audit](../research/2026-12-13-ketamine-lamotrigine-response-audit.md) classifies the human evidence as acute modulation or an observational difference during treatment. For the next intervention comparison, require treatment after a measured decline, a comparator and a direct response endpoint. In existing serial cohorts, distinguish the first session response from how it changes across treatment. Do not infer a reversal from a lower average dissociation score.
