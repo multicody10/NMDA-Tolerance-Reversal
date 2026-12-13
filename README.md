@@ -29,6 +29,8 @@ The [conditioned sedation audit](research/2026-12-13-ketamine-conditioned-sedati
 
 The [NMDA pore sensitivity comparison](research/2026-12-13-dxm-ketamine-pore-sensitivity-controls.md) provides genetic reference patterns for altered receptor block by DXM and ketamine, not evidence that repeated exposure produces those changes.
 
+The [pediatric anesthesia gap audit](research/2026-12-13-ketamine-pediatric-anesthesia-gap.md) verifies a historical report of better anesthesia after interruptions, but amounts and routes varied and the outcome was not dissociation.
+
 ## Current findings
 
 The archived literature suggests that receptor upregulation alone is insufficient to explain all long lasting adaptations following NMDA antagonist exposure. Several competing mechanisms merit investigation.

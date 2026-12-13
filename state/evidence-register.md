@@ -418,3 +418,9 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Primary source | Contrast | Interpretation |
 | --- | --- | --- |
 | [PMC10902181](https://pmc.ncbi.nlm.nih.gov/articles/PMC10902181/), Tables 1 and 2 | Recombinant GluN1/GluN2B: N615K reduced block by parent DXM and ketamine, N616K increased potency for both in 1 mM magnesium. See [audit](../research/2026-12-13-dxm-ketamine-pore-sensitivity-controls.md). | Causal receptor perturbation in a genetic model; not acquired tolerance or reversal. No dextrorphan measurement. |
+
+## Historical pediatric anesthesia across scheduling gaps
+
+| Dataset ID | Primary source | Outcome and limit |
+| --- | --- | --- |
+| KET-STEVENS-HAIN-1981 | [PMID 7325355](https://pubmed.ncbi.nlm.nih.gov/7325355/) and [Figure 2](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1365-2044.1981.tb08695.x#page=3) | One child, 18 visits, supplemental intravenous drug in 11. Authors suggest improved anesthesia after gaps. No standardized amount, route, matched exposure or dissociation outcome. [Audit](../research/2026-12-13-ketamine-pediatric-anesthesia-gap.md). |

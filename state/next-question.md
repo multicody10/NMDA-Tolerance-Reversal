@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Human evidence: adjudicate historical interruption claims
+
+The [pediatric anesthesia gap audit](../research/2026-12-13-ketamine-pediatric-anesthesia-gap.md) puts interrupted pediatric anesthesia in its own tier. Do not pool procedure success, time without movement, sleep, or current use with direct dissociation scores. For subsequent historical leads, verify the primary report and distinguish actual response at comparable exposure from changes in amounts or route.
+
 ## Receptor mechanism: establish altered block in native currents
 
 The [pore sensitivity comparison](../research/2026-12-13-dxm-ketamine-pore-sensitivity-controls.md) gives positive and negative reference patterns for receptor block, not an acquired tolerance model. Seek adult repeated exposure studies that directly measure native current blockade and an independent attenuated response. Include dextrorphan separately from parent DXM. Stable native block would downgrade the pore sensitivity branch, without ruling out changes in circuit output, receptor abundance or localization.
