@@ -325,3 +325,9 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Dataset | Primary source | Measured outcomes | Limits |
 | --- | --- | --- | --- |
 | KET-AMEMORI-RAT-1990 | [PMID 2397416](https://pubmed.ncbi.nlm.nih.gov/2397416/), abstract | 15 rats total; suppression of evoked spreading depolarization weakened across repeated waves and exposure. | Arm counts and actual tissue exposure not verified; no direct currents, post cessation follow up or rescue intervention. |
+
+## Repeated spreading depolarization in mouse slices | 2026-12-13
+
+| Dataset | Primary source | Measured outcomes | Limits |
+| --- | --- | --- | --- |
+| KET-REINHART-SLICE-2018 | [PMID 29653188](https://pubmed.ncbi.nlm.nih.gov/29653188/), [Figure 2 and Supplementary Figure 1](https://pmc.ncbi.nlm.nih.gov/articles/PMC6261532/) | Nine preparations in Figure 2, with progressively slower propagation and shorter electrical shifts during acute exposure. Longer preincubation: first versus third wave p = .27 and .51, respectively. | Nominal bath concentration does not establish tissue equilibration; different endpoint and preparation from complete blockade in rats. No post cessation tolerance or reversal. |

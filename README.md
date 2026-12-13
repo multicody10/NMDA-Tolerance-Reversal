@@ -149,6 +149,8 @@ In a [rat behavioral study](research/2026-12-12-ketamine-rat-discrimination-afte
 
 A [rat electrophysiology audit](research/2026-12-12-ketamine-spreading-depolarization-response.md) identifies acute loss of ketamine suppression of spreading depolarization with repeated waves. The receptor explanation remains unverified; this is neither persistent tolerance nor a reversal study.
 
+A [mouse slice comparison](research/2026-12-13-ketamine-repeated-wave-slice-comparison.md) found that ketamine slowed and shortened repeated depolarization waves more strongly during initial exposure. Those outcomes are distinct from complete wave blockade in the rat experiment, so repeated electrical activity does not establish one universal tolerance mechanism.
+
 ## Research archive
 
 | Entry | Focus |

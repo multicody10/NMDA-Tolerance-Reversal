@@ -60,6 +60,10 @@ The [Rocha abstract audit](../research/2026-12-12-ketamine-rat-discrimination-af
 
 The [Amemori and Bureš audit](../research/2026-12-12-ketamine-spreading-depolarization-response.md) identifies a direct acute electrical attenuation outcome. Check whether later tissue studies measured attenuation across repeated waves at constant ketamine exposure or only compared initial suppression and downstream injury. The public Pouget abstract does not verify a documented gap; reopen when full methods are available.
 
+## Follow up after the repeated wave slice comparison
+
+The [slice comparison](../research/2026-12-13-ketamine-repeated-wave-slice-comparison.md) found strengthening, not attenuation, of slowing and shortening during initial ketamine exposure. Do not equate those measures with complete wave blockade. Check primary receptor current work for repeated activation effects after drug concentration equilibrates, and distinguish acute channel kinetics from adaptations after repeated drug exposure.
+
 ## Previous queue and supporting leads
 
 
