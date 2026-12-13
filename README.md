@@ -59,7 +59,7 @@ No supplement, medication or combination has demonstrated reversal of persistent
 
 | Evidence domain | Finding | Limitation |
 | --- | --- | --- |
-| Human cross tolerance | A [2021 ACMT conference case abstract](https://pmc.ncbi.nlm.nih.gov/articles/PMC8011778/) describes apparent DXM to ketamine cross tolerance. | Inadequate emergency sedation in one report; no verified cessation, dissociation scale, measured receptor mechanism or long term trajectory. |
+| Human cross tolerance | A [2021 ACMT conference case abstract](https://pmc.ncbi.nlm.nih.gov/articles/PMC8011778/) describes apparent DXM to ketamine cross tolerance. | Inadequate emergency sedation in one report, [likely from the same case history](research/2026-12-13-dxm-ketamine-human-case-linkage.md) as the long term DXM case. No verified cessation, dissociation scale, or receptor measurement. |
 | Receptor regulation | A [DXM withdrawal rat model](https://doi.org/10.48048/tis.2026.12104) reports altered hippocampal GluN1 protein and behavior. | Protein abundance does not establish receptor function; no human reversal endpoint. |
 | Nutritional intervention | [Inulin studies](https://pubmed.ncbi.nlm.nih.gov/42022121/) report cognitive and signaling effects in ketamine exposed mice. | Preclinical neurological outcomes, not reversal of drug tolerance. |
 | Neuroprotection | [NAC](https://pubmed.ncbi.nlm.nih.gov/28634445/) and [L-carnitine](https://pubmed.ncbi.nlm.nih.gov/23065140/) have been investigated in experimental injury models. | Prevention or attenuation is not reversal of an established human deficit. |

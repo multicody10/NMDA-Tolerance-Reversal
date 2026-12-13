@@ -1,0 +1,8 @@
+# Are the two human DXM tolerance reports independent?
+## Finding: The published records strongly suggest one case history
+The Olives et al. paper on reported DXM tolerance and the Nguyen et al. conference abstract on failed emergency ketamine sedation both give exactly 163 DXM toxicity visits out of 174 over 110 months. They share an author and a healthcare institution. The specific match is strong evidence that the records overlap, although neither report explicitly confirms the linkage. Count them provisionally as one case family, not two independent observations.
+-# [Olives et al.](<https://pubmed.ncbi.nlm.nih.gov/30903576/>), [Nguyen et al., ACMT abstract 096](<https://www.acmt.net/wp-content/uploads/2022/11/2021_Article_2021ACMTAnnualScientificMeetin.pdf#page=32>)
+### Criticism
+Two publications are not two patients. The first report combines self reported escalation with bromide related chloride assay interference, not measured DXM or dextrorphan exposure. The second adds one failed sedation attempt during acute agitation, with no prior matched ketamine response, no verified abstinence, and no receptor measurement. The linkage strengthens the case history, not the receptor theory.
+### Wishful Thinking
+The combined record gives a reason to look for independent clinical records that capture response to both drugs. The case would become evidence for a shared tolerance mechanism only with reproducible response changes at comparable exposure and against plausible alternatives such as unrelated agitation or coexposure. Until then it supports neither universal cross tolerance nor a reversal target.
