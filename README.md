@@ -23,6 +23,8 @@ The [lamotrigine response audit](research/2026-12-13-ketamine-lamotrigine-respon
 
 The [mGlu2/3 endpoint audit](research/2026-12-13-ketamine-mglu23-endpoint-audit.md) separates effects on acute psychiatric symptom ratings from a detectable effect on dissociation. Neither is evidence of reversal.
 
+The [FDA dextrorphan assay audit](research/2026-12-13-dxm-fda-dextrorphan-assay-classification.md) established that the repeated DXM study used hydrolyzed plasma. Its metabolite values cannot be compared directly with unconjugated dextrorphan assays.
+
 ## Current findings
 
 The archived literature suggests that receptor upregulation alone is insufficient to explain all long lasting adaptations following NMDA antagonist exposure. Several competing mechanisms merit investigation.

@@ -362,7 +362,7 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 
 | Dataset | Primary records | Measured outcomes | Limits |
 | --- | --- | --- | --- |
-| DXM-AVR-103 | [FDA NDA 21-879](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2010/021879Orig1s000ClinPharmR.pdf#page=217); 00-AVR-103 in study inventory, 99-AVR-103 in detailed tables | Healthy volunteers classified as extensive metabolizers. DXM alone arm: day 1 and day 8 parent and dextrorphan profiles. 65 enrolled; detailed review reports 47 completing and included in pharmacokinetic analyses across all arms. | Descriptive group summaries without verified monotherapy pair counts or timed central effects; not a gap or reversal comparison. |
+| DXM-AVR-103 | [FDA NDA 21-879](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2010/021879Orig1s000ClinPharmR.pdf#page=217); 00-AVR-103 in study inventory, 99-AVR-103 in detailed tables | Healthy volunteers classified as extensive metabolizers. DXM alone arm: day 1 and day 8 parent and dextrorphan profiles from hydrolyzed plasma. 65 enrolled; detailed review reports 47 completing and included in pharmacokinetic analyses across all arms. | Descriptive group summaries without verified monotherapy pair counts or timed central effects; not a gap or reversal comparison. [Study assay method](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2010/021879Orig1s000ClinPharmR.pdf#page=216). |
 
 ## Human DXM and dextrorphan analyte comparison | 2026-12-13
 

@@ -157,3 +157,5 @@ Assigned 2026-12-06 to preserve the existing mechanism specific register. The li
 **Acute intervention audit, 2026-12-13:** [Lamotrigine studies](../research/2026-12-13-ketamine-lamotrigine-response-audit.md) give mixed evidence for acute modulation of ketamine dissociation. Comparable group mean parent levels in one experiment do not verify mediation by glutamate. No study started treatment after documenting attenuated response or tested reversal.
 
 **Glutamate pathway audit, 2026-12-13:** [Kantrowitz et al.](../research/2026-12-13-ketamine-mglu23-endpoint-audit.md) report changes in some ketamine induced psychiatric symptoms but no detected dissociation effect with mGlu2/3 agonists. Acute symptom modulation and imaging do not identify a mechanism for persistent loss of response or validate a reversal intervention.
+
+**DXM exposure correction, 2026-12-13:** The [AVR-103 assay](../research/2026-12-13-dxm-fda-dextrorphan-assay-classification.md) measured dextrorphan after hydrolysis. Similar group means do not rule out a change in unconjugated exposure. Such a change is possible, not demonstrated.

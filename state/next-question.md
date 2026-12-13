@@ -36,7 +36,7 @@ The [GluN2B target audit](../research/2026-12-13-ketamine-cue-glun2b-target-audi
 
 ## Follow up after the direct dextrorphan crossover audit
 
-The [crossover audit](../research/2026-12-13-dxm-dextrorphan-crossover-assay-audit.md) identifies two ways to get a false exposure match: assume equal metabolite exposure from different arms or mix total and unconjugated assays. Check the original AVR-103 assay method or supporting FDA analytical tables to classify the reported dextrorphan analyte. If unspecified, label it as such. Do not carry cough model parameters into dissociation or reversal studies.
+The [study specific FDA method audit](../research/2026-12-13-dxm-fda-dextrorphan-assay-classification.md) verifies hydrolyzed plasma in AVR-103. Follow up only with evidence that separates unconjugated dextrorphan from hydrolyzed totals and links it to a timed drug response. Do not carry cough model parameters into dissociation or reversal studies.
 
 ## Next comparison after the rat ketamine disposition audit
 
