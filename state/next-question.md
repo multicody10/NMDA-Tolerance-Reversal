@@ -1,5 +1,11 @@
 # Research priorities and next discriminating question | 2026-12-12
 
+## Active roadmap: from tolerance mechanism to intervention
+
+Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolerance-reversal-roadmap.md) to choose work. Establish the response change and distinguish exposure from sensitivity. In parallel, map published interventions to modifiable targets and rank the evidence. Promote candidates only when they address a measured deficit that predates intervention. Track recovery with time separately from an intervention effect.
+
+The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
+
 ## Active queue: mechanism and reversal
 
 **First question:** Among the primary DXM and ketamine studies already indexed, did any selective receptor or circuit perturbation change an established reduction in a directly measured drug response, or did it change only a surrogate such as protein abundance, memory or locomotion? Check the experimental sequence, exposure measurements and controls before attributing tolerance to the perturbation. Treat PCP evidence as comparative only.

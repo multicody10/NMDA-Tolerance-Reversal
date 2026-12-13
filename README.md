@@ -9,7 +9,9 @@ An open, cumulative research project investigating persistent neuroadaptations f
 
 PCP and other compounds are comparators where they help test a specific mechanism. Objective brain function during cessation is tracked separately from drug response. Acute toxicity and peripheral outcomes are not proxies for either goal.
 
-**Current status:** Active hypothesis generation and evidence synthesis. No clinically validated pharmacological method for reversing persistent human DXM tolerance has been established.
+**Current status:** Active hypothesis generation and evidence synthesis. No clinically validated method for reversing persistent human dissociative tolerance to DXM or ketamine has been established.
+
+The [cumulative reversal roadmap](research/2026-12-13-dissociative-tolerance-reversal-roadmap.md) sets the evidence threshold and ranks the research needed to identify and validate an intervention.
 
 ## Current findings
 
