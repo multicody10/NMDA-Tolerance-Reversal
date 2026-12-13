@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## DXM exposure: verify blood to central compartment comparisons
+
+The [ALS monotherapy audit](../research/2026-12-13-dxm-als-csf-exposure-audit.md) adds human cerebrospinal fluid and plasma data with uncertain metabolite preparation. Do not pool the ratio with explicitly unconjugated assays. Prioritize studies that validate the analyte and have a timed response at comparable exposure, not more single compartment steady state summaries.
+
 ## Human ketamine evidence: verify acute contrasts in people with prior use
 
 The [frequent user comparison](../research/2026-12-13-ketamine-frequent-user-dissociation-contrast.md) measured a direct dissociation endpoint but did not verify exposure; the later visit measured residual symptoms. Keep optional retrospective analyses focused on paired, comparable exposure and review scale coding before pooling clinical and observational data.

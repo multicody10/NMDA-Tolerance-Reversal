@@ -33,6 +33,8 @@ The [pediatric anesthesia gap audit](research/2026-12-13-ketamine-pediatric-anes
 
 The [frequent user dissociation comparison](research/2026-12-13-ketamine-frequent-user-dissociation-contrast.md) finds a wide uncertainty interval and unverified exposure, so similar scores do not establish acquired ketamine tolerance.
 
+The [DXM spinal fluid audit](research/2026-12-13-dxm-als-csf-exposure-audit.md) verifies paired human blood and spinal fluid samples but finds no analyte specific link to timed neurological response.
+
 ## Current findings
 
 The archived literature suggests that receptor upregulation alone is insufficient to explain all long lasting adaptations following NMDA antagonist exposure. Several competing mechanisms merit investigation.

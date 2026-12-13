@@ -430,3 +430,9 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Primary source | Measured contrast | Limits |
 | --- | --- | --- |
 | [PMID 11331033](https://pubmed.ncbi.nlm.nih.gov/11331033/), Table 3 | 18 frequent and 19 infrequent users; acute adapted scale difference −4.43 points (approximate Welch 95% CI −20.1 to +11.3); visit at day 3 assessed residual symptoms. [Audit](../research/2026-12-13-ketamine-frequent-user-dissociation-contrast.md). | Self reported amounts, no measured exposure, no equivalence or within person tolerance and reversal test; absolute scale coding unverified. |
+
+## Human DXM monotherapy and spinal fluid
+
+| Primary source | Observation | Limits |
+| --- | --- | --- |
+| [PMID 7998781](https://pubmed.ncbi.nlm.nih.gov/7998781/) | Thirteen adults with ALS; seven paired cerebrospinal fluid and plasma measurements at steady state; dextrorphan ratio median 7%, reported range 0 to 12.7%. | Cited urine protocol measures both forms, no verified matrix specific preparation. Memory retests not timed acute response, no cessation comparison. [Audit](../research/2026-12-13-dxm-als-csf-exposure-audit.md). |
