@@ -41,6 +41,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- [Ketamine waking concentration audit](research/2026-12-13-ketamine-waking-concentration-audit.md): rats recovered the righting reflex earlier at higher measured plasma ketamine after a second exposure. A separate longer exposure study found faster drug decline. Distinguish the waking threshold from the concentration trajectory before assigning a mechanism.
+
 The archived literature suggests that receptor upregulation alone is insufficient to explain all long lasting adaptations following NMDA antagonist exposure. Several competing mechanisms merit investigation.
 
 | Research finding | Experimental context | Interpretation |
