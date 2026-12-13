@@ -338,3 +338,9 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | --- | --- | --- | --- |
 | KET-MACDONALD-1987 | [PMID 2443623](https://pubmed.ncbi.nlm.nih.gov/2443623/), abstract | Cultured mouse hippocampal neurons: repeated activation deepened block while ketamine was present, and agonist with depolarization could relieve block. | Acute current and occupancy, not acquired tolerance. |
 | KET-MA-LHB-2023 | [Figure 4 and Extended Data Figure 8](https://pmc.ncbi.nlm.nih.gov/articles/PMC10600008/) | Evoked NMDA currents in mouse lateral habenula slices: paired input and depolarization after washout restored 80% of baseline; input alone did not give comparable recovery. | Specific slice conditions, no reduction of a later ketamine response after repeated exposure. |
+
+## Ketamine motor response data audit | 2026-12-13
+
+| Dataset | Primary records | Measured outcomes | Limits |
+| --- | --- | --- | --- |
+| KET-ELERSIC-WISTAR-2024 | [PLOS ONE](https://doi.org/10.1371/journal.pone.0299379), [author data v2](https://doi.org/10.6084/m9.figshare.23898696.v2) | Eight paired S15 rats; first 15 minutes, falls per meter fell in seven, falls declined in five, distance grew in eight. Published rate p = .022 reproduced; exploratory count p = .108. | Rate and aggregate fall counts are different outcomes; no delayed gap, matched concentrations or validated reversal. |

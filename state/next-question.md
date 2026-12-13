@@ -68,6 +68,10 @@ The [slice comparison](../research/2026-12-13-ketamine-repeated-wave-slice-compa
 
 The [channel current audit](../research/2026-12-13-ketamine-channel-block-versus-release.md) separates development and release of acute ketamine pore occupancy. Advance the direct behavioral question: inspect Elersič et al. DOI 10.1371/journal.pone.0299379 and the associated Figshare release 10.6084/m9.figshare.23898696.v2 for paired absolute falls and distance in the same first 15 minute window. A change in a ratio or a separate one hour locomotor outcome cannot establish what its numerator did.
 
+## Follow up after the falls and distance reanalysis
+
+The [Elersič reanalysis](../research/2026-12-13-ketamine-falls-and-distance-reanalysis.md) reproduced the rate result and verified that absolute falls decreased less consistently. Reopen for new event timing or independent controlled replication, not another ratio audit. Return to the DXM track and look for a directly reduced repeated response that was measured alongside comparable exposure.
+
 ## Previous queue and supporting leads
 
 

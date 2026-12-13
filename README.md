@@ -153,6 +153,8 @@ A [mouse slice comparison](research/2026-12-13-ketamine-repeated-wave-slice-comp
 
 An [NMDA current audit](research/2026-12-13-ketamine-channel-block-versus-release.md) finds that repeated activation can deepen acute ketamine block while drug is present and help release block after washout under different membrane conditions. Neither result demonstrates an acquired change in sensitivity after repeated exposure.
 
+An [eight rat data reanalysis](research/2026-12-13-ketamine-falls-and-distance-reanalysis.md) reproduced the lower falls per meter result after repeated S ketamine. Distance increased in all eight, and absolute falls fell in only five. The motor endpoint is sensitive to how movement is counted.
+
 ## Research archive
 
 | Entry | Focus |
