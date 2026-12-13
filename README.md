@@ -37,6 +37,8 @@ The [DXM spinal fluid audit](research/2026-12-13-dxm-als-csf-exposure-audit.md) 
 
 The [human brain compartment audit](research/2026-12-13-dxm-human-brain-compartment-audit.md) separates serum, spinal fluid, and tissue concentration for parent DXM. Published dextrorphan maxima do not establish a matched tissue ratio.
 
+The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-test.md) distinguishes rodent cross tolerance in anesthesia or analgesia from a human acute dissociation result. It does not support an opioid directed reversal candidate.
+
 ## Current findings
 
 The archived literature suggests that receptor upregulation alone is insufficient to explain all long lasting adaptations following NMDA antagonist exposure. Several competing mechanisms merit investigation.

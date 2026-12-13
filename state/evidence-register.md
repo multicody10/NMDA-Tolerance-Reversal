@@ -443,3 +443,10 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | --- | --- | --- |
 | [PMID 8622162](https://pubmed.ncbi.nlm.nih.gov/8622162/) | 181 neurosurgery patients, 212 courses; parent brain tissue concentration reported at 68 times serum; spinal fluid about one quarter of serum. | Matched counts and assay details not verified; metabolite maxima cannot establish a paired ratio. Tolerability, not acquired tolerance. [Audit](../research/2026-12-13-dxm-human-brain-compartment-audit.md). |
 | [PMID 7562518](https://pubmed.ncbi.nlm.nih.gov/7562518/) | Acute rat disposition study reports close correspondence of unconjugated, not conjugated, plasma dextrorphan with brain dextrorphan. | Not a human or repeated exposure study. |
+
+## Opioid related ketamine cross tolerance and acute blockade
+
+| Primary source | Observation | Limits |
+| --- | --- | --- |
+| [PMID 30696519](https://pubmed.ncbi.nlm.nih.gov/30696519/) and [PMID 3449808](https://pubmed.ncbi.nlm.nih.gov/3449808/) | Rat anesthesia depth and mouse analgesia show cross tolerance with prior morphine in separate studies; outcomes differ. | No matched exposure or verified delayed receptor rescue. |
+| [DOI 10.1038/s41591-025-03800-w](https://doi.org/10.1038/s41591-025-03800-w) | Randomized human crossover, 26 completers; no detected acute CADSS difference after naltrexone despite different Glx/tNAA response. | Acute modulation study, not tolerance or reversal. [Comparison](../research/2026-12-13-ketamine-opioid-endpoint-test.md). |
