@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Ketamine mechanism: separate transmitter baseline from evoked change
+
+The [prefrontal transmitter audit](../research/2026-12-13-ketamine-prefrontal-transmitter-baselines.md) identifies a blunted relative dopamine response without proof of lower absolute dopamine. Do not elevate transmitter directed interventions without evidence linking the signal to a measured deficit at comparable exposure. Keep absolute, evoked, and baseline concentrations separate.
+
 ## Ketamine mechanism: separate waking threshold from clearance
 
 The [waking concentration audit](../research/2026-12-13-ketamine-waking-concentration-audit.md) contrasts an acute shift in parent concentration at righting recovery with faster drug decline in a separate longer exposure model. Require aligned concentration and response trajectories before preferring either explanation; keep animal hypnosis distinct from human dissociation.

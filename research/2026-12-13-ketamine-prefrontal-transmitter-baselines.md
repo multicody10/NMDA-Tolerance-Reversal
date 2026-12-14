@@ -1,0 +1,8 @@
+# Repeated ketamine blunted the dopamine rise, not necessarily the level
+## Finding
+Lindefors et al. compared rats given ketamine after seven days of ketamine or saline (six per group). Before the day 8 test, mean prefrontal dopamine was 1.31 nM with prior ketamine versus 0.47 nM with prior saline. The rise relative to baseline was smaller after prior ketamine, but the authors did not detect a difference in absolute dopamine in the first few samples. The serotonin metabolite 5-HIAA stayed elevated longer; no GABA change was detected. Nelson et al. used the same higher pretreatment amount but a lower test amount and did not detect a consistent shift in acetylcholine on days 1, 8 or 15. Those animals received the earlier test doses too.
+-# [Lindefors et al., primary paper](<https://doi.org/10.1016/S0006-8993(97)00255-2>), [Nelson et al., Figs. 3 and 4](<https://jabur2.people.wm.edu/psychopharm_2002_nelson_et_al.pdf>)
+### Criticism
+A smaller percentage rise from a higher baseline is not a dopamine shortage. Nor is a null test with six animals proof that the absolute levels matched. 5-HIAA is a metabolite, not a direct readout of serotonin release. Neither study ties these signals to a measured loss of dissociation or separates brain sensitivity from drug exposure.
+### Wishful Thinking
+Retain baseline and absolute transmitter trajectories alongside the change from baseline. If a transmitter change tracks a weaker response at comparable drug exposure and outlasts a documented gap, it becomes worth testing as a cause. For now, these studies do not justify ranking dopamine or serotonin interventions for reversal.
