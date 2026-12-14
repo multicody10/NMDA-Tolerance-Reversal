@@ -41,6 +41,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **Dropping out cannot account for all the early ketamine score decline in Karma-Dep.** The visit summaries imply a decline of at least about one CADSS point in the eight people measured at both visits. Later baseline adjusted scores did not decline descriptively. [Dropout bound and limits](research/2026-12-13-karma-dep-ketamine-dropout-bound.md).
+
 - [Early versus late esketamine dissociation](research/2026-12-13-esketamine-early-versus-late-dissociation.md): a clinical series detected a decline at 60 minutes, not at 30 minutes. Do not equate a late score with peak response or assume the two changes differed statistically.
 
 - [Ketamine symptom trajectory audit](research/2026-12-13-kare-ketamine-subjective-response.md): a placebo controlled clinical series found that some subjective effects declined between early visits while liking rose. Keep specific symptoms separate and do not infer persistent or global tolerance.

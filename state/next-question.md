@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Human ketamine: separate dropout from within-person attenuation
+
+The [Karma-Dep bound](../research/2026-12-13-karma-dep-ketamine-dropout-bound.md) rules out dropout as the entire explanation for the recorded 30 minute score decline. Apply the same bound to trials with nested samples, then seek paired early and late curves with timed exposure. Do not use the aggregate decline as a paired effect.
+
 ## Human esketamine: distinguish peak response from duration
 
 The [early versus late audit](../research/2026-12-13-esketamine-early-versus-late-dissociation.md) found a later score decline without a clearly detected decline near the peak. Seek direct visit by assessment time comparisons, timed exposure curves and records across treatment breaks. Do not infer faster recovery from separate significance tests.
