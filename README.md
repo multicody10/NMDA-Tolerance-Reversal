@@ -41,6 +41,7 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **Rat cortical spreading waves showed selective cross tolerance within one experimental session.** The [blocker comparison](research/2026-12-14-ketamine-spreading-wave-cross-tolerance.md) distinguishes loss of response to two channel blockers from preserved local action of a competitive antagonist.
 - **A rat motor response increased after prior DXM; the reverse comparison was inconclusive.** The [two direction audit](research/2026-12-14-dxm-ketamine-cross-sensitization-direction.md) separates cross sensitization from cross tolerance and notes that the data do not establish an adolescent specific effect.
 
 - **Objective brain signals need their own baseline.** The [DXM and S-ketamine electrophysiology audit](research/2026-12-14-dxm-esketamine-electrophysiology-readouts.md) distinguishes acute EEG measures from a later motor response that can follow a single exposure, not from established tolerance or reversal.
