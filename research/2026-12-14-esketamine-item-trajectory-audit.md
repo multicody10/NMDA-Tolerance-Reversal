@@ -1,0 +1,8 @@
+# Does the dissociation score measure the same thing at every visit?
+## What the records show
+After the first esketamine administration in SUSTAIN-2, investigators recorded dissociation as an adverse event in 109 of 764 participants. A CADSS score of at least five flagged 82 of those 109, but also flagged 265 of the 655 without a reported event. Neither the published one nor three factor ketamine model fit these intranasal esketamine data well. An ongoing, separate YODA analysis of TRANSFORM-1/2 plans to track all 23 items from baseline through roughly 40 and 90 minutes across visits. No results were found.
+-# [SUSTAIN-2, Table 2 and factor analysis](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10032296/>), [YODA analysis plan 2025-0620](<https://yoda.yale.edu/data-request/2025-0620/>)
+### Criticism
+An adverse event report is not a gold standard, and a failed factor model is not proof the scale is useless. But a falling total does not tell us which experience faded, and a neat plot of modelled subgroups would not make them receptor phenotypes. The plan covers induction, not a documented interruption. It does not list measured drug concentrations as an analysis variable.
+### Wishful Thinking
+Item trajectories could distinguish a smaller early response from a preserved early response that ends sooner, or show that particular experiences fade while others do not. Before interpreting a change as a change in sensitivity, check whether the items measure the same underlying experience across visits. Compare active with placebo and replicate across the two trials before treating any subgroup as established. This could sharpen what needs to recover before calling it reversal. No intervention is validated by these records.
