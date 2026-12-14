@@ -41,6 +41,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **A supervised DXM pilot tracked dissociation in adults.** The preliminary report confirms acute dissociation in four participants, but does not give scores by visit. [DXM pilot audit](research/2026-12-14-dxm-repeated-dose-cadss-pilot.md).
+
 - **Dissociation can fade within a single infusion without a falling sampled ketamine level.** Paired reanalysis of 18 people found a 10.44 point decline relative to saline. [Source data audit](research/2026-12-14-ketamine-within-infusion-exposure-response.md).
 
 - **CAP ketamine scheduled paired dissociation ratings at a short interval.** The optional ninth infusion could support a same dose comparison in a selected subset, but paired scores and exposure were not verified. [Protocol audit](research/2026-12-14-cap-ketamine-open-label-response-pairs.md).

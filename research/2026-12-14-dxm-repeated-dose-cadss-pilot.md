@@ -1,0 +1,8 @@
+# A human DXM pilot tracked dissociation during repeated use
+## Finding
+A Johns Hopkins pilot reported tracking dissociation with CADSS during four weeks of adjunctive DXM treatment. Four adults in the preliminary report experienced acute dissociation. One study arm was assigned repeated equal supervised amounts two weeks apart; the other reported arm switched from an initial supervised amount to a lower daily amount. The registry and conference report appear to describe the same project: the site, investigator, design and primary outcome match.
+-# [Wang et al., original conference abstract](<https://nndc.org/wp-content/uploads/2021/09/Wang-Abstract-Clinical-Programs-Repurposing-an-Over-the-Counter-Formulation-of-Dextromethorphan.pdf>) · [Trial registration](<https://clinicaltrials.gov/study/NCT04226352>)
+### Criticism
+Four people with an adverse effect is not four paired measurements. The abstract gives no visit specific CADSS scores, assessment times relative to each administration, or matched drug and metabolite levels. Its timeline of measurements refers to depression scores, not necessarily to CADSS. The registry's primary outcome is time to discontinuation. Tolerability and tolerance are not interchangeable, no matter what the title says.
+### Wishful Thinking
+This is a direct human DXM lead rather than another ketamine analogy. If complete records exist for the equal amount arm, compare when scores were measured relative to each supervised visit and whether the same people were assessed. That could yield a preliminary within person response trajectory. The follow up period is not evidence of reversal without a matched response assessment after the gap.

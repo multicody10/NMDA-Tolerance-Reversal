@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Prioritize direct human DXM ratings
+
+The [Johns Hopkins pilot](../research/2026-12-14-dxm-repeated-dose-cadss-pilot.md) reported using CADSS with DXM, including an arm with equal supervised administrations. Verify whether paired ratings or an assessment schedule were published. Without those, keep it as a data lead, not a measured tolerance result.
+
 ## Separate within session attenuation from repeated exposure
 
 The [public crossover reanalysis](../research/2026-12-14-ketamine-within-infusion-exposure-response.md) finds lower CADSS at 90 than 30 minutes despite similar parent means and declines in participants with rising parent measurements. Use matched windows and metabolite data to distinguish this acute benchmark from persistent attenuation.
