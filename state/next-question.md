@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Short interval clinical records
+
+The [CAP protocol](../research/2026-12-14-cap-ketamine-open-label-response-pairs.md) scheduled identical dissociation timepoints and a same dose comparison in selected standard dose nonresponders, but the planned four day interval falls within normal visit spacing. Verify actual visits and scores before treating it as a short interval benchmark; keep searching separately for longer gaps with paired exposure.
+
 ## Post gap response: distinguish recovery from sensitization
 
 The [23 day rat comparison](../research/2026-12-14-ketamine-post-gap-sensitization-controls.md) is a positive control for a stronger post gap response without established prior attenuation. Require a verified prior loss of the same measured effect before labeling a later increase reversal.
