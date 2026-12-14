@@ -1,0 +1,8 @@
+# Does repeated exposure to DXM change the response to ketamine?
+## Two directions, two rat cohorts
+Bates and Trujillo used separate cohorts to study both directions. After repeated DXM, a later ketamine test produced greater peak movement overall than after vehicle (prior treatment p=.0007). The adolescent matched comparison was significant, but the age by treatment interaction was not (p=.37). In the reverse study, prior ketamine did not produce a detectable group difference in peak movement after DXM (four group omnibus p=.50).
+-# [DXM first, Figure 5 and §3.1.2](<https://pmc.ncbi.nlm.nih.gov/articles/PMC11578556/>), [ketamine first, Figure 5 and §3.1](<https://pmc.ncbi.nlm.nih.gov/articles/PMC6648670/>)
+### Criticism
+One positive subgroup and one null subgroup do not make an adolescent specific effect. And comparing p values across separate experiments is a lousy test of whether the two directions really differ. Both cross drug tests followed a recent test with the original drug, so neither isolates the earlier exposure course. No matched blood or brain levels were reported. More movement is sensitization, not recovery of a response that had faded.
+### Wishful Thinking
+The two studies give a concrete reason to keep drug order and endpoint separate. A direct comparison across both directions, with prior exposure and the intervening test disentangled, could show whether the change belongs to a shared pathway or depends on the first drug. Pair this with a drug response that actually weakens before attempting to explain reversal. These data do not support a human intervention.
