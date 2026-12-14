@@ -41,6 +41,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **Dissociation can fade within a single infusion without a falling sampled ketamine level.** Paired reanalysis of 18 people found a 10.44 point decline relative to saline. [Source data audit](research/2026-12-14-ketamine-within-infusion-exposure-response.md).
+
 - **CAP ketamine scheduled paired dissociation ratings at a short interval.** The optional ninth infusion could support a same dose comparison in a selected subset, but paired scores and exposure were not verified. [Protocol audit](research/2026-12-14-cap-ketamine-open-label-response-pairs.md).
 
 - **Dissociation fell in saline controls as well as ketamine groups in the Abdallah trial.** The reported session effect does not establish a greater decline on ketamine. [Placebo trend audit](research/2026-12-14-ketamine-placebo-dissociation-trend.md).

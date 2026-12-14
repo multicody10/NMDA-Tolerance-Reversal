@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Separate within session attenuation from repeated exposure
+
+The [public crossover reanalysis](../research/2026-12-14-ketamine-within-infusion-exposure-response.md) finds lower CADSS at 90 than 30 minutes despite similar parent means and declines in participants with rising parent measurements. Use matched windows and metabolite data to distinguish this acute benchmark from persistent attenuation.
+
 ## Short interval clinical records
 
 The [CAP protocol](../research/2026-12-14-cap-ketamine-open-label-response-pairs.md) scheduled identical dissociation timepoints and a same dose comparison in selected standard dose nonresponders, but the planned four day interval falls within normal visit spacing. Verify actual visits and scores before treating it as a short interval benchmark; keep searching separately for longer gaps with paired exposure.
