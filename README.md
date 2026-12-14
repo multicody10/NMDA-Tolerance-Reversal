@@ -41,6 +41,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- [Early versus late esketamine dissociation](research/2026-12-13-esketamine-early-versus-late-dissociation.md): a clinical series detected a decline at 60 minutes, not at 30 minutes. Do not equate a late score with peak response or assume the two changes differed statistically.
+
 - [Ketamine symptom trajectory audit](research/2026-12-13-kare-ketamine-subjective-response.md): a placebo controlled clinical series found that some subjective effects declined between early visits while liking rose. Keep specific symptoms separate and do not infer persistent or global tolerance.
 
 - [Side by side NMDA blocker comparison](research/2026-12-13-dxm-ketamine-shared-pore-different-sensitivity.md): one receptor variant weakened ketamine block substantially without a detected shift for DXM or dextrorphan; another weakened all three. These are controls for selective versus shared sensitivity, not acquired tolerance.

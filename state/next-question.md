@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Human esketamine: distinguish peak response from duration
+
+The [early versus late audit](../research/2026-12-13-esketamine-early-versus-late-dissociation.md) found a later score decline without a clearly detected decline near the peak. Seek direct visit by assessment time comparisons, timed exposure curves and records across treatment breaks. Do not infer faster recovery from separate significance tests.
+
 ## Human ketamine: define which elements of response attenuate
 
 The [KARE analysis](../research/2026-12-13-kare-ketamine-subjective-response.md) shows divergent ratings despite the same clinical infusion schedule. Prioritize participant trajectories on validated dissociation dimensions, comparable exposure, and recorded expectation and attrition. Do not equate loss on one scale with universal tolerance.
