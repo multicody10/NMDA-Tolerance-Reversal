@@ -1,0 +1,8 @@
+# Esketamine dissociation attenuated relative to placebo
+## What changed
+The FDA clinical review pooled three short trials (3001, 3002 and 3005). The estimated 40 minute CADSS difference between intranasal esketamine and placebo fell from 5.8 points at the first treatment to 2.4 at four weeks, a 3.4 point narrowing. The review describes that change as statistically significant. It reported no further reduction in the contrast among participants continuing into the randomized withdrawal study, and no decline over time in the open label extension. This is stronger evidence of attenuation during treatment than a trend pooled across active and placebo arms.
+-# [FDA clinical review, §8.5.2, printed p. 227](<https://www.accessdata.fda.gov/drugsatfda_docs/nda/2019/211243Orig1s000MedR.pdf#page=228>)
+### Criticism
+A placebo comparator improves the analysis. It does not magically measure exposure. The pooled estimate mixes fixed and flexible dosing, and the review summary does not give a confidence interval for the 3.4 point change. Forty minutes is a sampling window, not everyone's peak. And participants selected for continued treatment do not establish a biological plateau in everyone who started.
+### Wishful Thinking
+The early contrast gives the planned item level analysis a concrete result to explain. Check whether the early decline replicates within each trial and survives adjustment for dose, missing visits and measured exposure where available. Then check whether the effect is smaller near its peak or just shorter lived. That would sharpen the definition of tolerance, not establish persistence after stopping or identify a reversal.

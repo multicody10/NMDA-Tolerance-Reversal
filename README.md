@@ -41,6 +41,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **The FDA found attenuation relative to placebo during repeated intranasal esketamine.** The [regulatory audit](research/2026-12-14-esketamine-fda-placebo-adjusted-attenuation.md) reports a 5.8 to 2.4 point narrowing of the active versus placebo CADSS contrast at 40 minutes. It does not establish persistence or reversal.
+
 - **Dissociation ratings and adverse event reports are not interchangeable.** The [esketamine item trajectory audit](research/2026-12-14-esketamine-item-trajectory-audit.md) identifies a planned longitudinal analysis that could separate symptoms and time windows, not an established tolerance or reversal result.
 
 - **The cumulative review still finds no validated human reversal.** The [oral ketamine exposure audit and synthesis](research/2026-12-14-cumulative-reversal-and-oral-ketamine.md) finds that scheduled ratings missed the early window after the final administration, despite dense plasma sampling.
