@@ -41,6 +41,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **A stronger response after a gap can be sensitization, not recovery.** Prior ketamine increased rat movement after 23 days without exposure; the final test did not separate pharmacological sensitization from learned context effects. [Study audit](research/2026-12-14-ketamine-post-gap-sensitization-controls.md).
+
 - **Cross tolerance depends on the response measured.** In pigeons, attenuation of immobilization transferred across NMDA blockers with different binding modes; their trained drug cues still differed in a separate study. [Mechanism and reversal check](research/2026-12-14-nmda-cross-tolerance-versus-drug-cues.md).
 
 - **MK-801 binding does not substitute for dextrorphan sensitivity.** Recombinant receptor mutations selectively disrupted binding of either tracer while sparing the other. [Assay comparison](research/2026-12-14-dextrorphan-mk801-binding-proxy.md).
