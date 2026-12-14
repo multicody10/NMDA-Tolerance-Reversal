@@ -159,3 +159,5 @@ Assigned 2026-12-06 to preserve the existing mechanism specific register. The li
 **Glutamate pathway audit, 2026-12-13:** [Kantrowitz et al.](../research/2026-12-13-ketamine-mglu23-endpoint-audit.md) report changes in some ketamine induced psychiatric symptoms but no detected dissociation effect with mGlu2/3 agonists. Acute symptom modulation and imaging do not identify a mechanism for persistent loss of response or validate a reversal intervention.
 
 **DXM exposure correction, 2026-12-13:** The [AVR-103 assay](../research/2026-12-13-dxm-fda-dextrorphan-assay-classification.md) measured dextrorphan after hydrolysis. Similar group means do not rule out a change in unconjugated exposure. Such a change is possible, not demonstrated.
+
+**DXM receptor assay constraint, 2026-12-14:** The [paired tracer comparison](../research/2026-12-14-dextrorphan-mk801-binding-proxy.md) shows that stable MK-801 binding cannot rule out a dextrorphan specific shift. A valid negative test of receptor level tolerance needs direct current block by dextrorphan and parent DXM in native receptors, paired with verified attenuation.
