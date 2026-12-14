@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Human ketamine: define which elements of response attenuate
+
+The [KARE analysis](../research/2026-12-13-kare-ketamine-subjective-response.md) shows divergent ratings despite the same clinical infusion schedule. Prioritize participant trajectories on validated dissociation dimensions, comparable exposure, and recorded expectation and attrition. Do not equate loss on one scale with universal tolerance.
+
 ## Shared receptor mechanism: compare the parent, metabolite and ketamine
 
 Use the [side by side NMDA blocker comparison](../research/2026-12-13-dxm-ketamine-shared-pore-different-sensitivity.md) as a reference for selective versus shared attenuation. Test these patterns against native current evidence after repeated exposure, not genetic variants alone. Do not use one blocker as a surrogate for another.
