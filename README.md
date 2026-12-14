@@ -41,6 +41,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **Objective brain signals need their own baseline.** The [DXM and S-ketamine electrophysiology audit](research/2026-12-14-dxm-esketamine-electrophysiology-readouts.md) distinguishes acute EEG measures from a later motor response that can follow a single exposure, not from established tolerance or reversal.
+
 - **The FDA found attenuation relative to placebo during repeated intranasal esketamine.** The [regulatory audit](research/2026-12-14-esketamine-fda-placebo-adjusted-attenuation.md) reports a 5.8 to 2.4 point narrowing of the active versus placebo CADSS contrast at 40 minutes. It does not establish persistence or reversal.
 
 - **Dissociation ratings and adverse event reports are not interchangeable.** The [esketamine item trajectory audit](research/2026-12-14-esketamine-item-trajectory-audit.md) identifies a planned longitudinal analysis that could separate symptoms and time windows, not an established tolerance or reversal result.
