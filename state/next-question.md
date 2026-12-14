@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Shared receptor mechanism: compare the parent, metabolite and ketamine
+
+Use the [side by side NMDA blocker comparison](../research/2026-12-13-dxm-ketamine-shared-pore-different-sensitivity.md) as a reference for selective versus shared attenuation. Test these patterns against native current evidence after repeated exposure, not genetic variants alone. Do not use one blocker as a surrogate for another.
+
 ## Ketamine mechanism: separate transmitter baseline from evoked change
 
 The [prefrontal transmitter audit](../research/2026-12-13-ketamine-prefrontal-transmitter-baselines.md) identifies a blunted relative dopamine response without proof of lower absolute dopamine. Do not elevate transmitter directed interventions without evidence linking the signal to a measured deficit at comparable exposure. Keep absolute, evoked, and baseline concentrations separate.

@@ -4,6 +4,7 @@ Higher level claims must cite the source and the measured endpoint. These rows a
 
 | Evidence class | Source | Endpoint and timing | What it cannot show |
 | --- | --- | --- | --- |
+| Receptor function, genetic reference only | Xu et al., [PMC10973091](https://pmc.ncbi.nlm.nih.gov/articles/PMC10973091/), Fig. 7 and Table 4 | GluN2A S644G shifted ketamine IC50 6.3 to >100 µM, DXM 13 to 15 µM and dextrorphan 1.1 to 1.4 µM; only ketamine shift among these was detected. L642M weakened all three. | Variant oocyte currents, not acquired tolerance, cross tolerance, equivalence or reversal. |
 | Human case report | Hinsberger et al., [PMID 7803371](https://pubmed.ncbi.nlm.nih.gov/7803371/), PMC1188627 | Partial cognitive retest 12 months later amid intermittent exposure; clinical observations during several weeks without access | Continuous confirmed abstinence, mechanism, general recovery or efficacy |
 | Human retrospective clinical cohort | Xu et al., [PMID 33225556](https://pubmed.ncbi.nlm.nih.gov/33225556/) | Relapse at 1, 3, 6 and 12 months; baseline mood | Objective cognitive recovery, causal treatment effect or uninterrupted abstinence |
 | Human case report | Olives et al., [PMID 30903576](https://pubmed.ncbi.nlm.nih.gov/30903576/) | Escalation and bromide related lab interference during ongoing use | Quantified parent/metabolite disposition and post cessation trajectory |

@@ -41,6 +41,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- [Side by side NMDA blocker comparison](research/2026-12-13-dxm-ketamine-shared-pore-different-sensitivity.md): one receptor variant weakened ketamine block substantially without a detected shift for DXM or dextrorphan; another weakened all three. These are controls for selective versus shared sensitivity, not acquired tolerance.
+
 - [Prefrontal transmitter baseline audit](research/2026-12-13-ketamine-prefrontal-transmitter-baselines.md): the smaller dopamine rise after repeated ketamine occurred against a higher baseline. Separate absolute concentration from response relative to baseline; do not infer dopamine depletion.
 
 - [Ketamine waking concentration audit](research/2026-12-13-ketamine-waking-concentration-audit.md): rats recovered the righting reflex earlier at higher measured plasma ketamine after a second exposure. A separate longer exposure study found faster drug decline. Distinguish the waking threshold from the concentration trajectory before assigning a mechanism.
