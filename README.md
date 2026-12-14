@@ -41,6 +41,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **The cumulative review still finds no validated human reversal.** The [oral ketamine exposure audit and synthesis](research/2026-12-14-cumulative-reversal-and-oral-ketamine.md) finds that scheduled ratings missed the early window after the final administration, despite dense plasma sampling.
+
 - **A supervised DXM pilot tracked dissociation in adults.** The preliminary report confirms acute dissociation in four participants, but does not give scores by visit. [DXM pilot audit](research/2026-12-14-dxm-repeated-dose-cadss-pilot.md).
 
 - **Dissociation can fade within a single infusion without a falling sampled ketamine level.** Paired reanalysis of 18 people found a 10.44 point decline relative to saline. [Source data audit](research/2026-12-14-ketamine-within-infusion-exposure-response.md).
