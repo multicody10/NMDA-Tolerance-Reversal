@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Distinguish opioid genotype from receptor blockade
+
+The [OPRM1 audit](../research/2026-12-15-esketamine-oprm1-attenuation.md) found no detectable association with change in repeated esketamine CADSS. Do not repeat single variant screens without a clear functional rationale. Prioritize within treatment trajectories with measured exposure and test blockade separately from first visit effects.
+
 ## Reproduce the FDA's early esketamine contrast
 
 The [regulatory audit](../research/2026-12-14-esketamine-fda-placebo-adjusted-attenuation.md) identifies an active versus placebo narrowing of 3.4 CADSS points at the 40 minute window over four weeks. Check consistency by trial, fixed versus flexible assignment, later assessment window, missingness and available timed exposure. The pooled result cannot replace participant level or interruption analyses.
