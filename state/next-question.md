@@ -14,6 +14,10 @@ The [OPRM1 audit](../research/2026-12-15-esketamine-oprm1-attenuation.md) found 
 
 The [regulatory audit](../research/2026-12-14-esketamine-fda-placebo-adjusted-attenuation.md) identifies an active versus placebo narrowing of 3.4 CADSS points at the 40 minute window over four weeks. Check consistency by trial, fixed versus flexible assignment, later assessment window, missingness and available timed exposure. The pooled result cannot replace participant level or interruption analyses.
 
+## Separate esketamine threshold crossings from paired continuous scores
+
+The [threshold bound](../research/2026-12-15-esketamine-threshold-transition-bound.md) holds cohort membership fixed. Check missing sessions, paired continuous ratings at both assessment times and measured exposure before interpreting the classification change as pharmacological tolerance.
+
 ## Prioritize direct human DXM ratings
 
 The [Johns Hopkins pilot](../research/2026-12-14-dxm-repeated-dose-cadss-pilot.md) reported using CADSS with DXM, including an arm with equal supervised administrations. Verify whether paired ratings or an assessment schedule were published. Without those, keep it as a data lead, not a measured tolerance result.

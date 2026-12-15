@@ -1,0 +1,8 @@
+# Fewer of the same patients crossed the esketamine dissociation threshold
+## Finding
+Williamson et al. pooled SUSTAIN-1 and SUSTAIN-2. In Supplementary Figure 1A, among the 918 people contributing to weeks 5–8, 520 had at least one recorded session above four on CADSS in week 1 (243 once, 277 twice), compared with 263 in week 4 (139 once, 124 twice). With the same cohort in both tabulations, at least 257 people (28.0%) went from a recorded crossing to none recorded. The lower bound is simple: even if every week 4 crosser also crossed in week 1, 520 minus 263 still changed category.
+-# [Supplementary Figure 1A](<https://www.psychiatrist.com/read-pdf/42913#page=15>), [Williamson et al., methods](<https://doi.org/10.4088/JCP.21m14318>)
+### Criticism
+This rules out changing membership between those two tabulations as the whole explanation, not missing individual sessions or selection into the 918. Crossing to not crossing could mean a one point drop, fewer assessments, changed exposure or altered sensitivity. Neither continuous paired scores nor the actual transition table is provided. A cutoff is not a receptor assay, and the later time bins do not establish interruption or recovery.
+### Wishful Thinking
+This cohort is a useful target for continuous scores at both assessment times, verified visits and an exposure comparison. If the decline persists when visit completeness and exposure are matched, it would strengthen the case for reduced response during treatment. A return after a documented gap would still need separate evidence, and these records do not validate a reversal method.

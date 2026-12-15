@@ -165,3 +165,5 @@ Assigned 2026-12-06 to preserve the existing mechanism specific register. The li
 **Shared pathway comparator, 2026-12-14:** [Cross tolerance across NMDA blocker classes](../research/2026-12-14-nmda-cross-tolerance-versus-drug-cues.md) favors a shared receptor function or downstream hypothesis over a purely single binding site explanation for pigeon catalepsy, but distinct drug cues in a separate study warn against extrapolating between endpoints.
 
 **Opioid pathway audit, 2026-12-15:** [Saad et al.](../research/2026-12-15-esketamine-oprm1-attenuation.md) did not detect an association between rs1799971 and the change in timed dissociation scores during esketamine induction. This weakens that specific marker as an explanation; it does not rule out adaptive receptor signaling or test reversal.
+
+**Recorded threshold transition, 2026-12-15:** [SUSTAIN-1/2 marginals](../research/2026-12-15-esketamine-threshold-transition-bound.md) bound the number of within cohort category changes even without a transition table. This leaves exposure, measurement opportunity, symptom reporting and pharmacological adaptation unresolved.
