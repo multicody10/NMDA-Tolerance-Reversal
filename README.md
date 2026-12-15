@@ -41,6 +41,7 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **A randomized ketamine trial scheduled serial ratings under opioid blockade.** The [protocol audit](research/2026-12-14-ketamine-naltrexone-repeated-cadss-protocol.md) identifies a test of changes during treatment; the publication did not report the dissociation trajectories.
 - **A regulatory analysis found declining esketamine dissociation scores in a separate trial program.** The [exposure model audit](research/2026-12-14-esketamine-exposure-model-and-rebounds.md) distinguishes threshold predictions and isolated increases from matched reversal evidence.
 - **A rat ketamine study found opposite regional GluN2B signals.** The [protein audit](research/2026-12-14-ketamine-regional-nmda-protein-audit.md) finds none of the six NMDA comparisons survives a 5% false discovery rate correction. It does not establish loss of sensitivity.
 - **Rat cortical spreading waves showed selective cross tolerance within one experimental session.** The [blocker comparison](research/2026-12-14-ketamine-spreading-wave-cross-tolerance.md) distinguishes loss of response to two channel blockers from preserved local action of a competitive antagonist.
