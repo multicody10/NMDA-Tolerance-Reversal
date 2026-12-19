@@ -34,6 +34,10 @@ The [CAP protocol](../research/2026-12-14-cap-ketamine-open-label-response-pairs
 
 The [23 day rat comparison](../research/2026-12-14-ketamine-post-gap-sensitization-controls.md) is a positive control for a stronger post gap response without established prior attenuation. Require a verified prior loss of the same measured effect before labeling a later increase reversal.
 
+## Separate observed transitions from placebo adjusted change
+
+The [ASPIRE II audit](../research/2026-12-19-aspire-ii-dissociation-missingness-bound.md) uses verified denominators to rule out missing visits and recorded dose reductions as the entire explanation for changes in the active arm. The binary placebo adjusted direction is not robust to missing scores. Seek paired continuous ratings with actual dosing and timing before interpreting this as a change in sensitivity.
+
 ## Human ketamine: separate dropout from within-person attenuation
 
 The [Karma-Dep bound](../research/2026-12-13-karma-dep-ketamine-dropout-bound.md) rules out dropout as the entire explanation for the recorded 30 minute score decline. Apply the same bound to trials with nested samples, then seek paired early and late curves with timed exposure. Do not use the aggregate decline as a paired effect.

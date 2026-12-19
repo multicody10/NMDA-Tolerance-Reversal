@@ -15,6 +15,8 @@ A [human opioid receptor genotype audit](research/2026-12-15-esketamine-oprm1-at
 
 A [threshold transition audit](research/2026-12-15-esketamine-threshold-transition-bound.md) found that at least 257 of 918 continuing esketamine patients moved from a recorded dissociation threshold crossing in week 1 to none recorded in week 4. It does not establish the reason or a reversal.
 
+An [ASPIRE II audit](research/2026-12-19-aspire-ii-dissociation-missingness-bound.md) used official visit denominators to verify at least 21 transitions from any recorded rise in dissociation to an evaluable visit with none, including at least eight without a reported dose reduction. Missing scores leave the direction of the placebo adjusted change unresolved.
+
 The [cumulative reversal roadmap](research/2026-12-13-dissociative-tolerance-reversal-roadmap.md) sets the evidence threshold and ranks the research needed to identify and validate an intervention.
 
 The [GluN2B target audit](research/2026-12-13-ketamine-cue-glun2b-target-audit.md) separates acute ketamine cue substitution from evidence that a target causes or reverses established tolerance.
