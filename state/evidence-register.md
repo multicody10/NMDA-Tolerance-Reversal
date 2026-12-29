@@ -203,7 +203,7 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 
 ## Selective treatment retention | 2026-12-11
 
-- **B-KET-HK-ZHANG-2020 (B, indirect):** Zhang et al., [PMID 32763531](https://pubmed.ncbi.nlm.nih.gov/32763531/), DOI 10.1016/j.psychres.2020.113206. 165 completers, 121 dropouts, 111 controls; executive dysfunction associated with dropout within three months. Abstract level evidence only; effect size, timing and adjustment not verified. Potential cohort overlap with B-KET-HK-TANG remains unresolved. Relevant to H09 selection bias, not a mechanistic or treatment finding. [Audit](../research/2026-12-11-recovery-retention-bias.md).
+- **B-KET-HK-ZHANG-2020 (B, indirect):** Zhang et al., [PMID 32763531](https://pubmed.ncbi.nlm.nih.gov/32763531/), DOI 10.1016/j.psychres.2020.113206. 165 completers, 121 dropouts, 111 controls; executive dysfunction associated with dropout within three months. Public results excerpt now verified: 82/138 completers and 56/138 dropouts, likely a restricted subgroup but full flow unavailable. Shared dates and counts strengthen possible cohort overlap with B-KET-HK-TANG; distinct participants are not verified. Adjusted effect size unavailable. Relevant to H09 selection bias, not a mechanistic or treatment finding. [Audit](../research/2026-12-11-recovery-retention-bias.md).
 
 ## Human exposure ascertainment and recovery endpoints | 2026-12-11
 
@@ -503,3 +503,11 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | KET-NARENDRAN-2005 | [PMID 16330601](https://pubmed.ncbi.nlm.nih.gov/16330601/), [primary report](https://doi.org/10.1176/appi.ajp.162.12.2352): 14 chronic users and 14 comparison subjects, dorsolateral prefrontal NNC112 binding 1.68±0.40 vs 1.35±0.35 mL/g; no detected main cognitive deficits or N-back relationships. | Single time point; selected cohort; no measured dopamine release, longitudinal dysfunction or recovery. Later tracer validation limits receptor specificity. [Audit](../research/2026-12-29-ketamine-dopamine-pet-selectivity.md). |
 | PET-SLIFSTEIN-2007 | [Primary Table 2](https://journals.sagepub.com/doi/full/10.1038/sj.jcbfm.9600468) (PMID 17311076): six arterial input analyses, dorsolateral prefrontal binding changed −30±20% with serotonin receptor blockade. Discussion explicitly cites Narendran 2005. | Healthy volunteers; establishes mixed tracer signal, not cause or size of the chronic ketamine difference. |
 | PET-CATAFAU-2010 | [Primary Table 2](https://journals.sagepub.com/doi/10.1038/jcbfm.2009.269) (PMID 20029452): six analyzed, dorsolateral prefrontal binding changed −35±12%, corrected p=.007. | Independent validation cohort; different method and population; no ketamine related functional outcome. |
+
+
+## Hong Kong cognitive score integrity | 2026-12-29
+
+| Report | Verified primary evidence | Classification and limitation |
+| --- | --- | --- |
+| B-KET-HK-TANG, BDF110013 | [Tables 2, 7a and 7c](https://www.nd.gov.hk/Uploads/Files/110013/110013%20Full%20Report.pdf#page=42): forward digit span maximum 16; follow up all users 16.1±8.0, other substance use subgroup 16.7±1.3. Component means sum 25.3 vs reported total 24.7; same sample SD bound at least 4.9 vs reported 3.4. | Withhold quantitative digit span effect pending corrected scoring/missingness; separate verbal and visual outcomes remain observational. [Audit](../research/2026-12-29-ketamine-recovery-score-integrity.md). |
+| B-KET-HK-ZHANG-2020, Tang 2019, BDF110013 | [Zhang public excerpt](https://www.sciencedirect.com/science/article/abs/pii/S0165178120300391): 82/138 completed, 56 dropped out; abstract 165/286 completed. [BDF flow](https://www.nd.gov.hk/Uploads/Files/110013/110013%20Full%20Report.pdf#page=25): 82/142 primary, 83/151 other substance group completed. [Tang public excerpt](https://www.sciencedirect.com/science/article/abs/pii/S0306460319302424): 114/214 retested following exclusions. | Potential overlap strengthened by matching counts, criteria and article recruitment dates. No independent replication or adjusted retention effect verified. Full journal tables unavailable. |

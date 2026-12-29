@@ -269,3 +269,7 @@ The [mixed cough mixture evidence](../research/2026-12-29-dxm-cough-mixture-nutr
 ## Human receptor imaging: separate specificity from function
 
 The [cortical PET audit](../research/2026-12-29-ketamine-dopamine-pet-selectivity.md) identifies an interpretation problem in the human NNC112 dopamine receptor comparison. Require independently validated receptor measurements and clinically relevant serial objective function before attributing neurological dysfunction or recovery to specific receptor changes. Do not treat tracer displacement validation as an intervention outcome.
+
+
+## Verify cognitive score integrity and cohort provenance
+The [Hong Kong score audit](../research/2026-12-29-ketamine-recovery-score-integrity.md) identifies invalid as printed working memory summaries. Do not use the digit span estimates quantitatively until scoring and denominators reconcile. Distinguish selected completers and possible overlapping reports from independent replication. Seek new longitudinal adult clinical function evidence with retested comparators and transparent follow up, rather than repeatedly rechecking the same project. No implication for reversal of established dissociative tolerance.
