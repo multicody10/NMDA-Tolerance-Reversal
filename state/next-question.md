@@ -264,3 +264,8 @@ The [cohort overlap audit](../research/2026-12-29-ketamine-neurofilament-cohort-
 
 ## Distinguish nutritional status from central adaptation
 The [mixed cough mixture evidence](../research/2026-12-29-dxm-cough-mixture-nutritional-confounding.md) documents partial motor recovery in one adult with concurrent nutritional deficits and one cross sectional cohort with inconsistent report and paper denominators. Prioritize independent clinically verified longitudinal neurological recovery with differentiated central and peripheral outcomes, nutritional assessment and exposure provenance. No extrapolation to supplements as tolerance reversal.
+
+
+## Human receptor imaging: separate specificity from function
+
+The [cortical PET audit](../research/2026-12-29-ketamine-dopamine-pet-selectivity.md) identifies an interpretation problem in the human NNC112 dopamine receptor comparison. Require independently validated receptor measurements and clinically relevant serial objective function before attributing neurological dysfunction or recovery to specific receptor changes. Do not treat tracer displacement validation as an intervention outcome.
