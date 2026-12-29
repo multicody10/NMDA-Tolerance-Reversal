@@ -261,3 +261,6 @@ Seek longitudinal brain imaging paired with objective neurological measures duri
 ## Separate neuroaxonal marker cohorts and recovery
 
 The [cohort overlap audit](../research/2026-12-29-ketamine-neurofilament-cohort-overlap.md) identifies explicit overlap between two reports in a recent meta analysis. Reopen this branch only with verified participant provenance, an independent longitudinal cohort pairing objective function and NfL, or a material correction. Do not count cross sectional protein concentrations as evidence of tolerance or recovery.
+
+## Distinguish nutritional status from central adaptation
+The [mixed cough mixture evidence](../research/2026-12-29-dxm-cough-mixture-nutritional-confounding.md) documents partial motor recovery in one adult with concurrent nutritional deficits and one cross sectional cohort with inconsistent report and paper denominators. Prioritize independent clinically verified longitudinal neurological recovery with differentiated central and peripheral outcomes, nutritional assessment and exposure provenance. No extrapolation to supplements as tolerance reversal.
