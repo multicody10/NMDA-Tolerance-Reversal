@@ -47,6 +47,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **Blood neurofilament studies cannot be counted as independent replications without checking cohort provenance.** A [cohort overlap audit](research/2026-12-29-ketamine-neurofilament-cohort-overlap.md) finds a documented partially overlapping sample despite a new meta analysis reporting no evidence of overlap. The marker is not a tolerance or recovery endpoint.
+
 - **A GluN2B selective drug and ketamine showed different dissociation time courses.** The [onfasprodil audit](research/2026-12-14-onfasprodil-ketamine-dissociation-timing.md) separates short-term scores and pooled events from tolerance or reversal.
 - **A randomized ketamine trial scheduled serial ratings under opioid blockade.** The [protocol audit](research/2026-12-14-ketamine-naltrexone-repeated-cadss-protocol.md) identifies a test of changes during treatment; the publication did not report the dissociation trajectories.
 - **A regulatory analysis found declining esketamine dissociation scores in a separate trial program.** The [exposure model audit](research/2026-12-14-esketamine-exposure-model-and-rebounds.md) distinguishes threshold predictions and isolated increases from matched reversal evidence.

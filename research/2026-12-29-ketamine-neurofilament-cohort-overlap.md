@@ -1,0 +1,8 @@
+# Ketamine neurofilament cohort independence is unresolved
+## A new meta analysis overlooks documented overlap
+Leal et al. pooled 16 comparisons from 11 substance use studies (overall blood neurofilament light chain ratio 1.81, 95% CI 1.49–2.20; not ketamine specific). Table 1 lists Liu (65 ketamine patients, 60 controls), Huang (23 without major depression, 86 controls) and Chung (64 patients, 80 controls). The review reports finding no cohort overlap. But Huang explicitly describes partial overlap with Liu; Chung and Huang also share ethics protocol TCHIRB-1030408.
+-# [Leal, methods and Table 1](<https://doi.org/10.1111/pcn.70134>), [Huang, primary discussion preview](<https://doi.org/10.1016/j.jpsychires.2023.01.009>), [Liu](<https://doi.org/10.1080/15622975.2021.1907709>), [Chung, primary methods preview](<https://doi.org/10.1016/j.ajp.2024.104167>)
+### Criticism
+The 152 ketamine patient entries and 226 control entries are not verified unique people. Nesting effects within publications does not account for dependence across publications. Exact overlap of the selected subgroups is unknown; a shared ethics protocol alone does not establish duplication. No corrected pooled estimate is defensible without linkage.
+### Wishful Thinking
+Independent longitudinal studies could link changes in this nonspecific injury marker to objectively measured neurological function during documented cessation, accounting for comorbid illness and other sources of injury. None of these ketamine reports demonstrates that recovery. The marker cannot establish receptor function, injury permanence or reversal of dissociative tolerance.

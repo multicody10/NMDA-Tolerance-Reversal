@@ -476,3 +476,13 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | --- | --- | --- |
 | [PMID 30696519](https://pubmed.ncbi.nlm.nih.gov/30696519/) and [PMID 3449808](https://pubmed.ncbi.nlm.nih.gov/3449808/) | Rat anesthesia depth and mouse analgesia show cross tolerance with prior morphine in separate studies; outcomes differ. | No matched exposure or verified delayed receptor rescue. |
 | [DOI 10.1038/s41591-025-03800-w](https://doi.org/10.1038/s41591-025-03800-w) | Randomized human crossover, 26 completers; no detected acute CADSS difference after naltrexone despite different Glx/tNAA response. | Acute modulation study, not tolerance or reversal. [Comparison](../research/2026-12-13-ketamine-opioid-endpoint-test.md). |
+
+
+## Ketamine neurofilament cohort provenance | 2026-12-29
+
+| Report | Source and available evidence | Classification and limitation |
+| --- | --- | --- |
+| KET-NFL-LIU-2021 | [PMID 33783299](https://pubmed.ncbi.nlm.nih.gov/33783299/), DOI 10.1080/15622975.2021.1907709, primary abstract: 65 ketamine dependent patients, 60 controls; higher blood NfL. | Cross sectional marker, no verified longitudinal recovery. Full text not retrieved. |
+| KET-NFL-HUANG-2023 | [Primary preview](https://www.sciencedirect.com/science/article/abs/pii/S0022395623000092), DOI 10.1016/j.jpsychires.2023.01.009: 23 ketamine dependence alone, 30 with major depression, 35 depression alone, 86 controls. Discussion expressly describes partially overlapping Liu sample. | Not independent replication; exact overlap of selected meta analysis subgroup unknown. Interaction reported in marker, not functional recovery. Same ethics protocol TCHIRB-1030408 as Chung. |
+| KET-NFL-CHUNG-2024 | [Primary preview](https://www.sciencedirect.com/science/article/abs/pii/S1876201824002600), DOI 10.1016/j.ajp.2024.104167: 53 without persistent psychosis, 11 with, 37 medication free schizophrenia, 80 controls. Cross sectional September 2014–August 2018. | Shared ethics protocol as Huang, possible overlap not established; no serial objective recovery. |
+| KET-NFL-LEAL-2026 | [Full review](https://doi.org/10.1111/pcn.70134), 11 studies, 16 comparisons, Table 1 selects the three reports above (Huang only 23 without major depression). Overall cross substance GMR 1.81 (95% CI 1.49–2.20). | Secondary synthesis, within study nesting cannot account for across report participant overlap. 152 ketamine and 226 control entries are not confirmed unique people. No corrected pooled estimate or longitudinal ketamine data. |

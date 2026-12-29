@@ -256,3 +256,8 @@ Seek paired objective cognition and everyday neurological function during docume
 ### Next question after brain morphometry audit | 2026-12-11
 
 Seek longitudinal brain imaging paired with objective neurological measures during documented cessation. Prioritize direct cellular evidence separating neuronal injury from adaptive plasticity. Exclude peripheral organ endpoints and avoid treating imaging differences as a measure of tolerance. [Audit](../research/2026-12-11-human-brain-morphometry-audit.md).
+
+
+## Separate neuroaxonal marker cohorts and recovery
+
+The [cohort overlap audit](../research/2026-12-29-ketamine-neurofilament-cohort-overlap.md) identifies explicit overlap between two reports in a recent meta analysis. Reopen this branch only with verified participant provenance, an independent longitudinal cohort pairing objective function and NfL, or a material correction. Do not count cross sectional protein concentrations as evidence of tolerance or recovery.
