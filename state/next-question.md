@@ -285,3 +285,7 @@ The [biomarker audit](../research/2026-12-30-ketamine-neurotrophin-table-integri
 ## Distinguish late assessments from neurological recovery
 
 The [regulatory maze audit](../research/2026-12-30-esketamine-regulatory-maze-cohort-audit.md) found that separate animal subsets were examined at different times, and visible signs waned despite continued abnormalities on structured motor assessments. Do not use those comparisons as within person recovery or interpret the reproductive interruption as a cognitive recovery test. Prioritize independent adult functional outcomes with trustworthy exposure ascertainment and longitudinal comparators.
+
+## Cumulative checkpoint: DXM symptom measurement
+
+The [daily review](../research/2026-12-30-cumulative-reversal-and-dxm-proxy-score.md) identifies an incongruent printed range and baseline score in FDA STRIDE. Clarify scoring and denominators only if primary records are accessible, distinguish BPRS from direct dissociation and avoid treating a null proxy as absence of response. Continue parallel work on reliable longitudinal clinical function, competing mechanistic explanations, and intervention evidence quality. Do not infer a validated intervention from indirect results.

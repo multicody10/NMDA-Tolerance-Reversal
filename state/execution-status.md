@@ -70,3 +70,5 @@
 - 2026-12-30 06:00 Eastern: Verified BDF110013 Tables 8a–8d directly on the PDF, including discordant BDNF direction and pooled variance plus GDNF detection denominators. Distinct biomarker correction, no new cohort or validated intervention. Check both original and additional thread steps on exact audit commit; do not replay earlier output. No figure.
 
 - 2026-12-30: Chronic esketamine regulatory behavioral study audited from PharmR Tables 19–21, methods, exposure assay caveat and competing FDA summaries. Distinct findings concern measurement and group provenance, not established neurological recovery. Verify both incremental publishing steps on the exact commit; no diagram.
+
+- 2026-12-30 09:00 Eastern: Daily cumulative review based on the 106 existing report inventory, evidence register, hypotheses and targeted source reports. New STRIDE BPRS scale ambiguity verified in regulatory text; no validated human reversal. Prior pending dataset projects remain ongoing. Verify both Discord destinations separately on this commit.

@@ -49,6 +49,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **A human DXM psychiatric proxy has an unresolved scale minimum discrepancy.** The [daily cumulative review](research/2026-12-30-cumulative-reversal-and-dxm-proxy-score.md) verifies that the FDA STRIDE review lists group baseline scores below its stated three item BPRS minimum. Coding and raw records remain unverified; the score is not direct dissociation. No validated human reversal for DXM or ketamine.
+
 - **Esketamine regulatory learning and motor results are not paired recovery measurements.** The [maze cohort audit](research/2026-12-30-esketamine-regulatory-maze-cohort-audit.md) verifies a learning acquisition signal reported by one FDA reviewer despite a different summary characterization, separate animal cohorts at different assessments, and unreliable parent drug exposure measurements. No established neurological recovery or tolerance reversal follows.
 
 - **Serum neurotrophin summaries do not support a mechanistic recovery conclusion.** The [biomarker audit](research/2026-12-30-ketamine-neurotrophin-table-integrity.md) finds opposite directions of primary ketamine BDNF change in two tables with the same printed sample size, an unreconciled pooled baseline SD, and severe GDNF detection limits. No causal recovery or tolerance reversal is demonstrated.
