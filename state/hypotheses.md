@@ -178,3 +178,6 @@ Assigned 2026-12-06 to preserve the existing mechanism specific register. The li
 
 
 **H09 measurement and retention revision, 2026-12-29.** The [score integrity audit](../research/2026-12-29-ketamine-recovery-score-integrity.md) verifies means above the stated forward digit span maximum in BDF110013 and incompatible component and total summaries under same sample scoring. Withhold its quantitative working memory effect until reconciled. Zhang's accessible results excerpt and Tang recruitment timing strengthen possible cohort overlap, not a confirmed linkage. Separate cognitive domains, selection, retesting and psychological change; no inference that all function is permanently impaired or that drug response was restored.
+
+
+**H09 statistical revision, 2026-12-29.** The [Riggs count audit](../research/2026-12-29-ketamine-metabolite-memory-count-audit.md) reproduces the published Figure 6 chi square using rounded percentages as group counts, not 103 actual animals. Corrected frequency test p=.11448; actual pair contrasts are likewise inconclusive. Retain separate event timing analysis and adolescent recognition interaction provisionally, not a demonstrated adult memory effect or causal receptor mechanism. No implication for established tolerance reversal.

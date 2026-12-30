@@ -49,6 +49,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **A ketamine metabolite memory frequency result fails a count based recalculation.** The [count audit](research/2026-12-29-ketamine-metabolite-memory-count-audit.md) finds p=.1145 from 103 actual animals; treating rounded percentages as counts of 100 per group reproduces the published chi square. Adult recognition comparisons also require caution. Neither endpoint is tolerance reversal.
+
 - **Working memory recovery summaries fail internal score checks.** A [score integrity audit](research/2026-12-29-ketamine-recovery-score-integrity.md) verifies that the Hong Kong report gives means above its stated digit span ceiling and incompatible component and total summaries. Retain other cognitive outcomes separately; no tolerance reversal is established.
 
 - **Nutritional deficiency is a competing explanation for neurological impairment in some cough mixture users.** A [clinical and cohort audit](research/2026-12-29-dxm-cough-mixture-nutritional-confounding.md) verifies partial motor recovery in one exposure documented case and discrepant cohort denominators. Neither is a measure of tolerance or proof of a receptor mechanism.

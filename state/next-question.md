@@ -273,3 +273,7 @@ The [cortical PET audit](../research/2026-12-29-ketamine-dopamine-pet-selectivit
 
 ## Verify cognitive score integrity and cohort provenance
 The [Hong Kong score audit](../research/2026-12-29-ketamine-recovery-score-integrity.md) identifies invalid as printed working memory summaries. Do not use the digit span estimates quantitatively until scoring and denominators reconcile. Distinguish selected completers and possible overlapping reports from independent replication. Seek new longitudinal adult clinical function evidence with retested comparators and transparent follow up, rather than repeatedly rechecking the same project. No implication for reversal of established dissociative tolerance.
+
+
+## Separate actual counts from rounded percentages
+The [Riggs count audit](../research/2026-12-29-ketamine-metabolite-memory-count-audit.md) identifies a near exact reproduction of the reported passive avoidance statistic from inflated denominators rather than the animal counts. Do not rank the metabolite or exposure conditions by that binary endpoint. Reopen only with corrected analysis or raw event timing; prioritize independent adult neurological recovery data with direct comparisons and transparent denominators.
