@@ -292,4 +292,4 @@ The [daily review](../research/2026-12-30-cumulative-reversal-and-dxm-proxy-scor
 
 ## Distinguish subfield volume from receptor function
 
-The [hippocampal map audit](../research/ketamine-hippocampal-map-audit.md) identifies a whole structure comparison failing the stated correction, but a surviving HATA association. The external receptor templates and selected fMRI subset cannot establish altered receptor abundance or causality. Preserve the possibility of cohort overlap and seek independent objective longitudinal function paired with validated markers. No intervention ranking change.
+The [hippocampal map audit](../research/2026-12-30-ketamine-hippocampal-map-audit.md) identifies a whole structure comparison failing the stated correction, but a surviving HATA association. The external receptor templates and selected fMRI subset cannot establish altered receptor abundance or causality. Preserve the possibility of cohort overlap and seek independent objective longitudinal function paired with validated markers. No intervention ranking change.
