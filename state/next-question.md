@@ -277,3 +277,7 @@ The [Hong Kong score audit](../research/2026-12-29-ketamine-recovery-score-integ
 
 ## Separate actual counts from rounded percentages
 The [Riggs count audit](../research/2026-12-29-ketamine-metabolite-memory-count-audit.md) identifies a near exact reproduction of the reported passive avoidance statistic from inflated denominators rather than the animal counts. Do not rank the metabolite or exposure conditions by that binary endpoint. Reopen only with corrected analysis or raw event timing; prioritize independent adult neurological recovery data with direct comparisons and transparent denominators.
+
+## Neurotrophin measurement integrity
+
+The [biomarker audit](../research/2026-12-30-ketamine-neurotrophin-table-integrity.md) finds conflicting BDNF trajectories and severe assay detection limits in the previously indexed Hong Kong cohort. Do not infer a central molecular trajectory from serum measures. Prioritize independent longitudinal objective cognitive or neurological outcomes with transparent paired data, valid measurements and retested control groups; reopen the cohort only with reconciled data or genuinely new outcomes.

@@ -66,3 +66,5 @@
 - 2026-12-07 07:15 UTC: screened Beijing relapse, NPDS, Taiwan claims and Chinese adverse event sources for usable linked cessation and objective retest endpoints. No qualifying dataset verified. Two bounded regional primary source checks remain; no pending publication or figure. State only checkpoint, not a Discord report.
 
 - 2026-12-07 08:15 UTC: confirmed primary records for Ding, Liu and the Beijing Xu case; abstracts/excerpt do not establish an adult objective cessation trajectory. Bounded retrospective cohort source search complete; full texts remain unverified, not an operational blocker. State only checkpoint; no Discord publication expected. Hourly schedule unchanged; begin quiet evidence surveillance.
+
+- 2026-12-30 06:00 Eastern: Verified BDF110013 Tables 8a–8d directly on the PDF, including discordant BDNF direction and pooled variance plus GDNF detection denominators. Distinct biomarker correction, no new cohort or validated intervention. Check both original and additional thread steps on exact audit commit; do not replay earlier output. No figure.

@@ -518,3 +518,9 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Dataset | Primary evidence | Classification and limitation |
 | --- | --- | --- |
 | E-F-KET-RIGGS-2021 | [Figure 6 and methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC8590048/pdf/#page=6): counts 8/20, 9/20, 9/23, 12/21, 3/19. Pearson chi square 7.4379, df4, p=.11448; rounded percentages as five groups of 100 yield 37.2418, reported 37.24. Two metabolite vs control Fisher p=.3543,.1552 uncorrected. | Apparent denominator error; original analysis not available. Separate time to event analysis cannot be rederived from frequency counts. Adult discrimination p=.2630; adolescent interaction p=.0189; no direct tolerance or recovery outcome. [Audit](../research/2026-12-29-ketamine-metabolite-memory-count-audit.md). |
+
+## Neurotrophin summary integrity | 2026-12-30
+
+| Evidence family | Verified evidence | Interpretation |
+| --- | --- | --- |
+| B-KET-HK-TANG, BDF110013 | [Tables 8a–8d](https://www.nd.gov.hk/Uploads/Files/110013/110013%20Full%20Report.pdf#page=55): Table 8b primary BDNF 65916.1→64583.1; Table 8d same baseline and N=80 but follow up 68303.6. Pooled baseline SD reconstructed from subgroup summaries 38884.9 vs printed 48468.3; Table 8b/8c reproduce follow up pooled mean and SD within rounding. GDNF detectable in 4/159 at baseline, 3/159 follow up; NGF repeated analysis 49. | Withhold quantitative BDNF trajectory and variance pending reconciliation. Detection limited GDNF and NGF, visit specific correlations not change correlations, no validated central mechanism. Same cohort, not replication. [Audit](../research/2026-12-30-ketamine-neurotrophin-table-integrity.md). |
