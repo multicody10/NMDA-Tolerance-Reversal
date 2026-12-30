@@ -536,3 +536,9 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Dataset | Verified evidence | Interpretation |
 | --- | --- | --- |
 | DXM-STRIDE-AXS-05-301 NCT02741791 | [FDA Multidiscipline review p. 160](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/215430Orig1s000MultidisciplineR.pdf#page=165), [schedule Table 33](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/215430Orig1s000MultidisciplineR.pdf#page=132), [OtherR §4.5](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/215430Orig1s000OtherR.pdf#page=27). Modified intent to treat 309; 3 BPRS items scored 1–7 as described, reported means 2.8 vs 2.9, change −0.1 vs 0.0. Active comparator after bupropion lead in; visit ratings. | Stated minimum 3 conflicts with mean; unverified coding, missingness, denominators and raw data. Not direct dissociation; no verified timed exposure response or post cessation reversal. [Cumulative review](../research/2026-12-30-cumulative-reversal-and-dxm-proxy-score.md). |
+
+## Human hippocampal imaging and receptor template audit | 2026-12-30
+
+| Dataset | Verified result | Interpretation |
+| --- | --- | --- |
+| B-KET-LIU-2026, DOI 10.1111/add.70331 | [Table 2 and Methods](https://doi.org/10.1111/add.70331): 58 users, 73 tobacco controls; left whole hippocampus F(1,119)=4.23, computed p=.04190, Bonferroni p=.08380; left HATA F=10.52, computed p=.001533, Bonferroni p=.03679 across 24 subfields. FC 24/58 and 33/73, external GE-179 template z=.30, reported FDR p=.005; kappa template also z=.30. | Cross sectional, selection, template not receptor measurements; correction family unclear. Earlier 32/32 conference report shares grants and lead author, exact overlap unknown. GE-179 in vivo specificity mixed. No demonstrated neurological recovery or tolerance mechanism. [Audit](../research/ketamine-hippocampal-map-audit.md). |

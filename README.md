@@ -49,6 +49,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **A recent ketamine hippocampal imaging result does not meet its stated whole structure correction.** The [hippocampal map audit](research/ketamine-hippocampal-map-audit.md) retains a regional HATA association but distinguishes external receptor templates, mixed tracer validation and selected fMRI participants from receptor changes or recovery.
+
 - **A human DXM psychiatric proxy has an unresolved scale minimum discrepancy.** The [daily cumulative review](research/2026-12-30-cumulative-reversal-and-dxm-proxy-score.md) verifies that the FDA STRIDE review lists group baseline scores below its stated three item BPRS minimum. Coding and raw records remain unverified; the score is not direct dissociation. No validated human reversal for DXM or ketamine.
 
 - **Esketamine regulatory learning and motor results are not paired recovery measurements.** The [maze cohort audit](research/2026-12-30-esketamine-regulatory-maze-cohort-audit.md) verifies a learning acquisition signal reported by one FDA reviewer despite a different summary characterization, separate animal cohorts at different assessments, and unreliable parent drug exposure measurements. No established neurological recovery or tolerance reversal follows.

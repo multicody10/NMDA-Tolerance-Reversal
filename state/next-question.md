@@ -289,3 +289,7 @@ The [regulatory maze audit](../research/2026-12-30-esketamine-regulatory-maze-co
 ## Cumulative checkpoint: DXM symptom measurement
 
 The [daily review](../research/2026-12-30-cumulative-reversal-and-dxm-proxy-score.md) identifies an incongruent printed range and baseline score in FDA STRIDE. Clarify scoring and denominators only if primary records are accessible, distinguish BPRS from direct dissociation and avoid treating a null proxy as absence of response. Continue parallel work on reliable longitudinal clinical function, competing mechanistic explanations, and intervention evidence quality. Do not infer a validated intervention from indirect results.
+
+## Distinguish subfield volume from receptor function
+
+The [hippocampal map audit](../research/ketamine-hippocampal-map-audit.md) identifies a whole structure comparison failing the stated correction, but a surviving HATA association. The external receptor templates and selected fMRI subset cannot establish altered receptor abundance or causality. Preserve the possibility of cohort overlap and seek independent objective longitudinal function paired with validated markers. No intervention ranking change.
