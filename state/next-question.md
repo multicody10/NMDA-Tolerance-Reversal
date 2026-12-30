@@ -281,3 +281,7 @@ The [Riggs count audit](../research/2026-12-29-ketamine-metabolite-memory-count-
 ## Neurotrophin measurement integrity
 
 The [biomarker audit](../research/2026-12-30-ketamine-neurotrophin-table-integrity.md) finds conflicting BDNF trajectories and severe assay detection limits in the previously indexed Hong Kong cohort. Do not infer a central molecular trajectory from serum measures. Prioritize independent longitudinal objective cognitive or neurological outcomes with transparent paired data, valid measurements and retested control groups; reopen the cohort only with reconciled data or genuinely new outcomes.
+
+## Distinguish late assessments from neurological recovery
+
+The [regulatory maze audit](../research/2026-12-30-esketamine-regulatory-maze-cohort-audit.md) found that separate animal subsets were examined at different times, and visible signs waned despite continued abnormalities on structured motor assessments. Do not use those comparisons as within person recovery or interpret the reproductive interruption as a cognitive recovery test. Prioritize independent adult functional outcomes with trustworthy exposure ascertainment and longitudinal comparators.

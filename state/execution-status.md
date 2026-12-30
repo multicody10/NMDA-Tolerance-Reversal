@@ -68,3 +68,5 @@
 - 2026-12-07 08:15 UTC: confirmed primary records for Ding, Liu and the Beijing Xu case; abstracts/excerpt do not establish an adult objective cessation trajectory. Bounded retrospective cohort source search complete; full texts remain unverified, not an operational blocker. State only checkpoint; no Discord publication expected. Hourly schedule unchanged; begin quiet evidence surveillance.
 
 - 2026-12-30 06:00 Eastern: Verified BDF110013 Tables 8a–8d directly on the PDF, including discordant BDNF direction and pooled variance plus GDNF detection denominators. Distinct biomarker correction, no new cohort or validated intervention. Check both original and additional thread steps on exact audit commit; do not replay earlier output. No figure.
+
+- 2026-12-30: Chronic esketamine regulatory behavioral study audited from PharmR Tables 19–21, methods, exposure assay caveat and competing FDA summaries. Distinct findings concern measurement and group provenance, not established neurological recovery. Verify both incremental publishing steps on the exact commit; no diagram.

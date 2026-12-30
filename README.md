@@ -49,6 +49,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **Esketamine regulatory learning and motor results are not paired recovery measurements.** The [maze cohort audit](research/2026-12-30-esketamine-regulatory-maze-cohort-audit.md) verifies a learning acquisition signal reported by one FDA reviewer despite a different summary characterization, separate animal cohorts at different assessments, and unreliable parent drug exposure measurements. No established neurological recovery or tolerance reversal follows.
+
 - **Serum neurotrophin summaries do not support a mechanistic recovery conclusion.** The [biomarker audit](research/2026-12-30-ketamine-neurotrophin-table-integrity.md) finds opposite directions of primary ketamine BDNF change in two tables with the same printed sample size, an unreconciled pooled baseline SD, and severe GDNF detection limits. No causal recovery or tolerance reversal is demonstrated.
 
 - **A ketamine metabolite memory frequency result fails a count based recalculation.** The [count audit](research/2026-12-29-ketamine-metabolite-memory-count-audit.md) finds p=.1145 from 103 actual animals; treating rounded percentages as counts of 100 per group reproduces the published chi square. Adult recognition comparisons also require caution. Neither endpoint is tolerance reversal.
