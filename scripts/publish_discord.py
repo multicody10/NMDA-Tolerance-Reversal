@@ -14,6 +14,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 URL = os.environ.get("DISCORD_WEBHOOK_URL", "")
+THREAD_ID = os.environ.get("DISCORD_THREAD_ID", "")
 MAX_CONTENT = 2000
 
 # Apply editorial style only to prose; keep links, identifiers and code intact.
@@ -237,6 +238,19 @@ def discord_format(text):
     return section_headings(source_subtext(LINK_TOKEN.sub(replace, editorial_style(text))))
 
 
+def webhook_request_url():
+    """Use server-confirmed delivery when targeting a particular Discord thread."""
+    if not THREAD_ID:
+        return URL
+    if not re.fullmatch(r"[0-9]{17,20}", THREAD_ID):
+        raise ValueError("Expected a Discord thread snowflake.")
+    parsed = urllib.parse.urlsplit(URL)
+    if parsed.query or parsed.fragment:
+        raise ValueError("Use the plain parent-channel webhook URL for thread delivery.")
+    query = urllib.parse.urlencode({"thread_id": THREAD_ID, "wait": "true"})
+    return urllib.parse.urlunsplit(parsed._replace(query=query))
+
+
 def send(content, image=None):
     payload = {"content": discord_format(content), "flags": 4, "allowed_mentions": {"parse": []}}
     if image is None:
@@ -253,13 +267,22 @@ def send(content, image=None):
                      image.read_bytes())
         body += f"--{boundary}--\r\n".encode()
         content_type = f"multipart/form-data; boundary={boundary}"
-    request = urllib.request.Request(URL, data=body, method="POST",
+    request = urllib.request.Request(webhook_request_url(), data=body, method="POST",
                                     headers={"Content-Type": content_type, "User-Agent": "NMDAResearchPublisher/1.0"})
     for attempt in range(5):
         try:
             with urllib.request.urlopen(request, timeout=30) as response:
                 if response.status not in (200, 204):
                     raise RuntimeError(f"Unexpected HTTP status {response.status}")
+                if THREAD_ID:
+                    if response.status != 200:
+                        raise RuntimeError("Discord did not confirm thread delivery.")
+                    try:
+                        message = json.loads(response.read())
+                    except (ValueError, TypeError):
+                        raise RuntimeError("Discord returned an invalid delivery confirmation.") from None
+                    if not isinstance(message, dict) or str(message.get("channel_id", "")) != THREAD_ID or not message.get("id"):
+                        raise RuntimeError("Discord did not confirm the configured thread.")
                 return
         except urllib.error.HTTPError as error:
             if error.code == 429 and attempt < 4:
@@ -290,6 +313,7 @@ def main():
     parsed = urllib.parse.urlsplit(URL)
     if parsed.scheme != "https" or parsed.netloc != "discord.com" or not re.fullmatch(r"/api/webhooks/\d+/[A-Za-z0-9_-]+", parsed.path):
         raise ValueError("Expected a Discord HTTPS webhook URL.")
+    webhook_request_url()
     parser = argparse.ArgumentParser()
     parser.add_argument('--diagrams', action='store_true')
     parser.add_argument('--base', help='Prior commit used for exact-section deduplication')

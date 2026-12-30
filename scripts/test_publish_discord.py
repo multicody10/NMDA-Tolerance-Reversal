@@ -1,6 +1,6 @@
 import unittest
 
-from publish_discord import editorial_style, chunks, discord_format, send, space_discord_messages
+from publish_discord import editorial_style, chunks, discord_format, send, space_discord_messages, webhook_request_url
 from unittest.mock import patch
 
 
@@ -62,6 +62,42 @@ class EditorialStyleTests(unittest.TestCase):
         self.assertEqual(payload["content"], "-# [DOI](<https://doi.org/10.1234/example>)")
 
 
+
+    @patch("publish_discord.urllib.request.urlopen")
+    @patch("publish_discord.URL", "https://discord.com/api/webhooks/123/example")
+    @patch("publish_discord.THREAD_ID", "1587531795723722874")
+    def test_thread_webhook_confirms_destination(self, mock_open):
+        response = mock_open.return_value.__enter__.return_value
+        response.status = 200
+        response.read.return_value = b'{"id":"123456789","channel_id":"1587531795723722874"}'
+        send("Research update")
+        request = mock_open.call_args.args[0]
+        self.assertEqual(request.full_url, "https://discord.com/api/webhooks/123/example?thread_id=1587531795723722874&wait=true")
+
+    @patch("publish_discord.urllib.request.urlopen")
+    @patch("publish_discord.URL", "https://discord.com/api/webhooks/123/example")
+    @patch("publish_discord.THREAD_ID", "1587531795723722874")
+    def test_thread_does_not_accept_wrong_channel_or_unconfirmed_send(self, mock_open):
+        response = mock_open.return_value.__enter__.return_value
+        response.status = 200
+        response.read.return_value = b'{"id":"123456789","channel_id":"wrong"}'
+        with self.assertRaises(RuntimeError):
+            send("Research update")
+        response.status = 204
+        with self.assertRaises(RuntimeError):
+            send("Research update")
+
+    @patch("publish_discord.URL", "https://discord.com/api/webhooks/123/example")
+    @patch("publish_discord.THREAD_ID", "123&wait=false")
+    def test_invalid_thread_rejected(self):
+        with self.assertRaises(ValueError):
+            webhook_request_url()
+
+    @patch("publish_discord.URL", "https://discord.com/api/webhooks/123/example?thread_id=another")
+    @patch("publish_discord.THREAD_ID", "1587531795723722874")
+    def test_thread_webhook_does_not_accept_conflicting_query(self):
+        with self.assertRaises(ValueError):
+            webhook_request_url()
 
     def test_subtext_annotations_and_commas(self):
         raw = "Sources: <https://pubmed.ncbi.nlm.nih.gov/123/> <https://pmc.ncbi.nlm.nih.gov/articles/PMC456/> (abstract 096) and <https://pubmed.ncbi.nlm.nih.gov/789/>"

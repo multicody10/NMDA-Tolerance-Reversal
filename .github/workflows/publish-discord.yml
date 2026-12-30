@@ -85,3 +85,26 @@ jobs:
           fi
           [[ "$DIAGRAMS" != "true" ]] || args+=(--diagrams)
           python3 scripts/publish_discord.py "${args[@]}" -- "${files[@]}"
+
+      - name: Mirror new research to additional Discord thread
+        if: github.event_name == 'push' && !contains(github.event.head_commit.message, '[skip discord]') && !startsWith(github.event.head_commit.message, '[replay discord]')
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_MIRROR_WEBHOOK_URL }}
+          DISCORD_THREAD_ID: '1587531795723722874'
+          BEFORE_SHA: ${{ github.event.before }}
+          DIAGRAMS: ${{ steps.changes.outputs.diagrams }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ -z "$DISCORD_WEBHOOK_URL" ]]; then
+            echo "Additional Discord thread webhook is not configured; original feed is unaffected."
+            exit 0
+          fi
+          if [[ -z "$BEFORE_SHA" || "$BEFORE_SHA" =~ ^0+$ ]]; then
+            echo "No prior commit; skipping automatic archive replay."
+            exit 0
+          fi
+          args=(--base "$BEFORE_SHA")
+          mapfile -d '' -t files < <(git diff --name-only -z --diff-filter=ACMR "$BEFORE_SHA" HEAD -- 'research/*.md')
+          [[ "$DIAGRAMS" != "true" ]] || args+=(--diagrams)
+          python3 scripts/publish_discord.py "${args[@]}" -- "${files[@]}"

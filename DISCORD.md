@@ -28,6 +28,12 @@ The workflow runs when research entries or diagrams change on the default branch
 
 The webhook is never committed to source control. Keep public research entries free of private medical histories and other identifying details. The workflow does not autonomously conduct research; it publishes research that has been committed.
 
+## Additional thread mirror
+
+The existing feed stays unchanged. New incremental research and changed figures also publish to Discord thread [1587531795723722874](https://discord.com/channels/1064158617684680746/1587531795723722874) when the separate repository secret `DISCORD_MIRROR_WEBHOOK_URL` is configured. Create an incoming webhook in that thread's parent channel, not the thread itself, and store its plain URL in [repository Actions secrets](https://github.com/multicody10/NMDA-Tolerance-Reversal/settings/secrets/actions). Do not paste the credential into source, chat, or the existing webhook secret. The workflow adds the thread ID and requests a delivery confirmation; it rejects responses with an unexpected destination.
+
+If the secret is absent, the mirror step explicitly says so and the original feed continues. Explicit replays and manual runs remain original-feed only; the mirror starts with new content, not the backlog. A failed mirror does not justify rerunning an entire push, which could duplicate already published sections.
+
 ## Local publishing
 
 The same publisher can be executed with Python 3 and `rsvg-convert` installed:
