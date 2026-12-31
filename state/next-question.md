@@ -296,3 +296,6 @@ The [hippocampal map audit](../research/2026-12-30-ketamine-hippocampal-map-audi
 
 ## Separate terminal injury measures from permanent functional impairment
 The [permanence endpoint audit](../research/2026-12-30-ketamine-permanence-endpoint-audit.md) verifies the mouse study's four hour final day window and the original grant report's unresolved withdrawal question. Keep possible histological injury distinct from demonstrated permanent functional loss. Seek independent longitudinal adult cognition and function with reliable time and exposure ascertainment. Do not promote intervention candidates or infer tolerance reversal from absence of recovery measurements.
+
+## Separate count provenance and actual neurological recovery
+The [hippocampal count audit](../research/2026-12-31-ketamine-hippocampal-count-provenance.md) identifies identical quantitative tables in reports of distinct drugs with differing stated cohorts and a nonreproducing dentate gyrus late contrast. Reopen only with reconciled raw records or independent functional and structural evidence. Do not infer new neuron formation from terminal counts or rank a reversal intervention.
