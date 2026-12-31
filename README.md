@@ -49,6 +49,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **The latest cumulative review identifies a separate nine trial clinical cognition data project.** [Daily synthesis](research/2026-12-31-cumulative-reversal-and-clinical-data-map.md) distinguishes three ongoing YODA analyses of symptoms, exposure and cognition from demonstrated recovery. No validated reversal in humans; recent evidence quality corrections do not establish permanence.
+
 - **Published ketamine and THC hippocampal count tables are numerically identical despite different stated cohorts.** The [count provenance audit](research/2026-12-31-ketamine-hippocampal-count-provenance.md) confirms the identical summaries and a dentate gyrus late versus early contrast that does not reproduce the reported significance under the stated analysis. No validated neurogenesis, functional recovery or tolerance reversal follows.
 
 - **Animal claims of permanent impairment exceed the measured follow up.** The [permanence endpoint audit](research/2026-12-30-ketamine-permanence-endpoint-audit.md) verifies that a 90 mouse study ended four hours after the final administration with terminal collection. Its original grant report explicitly lists post withdrawal outcomes as unresolved. This neither proves recovery nor establishes permanent loss of function.

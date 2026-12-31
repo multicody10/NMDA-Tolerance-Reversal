@@ -299,3 +299,6 @@ The [permanence endpoint audit](../research/2026-12-30-ketamine-permanence-endpo
 
 ## Separate count provenance and actual neurological recovery
 The [hippocampal count audit](../research/2026-12-31-ketamine-hippocampal-count-provenance.md) identifies identical quantitative tables in reports of distinct drugs with differing stated cohorts and a nonreproducing dentate gyrus late contrast. Reopen only with reconciled raw records or independent functional and structural evidence. Do not infer new neuron formation from terminal counts or rank a reversal intervention.
+
+## Cumulative clinical data checkpoint
+The [daily synthesis](../research/2026-12-31-cumulative-reversal-and-clinical-data-map.md) maps three ongoing clinical participant data projects to distinct questions (acute dissociation, exposure and safety, cognition). Monitor for actual results and preserve the difference between controlled treatment safety and recovery of prior drug related impairment. New evidence quality audits do not alter the reversal verdict. Focus on independent objective neurological outcomes and transparent primary records.
