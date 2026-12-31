@@ -562,3 +562,10 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Dataset | Verified evidence | Classification and limitation |
 | --- | --- | --- |
 | YODA2023-5241 | [Public request](https://yoda.yale.edu/data-request/2023-5241/), [May 2025 protocol pp.2–5](https://yoda.yale.edu/wp-content/uploads/2023/06/YODA-Project-Protocol-2023-5241-2025-05-07.pdf): nine listed trial datasets, standardized cognition pre/post, randomized comparator, mood adjustment; ongoing, no verified public results. | Separate from 2025-0620 item trajectory and 2025-0884 exposure safety projects, all ongoing; overlapping underlying trial records. Not established impairment recovery after cessation or tolerance reversal. [Daily synthesis](../research/2026-12-31-cumulative-reversal-and-clinical-data-map.md). |
+
+
+## Repeated esketamine opioid signaling | 2026-12-31
+
+| Dataset | Verified evidence | Classification and limitation |
+| --- | --- | --- |
+| E-KET-LEVINSTEIN-2023 PMID36841701 | [Primary manuscript Fig. 2–3](https://pmc.ncbi.nlm.nih.gov/articles/PMC11947972/), [ACNP P724](https://www.nature.com/articles/s41386-022-01486-z.pdf#page=101), same family. 12 rat PET cohort split 6/6, terminal MOR ligand binding nominal p=.028/.040/.043; selective agonist G protein response NAc t(8)=4.1 p=.0036. Ketamine stimulation control tests df3, exposed group not significant; no explicit between group comparison verified. Separate behavior cohort 10/9, session by treatment p=.002. | Same animals for imaging/tissue, unknown pairing for reported t test, no multiplicity adjusted binding result verified, no native NMDA current measurement. Behavior consumption increased despite manuscript abstract direction; published abstract labels reinforcement. No clinical response, durable recovery or causal mediation. [Audit](../research/2026-12-31-esketamine-opioid-signaling-audit.md). |

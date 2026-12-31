@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Separate functional opioid signaling from clinical outcomes
+
+The [functional opioid signaling audit](../research/2026-12-31-esketamine-opioid-signaling-audit.md) identifies a reported difference in agonist stimulated G protein activity after repeated esketamine in rat tissue. The ketamine stimulation comparison lacks an explicit between group test in the accessible text. Reconcile sample pairing and multiplicity; seek existing independent longitudinal clinical evidence for neurological or therapeutic outcomes. Do not infer altered NMDA current, persistence, or a reversal intervention.
+
 ## Distinguish opioid genotype from receptor blockade
 
 The [OPRM1 audit](../research/2026-12-15-esketamine-oprm1-attenuation.md) found no detectable association with change in repeated esketamine CADSS. Do not repeat single variant screens without a clear functional rationale. Prioritize within treatment trajectories with measured exposure and test blockade separately from first visit effects.
