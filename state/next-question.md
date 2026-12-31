@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Separate cortical stimulation responses from clinical recovery
+
+The [controlled human cortical response audit](../research/2026-12-31-ketamine-controlled-cortical-plasticity-audit.md) identifies a corrected PAS related spectral interaction in a randomized trial subset. Verify complete paired physiological and cognitive measures, follow up timing, and the trial registry baseline inconsistencies before treating the marker as clinically meaningful. Keep the underlying clinical trial and secondary analyses as one dataset family.
+
 ## Separate functional opioid signaling from clinical outcomes
 
 The [functional opioid signaling audit](../research/2026-12-31-esketamine-opioid-signaling-audit.md) identifies a reported difference in agonist stimulated G protein activity after repeated esketamine in rat tissue. The ketamine stimulation comparison lacks an explicit between group test in the accessible text. Reconcile sample pairing and multiplicity; seek existing independent longitudinal clinical evidence for neurological or therapeutic outcomes. Do not infer altered NMDA current, persistence, or a reversal intervention.

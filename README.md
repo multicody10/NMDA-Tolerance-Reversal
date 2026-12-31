@@ -11,6 +11,8 @@ PCP and other compounds are comparators where they help test a specific mechanis
 
 **Current status:** Active hypothesis generation and evidence synthesis. No clinically validated method for reversing persistent human dissociative tolerance to DXM or ketamine has been established.
 
+A [controlled cortical response audit](research/2026-12-31-ketamine-controlled-cortical-plasticity-audit.md) identifies a corrected spectral interaction in a randomized human study after repeated clinical ketamine treatment. The related trial registry reports no detected cognitive superiority and has unresolved baseline range discrepancies. Neither result establishes recovery or tolerance reversal.
+
 A [cortical dopamine PET specificity audit](research/2026-12-29-ketamine-dopamine-pet-selectivity.md) finds that later human tracer validation limits the interpretation of a reported prefrontal binding difference in chronic ketamine users. No measured cognitive recovery or receptor specific causal adaptation was demonstrated.
 
 A [human opioid receptor genotype audit](research/2026-12-15-esketamine-oprm1-attenuation.md) found no detectable link between OPRM1 rs1799971 and the decline in 40 minute dissociation scores across esketamine visits. This tests one genetic marker, not opioid signaling as a whole.
