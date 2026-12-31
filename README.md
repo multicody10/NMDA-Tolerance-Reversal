@@ -49,6 +49,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **Animal claims of permanent impairment exceed the measured follow up.** The [permanence endpoint audit](research/2026-12-30-ketamine-permanence-endpoint-audit.md) verifies that a 90 mouse study ended four hours after the final administration with terminal collection. Its original grant report explicitly lists post withdrawal outcomes as unresolved. This neither proves recovery nor establishes permanent loss of function.
+
 - **A recent ketamine hippocampal imaging result does not meet its stated whole structure correction.** The [hippocampal map audit](research/2026-12-30-ketamine-hippocampal-map-audit.md) retains a regional HATA association but distinguishes external receptor templates, mixed tracer validation and selected fMRI participants from receptor changes or recovery.
 
 - **A human DXM psychiatric proxy has an unresolved scale minimum discrepancy.** The [daily cumulative review](research/2026-12-30-cumulative-reversal-and-dxm-proxy-score.md) verifies that the FDA STRIDE review lists group baseline scores below its stated three item BPRS minimum. Coding and raw records remain unverified; the score is not direct dissociation. No validated human reversal for DXM or ketamine.

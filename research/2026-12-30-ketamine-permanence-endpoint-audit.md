@@ -1,0 +1,23 @@
+# Four hours of observation cannot establish permanent ketamine impairment
+**Question:** Do animal studies claiming permanent neurological impairment actually measure recovery after cessation?
+## The mouse experiment ended on the last treatment day
+Sun et al. allocated 90 young male mice across three treatment durations; each duration had 20 exposed and 10 saline animals. Behavioral assessments occurred four hours after the final administration, followed by terminal tissue collection. In the six month comparison, median wire hang performance was 6.0 versus 13.5 seconds and median heat evoked movements were 14.0 versus 19.5 (each reported p<.05). No maze latency comparison met significance; neither did the prefrontal TUNEL counts or protein comparisons. The active cleaved caspase-3 band was not detected. These are motor and sensory findings in separate terminal cohorts, not measurements of enduring cognitive impairment.
+-# [Sun et al., Methods, Figures 2–6 and Table 1](<https://doi.org/10.1177/0960327110388958>)
+### Criticism
+The word permanent in the title is not supported by the observation interval. Four hours is not a follow up after sustained cessation. The authors assumed clearance rather than measuring brain or plasma exposure, and killed the animals after the tests. Even verified clearance would not establish irreversibility. Less movement on a hot plate can reflect altered motor capacity rather than isolated sensory dysfunction; the study itself detected lower strength. Exact p values for the two nominal motor/sensory findings are unavailable, and a null maze result is not proof of intact cognition.
+### Wishful Thinking
+A genuine recovery study could separate motor capacity from cognition and determine which observed changes resolve after verified cessation. The negative prefrontal assays constrain this particular model's proposed explanation; they cannot exclude other forms of damage or adaptation.
+---
+## The original funding report explicitly left recovery unresolved
+The Hong Kong project's final report (BDF080048, attachment 4 contains the published online mouse article) groups related cell, rodent and primate work together. Its future research section explicitly identifies the fate of damaged organs after withdrawal as unanswered and outside the completed grant. A later primate paper by Li et al. reports 32 adolescent male monkeys split among saline and three exposure durations, movement measured around administrations and terminal hippocampal histology. A related Sun et al. paper describes prefrontal histology at one and six months. Both use permanence language; the accessible records do not establish sustained post cessation recovery testing.
+-# [BDF final report, pp. 8–9 and attachment 4](<https://www.nd.gov.hk/pdf/long_term_ketamine_abuse_apoptosis_in_cynomologus_monkeys_and_mice/final_report_with_all_attachments.pdf#page=12>)
+-# [Li et al. 2020](<https://doi.org/10.1016/j.neulet.2019.134702>) · [Sun et al. 2014](<https://doi.org/10.1111/adb.12004>)
+### Criticism
+The grant's own list of unanswered questions is more informative than the permanence claim. Full primate articles were not accessible; shared authors, protocol family and (for Li) grant number show related research, not verified shared animals. Do not count distinct regions or assays as independent replication without animal identifiers. Real neuronal injury can be serious even if an experiment does not establish permanent loss of function. A terminal abnormality alone cannot distinguish irreversible injury from later compensation or recovery.
+### Wishful Thinking
+Use the actual recovery gap to prioritize existing, independent studies with repeated objective function measurements during documented cessation, rather than treating terminal histology as a prognosis.
+---
+## What would change the answer
+Longitudinal objective measures after cessation with appropriate retested comparators, separation of motor and cognitive endpoints, measured exposure where relevant, and validated physiology. Neither the mouse nor the primate records establish a loss or restoration of a directly measured dissociative response.
+## What should be researched next?
+Prioritize adult human neurological recovery and clinical support evidence for DXM separately from ketamine, then reconcile longitudinal functional outcomes with reliable biomarkers. Distinguish actual neural injury, reversible circuit adaptation and short term residual effects. No validated human method of reversing established dissociative tolerance is established; neither these studies nor their lack of a long recovery interval demonstrates that tolerance is permanent.

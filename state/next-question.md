@@ -293,3 +293,6 @@ The [daily review](../research/2026-12-30-cumulative-reversal-and-dxm-proxy-scor
 ## Distinguish subfield volume from receptor function
 
 The [hippocampal map audit](../research/2026-12-30-ketamine-hippocampal-map-audit.md) identifies a whole structure comparison failing the stated correction, but a surviving HATA association. The external receptor templates and selected fMRI subset cannot establish altered receptor abundance or causality. Preserve the possibility of cohort overlap and seek independent objective longitudinal function paired with validated markers. No intervention ranking change.
+
+## Separate terminal injury measures from permanent functional impairment
+The [permanence endpoint audit](../research/2026-12-30-ketamine-permanence-endpoint-audit.md) verifies the mouse study's four hour final day window and the original grant report's unresolved withdrawal question. Keep possible histological injury distinct from demonstrated permanent functional loss. Seek independent longitudinal adult cognition and function with reliable time and exposure ascertainment. Do not promote intervention candidates or infer tolerance reversal from absence of recovery measurements.
