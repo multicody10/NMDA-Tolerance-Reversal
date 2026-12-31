@@ -201,3 +201,6 @@ Assigned 2026-12-06 to preserve the existing mechanism specific register. The li
 
 
 **H05/H08 human physiological checkpoint, 2026-12-31.** The [controlled cortical response audit](../research/2026-12-31-ketamine-controlled-cortical-plasticity-audit.md) identifies a corrected PAS related spectral interaction after repeated clinical ketamine in a randomized trial subset. No corrected evoked potential result or detected mood correlation; registry cognitive comparison did not detect superiority. Baseline range discrepancies warrant clarification, and the exact EEG timing and full methods were unavailable. An objective stimulation related signal is not proof of restored synaptic function, causal tolerance, or validated intervention. No change in reversal verdict.
+
+
+**H07/H09 checkpoint, 2026-12-31:** The [mitochondrial age calibration audit](../research/2026-12-31-ketamine-mitochondrial-age-calibration-audit.md) finds unadjusted age prediction errors and same sample marker selection in human postmortem tissue. Direct assay validation from other cohorts limits interpretation of low abundance methylation. No established epigenetic mediation, functional recovery or clinically validated reversal.

@@ -51,6 +51,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **Mitochondrial brain age estimates are confounded by chronological age and calibration.** The [age calibration audit](research/2026-12-31-ketamine-mitochondrial-age-calibration-audit.md) shows that an age gap of the magnitude reported could produce approximately eleven years of apparent excess age under the training calibration alone. The ketamine subgroup adjusted effect is unavailable; assay validation and functional recovery remain unresolved.
+
 - **Repeated esketamine altered rat opioid receptor signaling in tissue.** The [functional signaling audit](research/2026-12-31-esketamine-opioid-signaling-audit.md) separates a reported MOR agonist response difference from incomplete statistical comparisons of ketamine stimulation and the separate drug consumption cohort. No validated human dissociation mechanism or reversal.
 
 - **The latest cumulative review identifies a separate nine trial clinical cognition data project.** [Daily synthesis](research/2026-12-31-cumulative-reversal-and-clinical-data-map.md) distinguishes three ongoing YODA analyses of symptoms, exposure and cognition from demonstrated recovery. No validated reversal in humans; recent evidence quality corrections do not establish permanence.

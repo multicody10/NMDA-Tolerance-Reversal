@@ -576,3 +576,10 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Dataset | Verified evidence | Limitations |
 | --- | --- | --- |
 | KET-JRCT031210124; Taniguchi 2026 PMID43131784; Ohtani 2024 | [TMS EEG secondary report](https://doi.org/10.1016/j.psychres.2026.117663), [parent report](https://pmc.ncbi.nlm.nih.gov/articles/PMC11612546/), [official registry](https://jrct.mhlw.go.jp/en-latest-detail/jRCTs031210124). 34 randomized 17/17; 31 completed clinical assessments; 29 EEG analyzed 13/16. Corrected spectral interaction only 15 min after PAS, 84/88 significant pixels in beta cluster. No corrected evoked potential contrast or detected mood correlation. Registry reports no RBANS superiority, baseline total range 46–122 vs active 32–122; LNS total max18 vs placebo21. | Indexed registry and EEG abstract, full EEG methods and raw records unavailable. Parent clinical follow up 2–7 days, exact EEG timing unverified. Prior ketamine exposure excluded; no established deficit from prior exposure, paired clinical drug response or causal recovery evidence. Same trial family. [Audit](../research/2026-12-31-ketamine-controlled-cortical-plasticity-audit.md). |
+
+
+## Mitochondrial age calibration | 2026-12-31
+
+| Dataset | Verified evidence | Limitations |
+| --- | --- | --- |
+| KET-HUANG-MTDNA-2022 PMID35752846 | [Huang](https://doi.org/10.1186/s13148-022-01300-z); 39 controls/14 positive men, 7 ketamine positive of whom 4 stimulant positive; age 54.9 vs 37.5 full groups, training R²=.3473/.3724, age gap illustration 11.36/10.92 years; seven case excess median 16.1/13.9, p=.003/.006. | Age dependent calibration error; no subgroup adjusted estimate, no measured tolerance/recovery; nominal site selection and same sample ROC; coverage floor30, direct [Guitton](https://pmc.ncbi.nlm.nih.gov/articles/PMC9423827/) evidence for very low methylation and [Shao](https://doi.org/10.1186/s12864-023-09541-9) assay caveats. PRJNA763066 sequence data not reprocessed. [Audit](../research/2026-12-31-ketamine-mitochondrial-age-calibration-audit.md). |

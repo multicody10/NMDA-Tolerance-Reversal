@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Separate epigenetic age from longitudinal functional change
+
+The [mitochondrial age calibration audit](../research/2026-12-31-ketamine-mitochondrial-age-calibration-audit.md) identifies substantial age dependent prediction bias, overlapping toxicology groups and low abundance assay limitations. Seek independent validation and directly measured neuronal function; do not equate a cross sectional clock difference with an aging rate or tolerance.
+
 ## Separate cortical stimulation responses from clinical recovery
 
 The [controlled human cortical response audit](../research/2026-12-31-ketamine-controlled-cortical-plasticity-audit.md) identifies a corrected PAS related spectral interaction in a randomized trial subset. Verify complete paired physiological and cognitive measures, follow up timing, and the trial registry baseline inconsistencies before treating the marker as clinically meaningful. Keep the underlying clinical trial and secondary analyses as one dataset family.
