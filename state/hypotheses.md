@@ -223,3 +223,6 @@ Assigned 2026-12-06 to preserve the existing mechanism specific register. The li
 
 
 **H09 cognitive rehabilitation retention bound, 2027-01-01:** [BDF120021/Man 2018](../research/2027-01-01-ketamine-rehabilitation-retention-bound.md) shows reported mean memory decline in observed VR participants even under worst case baseline composition if endpoint counts apply, whereas the comparison group improves descriptively. Conflicting allocation and training session descriptions limit causal inference. No demonstrated neurological repair and no tolerance endpoint; retain practice, attrition, measurement and compensation hypotheses.
+
+
+**H09 clinical cognitive retention checkpoint, 2027-01-01:** [Vinokur et al.](../research/2027-01-01-ketamine-migraine-cognitive-retention-audit.md) follows migraine patients for a year, but one marked cognitive decline has no final rating, follow up counts conflict with the methods, and repeat treatment is documented. The twelve month age and sex adjusted coefficient interval is compatible with clinically meaningful worsening on the authors' nominal threshold. No verified causal impairment, recovery or tolerance endpoint.

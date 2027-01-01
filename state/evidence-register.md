@@ -664,3 +664,11 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Dataset | Verified evidence | Limitations |
 | --- | --- | --- |
 | KET-MAN-BDF120021 PMID29734923 | [Accepted manuscript Tables 1–4](https://ira.lib.polyu.edu.hk/bitstream/10397/96066/1/Man_Virtual_Reality-Based_Cognitive.pdf), [2015 government report](https://www.nd.gov.hk/Uploads/Files/120021/120021-RR.pdf), same 90 men, 30 each. VR memory 21.17±1.12 baseline, 18.83 n30, 20.50 n26, 18.92 n22. CG 18.90±1.663, 20.60 n25, 20.30 n22. Derived observed subset change bound VR three/six months −1.10 to −.24/−2.91 to −1.59, CG +.97 to+2.43/+.41 to+2.39. Earlier report active groups randomized and matched controls separately recruited, 10 sessions; manuscript all randomized, 15 sessions. | Bounds conditional on full endpoint group Ns and SDs, not CIs or causal effects. Raw data unavailable; unclear sustained cessation; within group p not comparison. No direct tolerance or neurobiological reversal. [Audit](../research/2027-01-01-ketamine-rehabilitation-retention-bound.md). |
+
+
+## Clinical migraine cognitive follow up | 2027-01-01
+
+| Dataset | Verified evidence | Limitations |
+| --- | --- | --- |
+| KET-VINOKUR-2026 PMID41396545 | [Primary article and Fig.1](https://link.springer.com/article/10.1007/s40263-025-01252-x), 23 at baseline, 22/20/19 subsequent telephone MoCA assessments; one plotted trajectory approximately16→18→11 with final rating absent. Nine had another inpatient course during the year. Age/sex adjusted 12mo EMM18.3 vs18.8, log ratio −.023 CI−.076,+.029, ratio interval implies −1.38 to+.55 conditional points at baseline mean18.8. | Methods claim all23 attended all visits; untreated comparator absent, no verified cessation, pain and other clinical treatment confounded, no matched tolerance response. [Audit](../research/2027-01-01-ketamine-migraine-cognitive-retention-audit.md). |
+| MOCA-LINDVALL-2024 PMID38745691 | [Primary article](https://pmc.ncbi.nlm.nih.gov/articles/PMC11090903/), 1131 stroke survivors, standard MoCA distribution MCID1, anchor1.6/2, MDC5.1. | Not validated telephone MoCA clinically important or individual reliable change for migraine. |

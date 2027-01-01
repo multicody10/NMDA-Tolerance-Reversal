@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Distinguish clinical cognitive stability from follow up selection
+
+The [migraine cognitive follow up audit](../research/2027-01-01-ketamine-migraine-cognitive-retention-audit.md) identifies conflicting retention descriptions, at least one pronounced decline followed by a missing final rating, and twelve month uncertainty compatible with clinically relevant decline. Reconcile individual assessment and exposure dates, missingness and comparator retest data before inferring cognitive safety or recovery. No validated tolerance reversal.
+
 ## Verify retention and actual cognitive intervention allocation
 
 The [rehabilitation retention audit](../research/2027-01-01-ketamine-rehabilitation-retention-bound.md) uses baseline variance to bound paired memory means despite missing visits, finding the reported virtual reality group direction incompatible with the claimed improvement if table counts apply. Resolve actual participant denominators and allocation before evaluating efficacy. Seek independent longitudinal cognition with observed recovery relative to valid comparators.
