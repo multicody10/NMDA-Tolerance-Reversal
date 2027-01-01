@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Distinguish outcome dependent session selection from response trajectories
+
+The [oculomotor selection audit](../research/2027-01-01-ketamine-oculomotor-selection-audit.md) verifies that two overlapping macaque studies discarded sessions with insufficient measured performance change. Seek complete existing session logs and independent objective neurological outcomes during cessation. Do not treat selected recordings or acute predictive connectivity as evidence of persistent tolerance or causal rescue. No intervention ranking change.
+
 ## Distinguish inhibitory cell phenotype from independent functional data
 
 The [sampling unit audit](../research/2027-01-01-ketamine-parvalbumin-sampling-unit-audit.md) verifies the preprint's use of within rat hippocampal locations as independent samples and contrasts adult PV null findings with developmental studies. Check the final analysis and animal identifiers, preserve the difference between staining, cell survival and inhibitory transmission, and seek direct longitudinal function. No intervention ranking change.

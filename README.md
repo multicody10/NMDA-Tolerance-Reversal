@@ -51,6 +51,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **Primate response studies selected sessions on the presence of impairment.** The [oculomotor selection audit](research/2027-01-01-ketamine-oculomotor-selection-audit.md) distinguishes variable repeated eye movement responses, outcome dependent session exclusion, and overlapping circuit recordings from an unselected tolerance trajectory. No validated intervention or persistent mechanism.
+
 - **A claimed age dependent parvalbumin effect uses clustered hippocampal observations.** The [sampling unit audit](research/2027-01-01-ketamine-parvalbumin-sampling-unit-audit.md) checks the preprint's 30 animals against its 90 CA observations and separates adult null findings and terminal sampling from true recovery. Final methods and corrected statistics remain unverified; no tolerance reversal.
 
 - **Animal cognitive performance modulation is not durable recovery.** The [acute compensation audit](research/2026-12-31-ketamine-cognition-acute-compensation-audit.md) separates the reported baseline impairment cohort from a separate medication experiment and identifies task specific factorial evidence with no off treatment functional follow up. No validated tolerance reversal.
