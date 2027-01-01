@@ -128,3 +128,7 @@
 ## 2026-12-11 | Human brain morphometry
 
 - Searched chronic ketamine brain imaging, abstinence, longitudinal cognition and functional connectivity. Reviewed primary reports PMID 38816028, 34228135 and 32498030 and review PMID 35370568 for context. The 2024 report reused earlier imaging data. Conflicting caudate results and selection in MRI completion limit inference. No paired recovery trajectory established in these studies.
+
+## 2026-12-31 | Human spectroscopy measurement specificity
+
+- Targeted human chronic ketamine and DXM MRS, glutamate/NAA, cessation and covariance searches. Checked Wu 2022 full paper, Stone 2014 accepted manuscript and Hong 2024 primary abstract/data availability; no patient level spectra or Wu supplement verified. Methodological correction: shared ratio denominator plus mixed correlation estimators do not prove uncoupling. Retain corrected group Glx ratio association; thalamic NAA correction family sensitive. No longitudinal human MRS recovery or direct tolerance endpoint verified. [Audit](../research/2026-12-31-ketamine-mrs-metabolite-coupling-audit.md).

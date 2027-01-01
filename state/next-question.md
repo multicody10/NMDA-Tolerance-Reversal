@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Separate metabolite associations from metabolic coupling
+
+The [spectroscopy audit](../research/2026-12-31-ketamine-mrs-metabolite-coupling-audit.md) retains a corrected Glx/creatine group difference but rejects the claim that separate significance tests establish divergent correlations. Seek existing individual spectra and a direct group comparison with shared reference and fit covariance addressed; prioritize independently replicated longitudinal objective function rather than more cross sectional ratios. No intervention ranking change.
+
 ## Separate epigenetic age from longitudinal functional change
 
 The [mitochondrial age calibration audit](../research/2026-12-31-ketamine-mitochondrial-age-calibration-audit.md) identifies substantial age dependent prediction bias, overlapping toxicology groups and low abundance assay limitations. Seek independent validation and directly measured neuronal function; do not equate a cross sectional clock difference with an aging rate or tolerance.
