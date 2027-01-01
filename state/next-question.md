@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Separate DXM memory modulation from GluN1 function
+
+The [DXM memory and receptor audit](../research/2027-01-01-dxm-memory-receptor-dissociation.md) identifies a developmental animal thesis describing post exposure cognitive modulation and a dissociation between memory and bulk GluN1 in female experiments. Seek the full male methods and actual follow up interval, reconcile the related female dataset, and prioritize independent objective cognitive and receptor current measurements. Neither endocrine manipulation nor marker change validates tolerance reversal.
+
 ## Separate repeatability from baseline dependent response
 
 The [auditory baseline audit](../research/2027-01-01-ketamine-auditory-baseline-reliability.md) finds a repeated human crossover cohort with no detected visit difference in duration deviant MMN, a shared placebo reference and an external untreated retest comparison. Seek independent baselines and verified longitudinal objective function; do not infer receptor sensitivity from the pooled acute slopes. No intervention ranking change.
