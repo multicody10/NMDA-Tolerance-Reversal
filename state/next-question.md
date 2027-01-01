@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Verify clinical cognitive records before classifying longitudinal DXM outcomes
+
+The [DXM clinical cognition audit](../research/2027-01-01-dxm-clinical-cognition-registry-discrepancy.md) identifies divergent MoCA summaries in the same Huntington disease crossover trial and uncollected planned cognitive tests. Keep this clinical combination trial separate from acquired substance associated neurological impairment; do not extract a recovery estimate without reconciliation. Prioritize direct DXM longitudinal neurological function.
+
 ## Distinguish persistent physiology from repeated recordings and cell marker associations
 
 The [oscillation inference audit](../research/2027-01-01-ketamine-oscillation-inference-audit.md) identifies a longitudinal post cessation hippocampal signal with incompatible reported test statistics, a selected five animal parvalbumin correlation, and a separate six animal study treating electrodes as independent. Seek independently replicated, animal level or human objective function during cessation; preserve the distinction from acute response during ongoing treatment. No intervention ranking change.

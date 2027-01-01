@@ -51,6 +51,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **DXM combination clinical cognitive scores require reconciliation.** The [clinical cognition audit](research/2027-01-01-dxm-clinical-cognition-registry-discrepancy.md) verifies discordant MoCA summaries between a published randomized Huntington disease trial and the official registry, plus an out of range diagnostic confidence score. Detailed cognitive outcomes were not collected; no evidence of post DXM recovery or tolerance reversal.
+
 - **Hippocampal oscillations after ketamine are not a validated causal marker.** The [oscillation inference audit](research/2027-01-01-ketamine-oscillation-inference-audit.md) identifies incompatible F and p values, weak selected five animal parvalbumin correlations, and independent electrode sampling problems. Distinguish post cessation physiology from responses during treatment; no intervention ranking change.
 
 - **Developmental ketamine memory findings do not establish AKT or mTOR mediation.** The [factorial memory audit](research/2027-01-01-ketamine-mtor-memory-causality-audit.md) preserves real stress by exposure interactions in male mice, identifies two reported pairwise significance discrepancies, and distinguishes terminal molecular measurements from the independent behavioral cohorts. No validated reversal.

@@ -217,3 +217,6 @@ Assigned 2026-12-06 to preserve the existing mechanism specific register. The li
 
 
 **H05/H09 oscillation audit, 2027-01-01:** [Kittelberger, Michaels and Ahnaou](../research/2027-01-01-ketamine-oscillation-inference-audit.md) separate after exposure hippocampal power from responses measured during treatment. Repeated animal recordings, inconsistent inferential statistics, selected PV subset and electrode independence limit the proposed inhibitory circuit mechanism. Descriptive physiology does not establish cognitive or dissociative response, permanence, or rescue. No ranking change.
+
+
+**H09 clinical cognitive score audit, 2027-01-01:** [Zadegan et al.](../research/2027-01-01-dxm-clinical-cognition-registry-discrepancy.md) reports conflicting clinical cognitive summaries versus its own registered results, with no collected UHDRS cognitive domain. Selected Huntington disease participants, clinical combination treatment, no prior substance associated deficit; this is not evidence for or against a causal persistent DXM adaptation. No intervention ranking change.
