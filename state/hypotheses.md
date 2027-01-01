@@ -214,3 +214,6 @@ Assigned 2026-12-06 to preserve the existing mechanism specific register. The li
 
 
 **H07/H09 checkpoint, 2026-12-31:** The [mitochondrial age calibration audit](../research/2026-12-31-ketamine-mitochondrial-age-calibration-audit.md) finds unadjusted age prediction errors and same sample marker selection in human postmortem tissue. Direct assay validation from other cohorts limits interpretation of low abundance methylation. No established epigenetic mediation, functional recovery or clinically validated reversal.
+
+
+**H05/H09 oscillation audit, 2027-01-01:** [Kittelberger, Michaels and Ahnaou](../research/2027-01-01-ketamine-oscillation-inference-audit.md) separate after exposure hippocampal power from responses measured during treatment. Repeated animal recordings, inconsistent inferential statistics, selected PV subset and electrode independence limit the proposed inhibitory circuit mechanism. Descriptive physiology does not establish cognitive or dissociative response, permanence, or rescue. No ranking change.

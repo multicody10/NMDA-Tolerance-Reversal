@@ -51,6 +51,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **Hippocampal oscillations after ketamine are not a validated causal marker.** The [oscillation inference audit](research/2027-01-01-ketamine-oscillation-inference-audit.md) identifies incompatible F and p values, weak selected five animal parvalbumin correlations, and independent electrode sampling problems. Distinguish post cessation physiology from responses during treatment; no intervention ranking change.
+
 - **Developmental ketamine memory findings do not establish AKT or mTOR mediation.** The [factorial memory audit](research/2027-01-01-ketamine-mtor-memory-causality-audit.md) preserves real stress by exposure interactions in male mice, identifies two reported pairwise significance discrepancies, and distinguishes terminal molecular measurements from the independent behavioral cohorts. No validated reversal.
 
 - **DXM associated memory impairment may diverge from GluN1 expression.** The [developmental memory and receptor audit](research/2027-01-01-dxm-memory-receptor-dissociation.md) identifies a previously omitted thesis with post exposure cognitive modulation, an inconsistent follow up description, and a related published female experiment without a factorial control. Neither establishes durable restoration or dissociative tolerance reversal.
