@@ -11,6 +11,8 @@ PCP and other compounds are comparators where they help test a specific mechanis
 
 **Current status:** Active hypothesis generation and evidence synthesis. No clinically validated method for reversing persistent human dissociative tolerance to DXM or ketamine has been established.
 
+A [clinical cognitive endpoint audit](research/2027-01-01-ketamine-pediatric-cognitive-endpoint-audit.md) verifies an observed executive score improvement in a small pediatric pain cohort, unreconciled task denominators, a distinct registered decline endpoint, and a terminated controlled follow up with no cognitive contrast. An adult CRPS cohort retains three adjusted cross sectional cognitive associations; neither design establishes causal recovery.
+
 A [migraine cognitive follow up audit](research/2027-01-01-ketamine-migraine-cognitive-retention-audit.md) identifies conflicting attendance descriptions, a markedly declining individual trajectory missing at the final assessment, and an interval compatible with a clinically meaningful mean decline. Continued clinical exposure and no comparator prevent conclusions about post cessation recovery.
 
 A [controlled cortical response audit](research/2026-12-31-ketamine-controlled-cortical-plasticity-audit.md) identifies a corrected spectral interaction in a randomized human study after repeated clinical ketamine treatment. The related trial registry reports no detected cognitive superiority and has unresolved baseline range discrepancies. Neither result establishes recovery or tolerance reversal.

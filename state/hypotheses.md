@@ -226,3 +226,6 @@ Assigned 2026-12-06 to preserve the existing mechanism specific register. The li
 
 
 **H09 clinical cognitive retention checkpoint, 2027-01-01:** [Vinokur et al.](../research/2027-01-01-ketamine-migraine-cognitive-retention-audit.md) follows migraine patients for a year, but one marked cognitive decline has no final rating, follow up counts conflict with the methods, and repeat treatment is documented. The twelve month age and sex adjusted coefficient interval is compatible with clinically meaningful worsening on the authors' nominal threshold. No verified causal impairment, recovery or tolerance endpoint.
+
+
+**H09 clinical cognitive endpoint checkpoint, 2027-01-01:** [Clinical pain cognition audit](../research/2027-01-01-ketamine-pediatric-cognitive-endpoint-audit.md) verifies an observed short interval executive improvement, unreconciled test denominators, selection at late assessment and a terminated randomized trial with only tolerability results. Adult CRPS cross sectional associations do not establish prefrontal dopamine causation or a longitudinal response. Clinical pain and age limit transfer to persistent adult DXM dysfunction. No change in reversal verdict.

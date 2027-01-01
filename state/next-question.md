@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Reconcile clinical cognitive task counts and individual change thresholds
+
+The [clinical cognitive endpoint audit](../research/2027-01-01-ketamine-pediatric-cognitive-endpoint-audit.md) verifies all eleven observed short interval executive scores improved, including six without reduced pain, but task specific Ns conflict with integer means and registered individual decline differs from the published continuous composite. The controlled follow up did not report cognition. Seek existing objective retest controls and actual participant counts, not more uncontrolled proxy measures. No validated reversal.
+
 ## Distinguish clinical cognitive stability from follow up selection
 
 The [migraine cognitive follow up audit](../research/2027-01-01-ketamine-migraine-cognitive-retention-audit.md) identifies conflicting retention descriptions, at least one pronounced decline followed by a missing final rating, and twelve month uncertainty compatible with clinically relevant decline. Reconcile individual assessment and exposure dates, missingness and comparator retest data before inferring cognitive safety or recovery. No validated tolerance reversal.
