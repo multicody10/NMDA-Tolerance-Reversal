@@ -17,6 +17,8 @@ Last audited: 2026-12-06. See the [endpoint audit](../research/2026-12-06-endpoi
 
 **Outcome selection audit, 2027-01-01:** The [oculomotor selection audit](../research/2027-01-01-ketamine-oculomotor-selection-audit.md) shows that repeated response records can systematically exclude sessions with weak measured impairment. Overlapping frontoparietal data are conditional acute physiology, not independent replication of a persistent adaptation. Confidence in a causal persistent circuit mechanism or intervention is unchanged.
 
+**Auditory follow up, 2027-01-01:** The [denominator audit](../research/2027-01-01-ketamine-auditory-followup-denominator.md) finds unresolved animal counts and nominal treatment related auditory measures following cessation. Separate reported memory changes from electrophysiology and different follow up cohorts. Confidence in persistent circuit causality and reversal interventions is unchanged.
+
 ## Mechanism specific tests
 
 Confidence below concerns adult human post DXM dysfunction, not whether these mechanisms exist in other settings. Contradictions and nulls in related models constrain generalization but do not falsify an untested human mechanism.

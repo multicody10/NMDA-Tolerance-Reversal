@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Reconcile auditory follow up cohorts before linking physiology to memory
+
+The [auditory follow up audit](../research/2027-01-01-ketamine-auditory-followup-denominator.md) identifies incompatible stated behavioral sample counts and residual degrees of freedom, attrition, and no specific treatment related change across cessation measurements. Seek complete cohort flow and independently replicated objective clinical function; do not assemble different animal cohorts into a recovery curve.
+
 ## Distinguish outcome dependent session selection from response trajectories
 
 The [oculomotor selection audit](../research/2027-01-01-ketamine-oculomotor-selection-audit.md) verifies that two overlapping macaque studies discarded sessions with insufficient measured performance change. Seek complete existing session logs and independent objective neurological outcomes during cessation. Do not treat selected recordings or acute predictive connectivity as evidence of persistent tolerance or causal rescue. No intervention ranking change.

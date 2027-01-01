@@ -51,6 +51,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **Auditory follow up has inconsistent animal denominators.** The [auditory follow up audit](research/2027-01-01-ketamine-auditory-followup-denominator.md) separates nominal pooled electrophysiology findings from a late memory contrast with unreconciled degrees of freedom and time confounding. No recovery curve or validated reversal.
+
 - **Primate response studies selected sessions on the presence of impairment.** The [oculomotor selection audit](research/2027-01-01-ketamine-oculomotor-selection-audit.md) distinguishes variable repeated eye movement responses, outcome dependent session exclusion, and overlapping circuit recordings from an unselected tolerance trajectory. No validated intervention or persistent mechanism.
 
 - **A claimed age dependent parvalbumin effect uses clustered hippocampal observations.** The [sampling unit audit](research/2027-01-01-ketamine-parvalbumin-sampling-unit-audit.md) checks the preprint's 30 animals against its 90 CA observations and separates adult null findings and terminal sampling from true recovery. Final methods and corrected statistics remain unverified; no tolerance reversal.
