@@ -51,6 +51,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **Repeated human auditory recordings do not establish a change in sensitivity.** The [auditory baseline audit](research/2027-01-01-ketamine-auditory-baseline-reliability.md) finds two active visits in 24 completers, a pooled baseline dependent association across three studies, and a weaker reconstructed contrast in the repeated visit cohort. Shared placebo measurement and external retest differences limit physiological interpretation. No validated reversal.
+
 - **Auditory follow up has inconsistent animal denominators.** The [auditory follow up audit](research/2027-01-01-ketamine-auditory-followup-denominator.md) separates nominal pooled electrophysiology findings from a late memory contrast with unreconciled degrees of freedom and time confounding. No recovery curve or validated reversal.
 
 - **Primate response studies selected sessions on the presence of impairment.** The [oculomotor selection audit](research/2027-01-01-ketamine-oculomotor-selection-audit.md) distinguishes variable repeated eye movement responses, outcome dependent session exclusion, and overlapping circuit recordings from an unselected tolerance trajectory. No validated intervention or persistent mechanism.

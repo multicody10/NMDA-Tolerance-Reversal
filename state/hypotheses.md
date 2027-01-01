@@ -19,6 +19,8 @@ Last audited: 2026-12-06. See the [endpoint audit](../research/2026-12-06-endpoi
 
 **Auditory follow up, 2027-01-01:** The [denominator audit](../research/2027-01-01-ketamine-auditory-followup-denominator.md) finds unresolved animal counts and nominal treatment related auditory measures following cessation. Separate reported memory changes from electrophysiology and different follow up cohorts. Confidence in persistent circuit causality and reversal interventions is unchanged.
 
+**Human auditory measurement audit, 2027-01-01:** The [auditory baseline audit](../research/2027-01-01-ketamine-auditory-baseline-reliability.md) adds a controlled repeatability cohort and a baseline dependent association with an external retest comparator. Shared baseline error, unequal test schedules and incomplete follow up limit interpretation; H09 remains a competing explanation for apparent physiological change. No persistent receptor or circuit mechanism demonstrated.
+
 ## Mechanism specific tests
 
 Confidence below concerns adult human post DXM dysfunction, not whether these mechanisms exist in other settings. Contradictions and nulls in related models constrain generalization but do not falsify an untested human mechanism.
