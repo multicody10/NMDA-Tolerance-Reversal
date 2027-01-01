@@ -132,3 +132,7 @@
 ## 2026-12-31 | Human spectroscopy measurement specificity
 
 - Targeted human chronic ketamine and DXM MRS, glutamate/NAA, cessation and covariance searches. Checked Wu 2022 full paper, Stone 2014 accepted manuscript and Hong 2024 primary abstract/data availability; no patient level spectra or Wu supplement verified. Methodological correction: shared ratio denominator plus mixed correlation estimators do not prove uncoupling. Retain corrected group Glx ratio association; thalamic NAA correction family sensitive. No longitudinal human MRS recovery or direct tolerance endpoint verified. [Audit](../research/2026-12-31-ketamine-mrs-metabolite-coupling-audit.md).
+
+## 2026-12-31 | Hong Kong imaging grant spectroscopy contrast
+
+- Targeted research on mixed substance and mood confounds uncovered BDF101020 full primary report (113 pages), checked flow, methods, Tables 10a/b and limitations against Wu 2022. Derived approximate Welch CI from printed ACC means, SDs, Ns; no comparable regional interaction or longitudinal evidence. Cross sectional Zhang 2018 and 2024 recruitment windows match; 2024 cites BDF101020, linkage unverified. [Audit](../research/2026-12-31-ketamine-hong-kong-spectroscopy-contrast.md).

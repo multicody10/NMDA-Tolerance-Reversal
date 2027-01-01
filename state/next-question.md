@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Check cross cohort regional specificity before interpreting glutamate ratios
+
+The [Hong Kong spectroscopy audit](../research/2026-12-31-ketamine-hong-kong-spectroscopy-contrast.md) adds a larger omitted human MRS dataset with no pooled anterior cingulate Glx elevation, a mixed substance subgroup association and an explicitly unresolved reversal question. Compare genuinely matched regions and overlapping cohort provenance; seek independent longitudinal function rather than pooling heterogeneous metabolites. No revised intervention ranking.
+
 ## Separate metabolite associations from metabolic coupling
 
 The [spectroscopy audit](../research/2026-12-31-ketamine-mrs-metabolite-coupling-audit.md) retains a corrected Glx/creatine group difference but rejects the claim that separate significance tests establish divergent correlations. Seek existing individual spectra and a direct group comparison with shared reference and fit covariance addressed; prioritize independently replicated longitudinal objective function rather than more cross sectional ratios. No intervention ranking change.
