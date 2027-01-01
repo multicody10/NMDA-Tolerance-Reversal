@@ -23,6 +23,8 @@ Last audited: 2026-12-06. See the [endpoint audit](../research/2026-12-06-endpoi
 
 **DXM developmental memory audit, 2027-01-01:** The [DXM memory and receptor audit](../research/2027-01-01-dxm-memory-receptor-dissociation.md) adds an abstract reporting post exposure cognitive and GluN1 expression changes in male developing rats, and a female result in which memory impairment was reported without the same expression increase. Follow up timing conflicts between thesis abstracts, and the related published experiment lacks unexposed manipulated controls. H02 and H09 remain unresolved for adult human DXM; bulk GluN1 is not sufficient to establish causal functional change or tolerance. No intervention ranking change.
 
+**Developmental ketamine signaling audit, 2027-01-01:** The [AKT and mTOR memory audit](../research/2027-01-01-ketamine-mtor-memory-causality-audit.md) finds factorial cognitive and protein interactions, but distinct terminal tissue and behavior cohorts, no demonstrated prior deficit and unresolved directional testing. The separate unexposed perturbation does not establish mediation of a ketamine associated deficit. H05/H08/H09 remain unresolved; no intervention ranking change.
+
 ## Mechanism specific tests
 
 Confidence below concerns adult human post DXM dysfunction, not whether these mechanisms exist in other settings. Contradictions and nulls in related models constrain generalization but do not falsify an untested human mechanism.

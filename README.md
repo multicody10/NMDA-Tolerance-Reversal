@@ -51,6 +51,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **Developmental ketamine memory findings do not establish AKT or mTOR mediation.** The [factorial memory audit](research/2027-01-01-ketamine-mtor-memory-causality-audit.md) preserves real stress by exposure interactions in male mice, identifies two reported pairwise significance discrepancies, and distinguishes terminal molecular measurements from the independent behavioral cohorts. No validated reversal.
+
 - **DXM associated memory impairment may diverge from GluN1 expression.** The [developmental memory and receptor audit](research/2027-01-01-dxm-memory-receptor-dissociation.md) identifies a previously omitted thesis with post exposure cognitive modulation, an inconsistent follow up description, and a related published female experiment without a factorial control. Neither establishes durable restoration or dissociative tolerance reversal.
 
 - **Repeated human auditory recordings do not establish a change in sensitivity.** The [auditory baseline audit](research/2027-01-01-ketamine-auditory-baseline-reliability.md) finds two active visits in 24 completers, a pooled baseline dependent association across three studies, and a weaker reconstructed contrast in the repeated visit cohort. Shared placebo measurement and external retest differences limit physiological interpretation. No validated reversal.

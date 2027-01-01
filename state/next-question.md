@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Distinguish molecular interaction from causal recovery
+
+The [AKT and mTOR memory audit](../research/2027-01-01-ketamine-mtor-memory-causality-audit.md) verifies a factorial developmental ketamine memory interaction and parallel protein interactions, but recalculated two sided pairwise tests do not support two printed significance claims. Seek paired functional measures, corrected statistical methods and adult longitudinal outcomes; do not infer mediation from separate cohorts or an impairment in unexposed animals.
+
 ## Separate DXM memory modulation from GluN1 function
 
 The [DXM memory and receptor audit](../research/2027-01-01-dxm-memory-receptor-dissociation.md) identifies a developmental animal thesis describing post exposure cognitive modulation and a dissociation between memory and bulk GluN1 in female experiments. Seek the full male methods and actual follow up interval, reconcile the related female dataset, and prioritize independent objective cognitive and receptor current measurements. Neither endocrine manipulation nor marker change validates tolerance reversal.
