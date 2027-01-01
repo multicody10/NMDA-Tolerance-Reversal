@@ -51,6 +51,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **Animal cognitive performance modulation is not durable recovery.** The [acute compensation audit](research/2026-12-31-ketamine-cognition-acute-compensation-audit.md) separates the reported baseline impairment cohort from a separate medication experiment and identifies task specific factorial evidence with no off treatment functional follow up. No validated tolerance reversal.
+
 - **A larger government spectroscopy dataset does not reproduce a broad glutamate elevation.** The [Hong Kong contrast audit](research/2026-12-31-ketamine-hong-kong-spectroscopy-contrast.md) identifies 86 patients and 46 controls with no detected pooled anterior cingulate Glx difference; a basal ganglia result is confined to mixed substance exposure and sensitive to comparison family. No causal tolerance or recovery inference.
 
 - **Spectroscopy ratios do not demonstrate metabolic uncoupling.** The [metabolite coupling audit](research/2026-12-31-ketamine-mrs-metabolite-coupling-audit.md) retains an elevated prefrontal Glx/creatine association after the stated correction, but identifies an unsupported difference between group correlations, shared denominator covariance, and a separate thalamic result sensitive to the comparison family. No functional recovery or tolerance mechanism is established.

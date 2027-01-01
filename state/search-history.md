@@ -136,3 +136,7 @@
 ## 2026-12-31 | Hong Kong imaging grant spectroscopy contrast
 
 - Targeted research on mixed substance and mood confounds uncovered BDF101020 full primary report (113 pages), checked flow, methods, Tables 10a/b and limitations against Wu 2022. Derived approximate Welch CI from printed ACC means, SDs, Ns; no comparable regional interaction or longitudinal evidence. Cross sectional Zhang 2018 and 2024 recruitment windows match; 2024 cites BDF101020, linkage unverified. [Audit](../research/2026-12-31-ketamine-hong-kong-spectroscopy-contrast.md).
+
+## 2026-12-31 | Animal cognitive modulation specificity
+
+- Searched repeated exposure with pretraining and objective behavioral recovery. Reviewed Enomoto 2009 primary preview, Koh 2018 institutional manuscript, Nikiforuk/Popik 2012 full publisher report. Distinct Koh baseline versus separate monotherapy sample, no measured durable functional restoration; factorial set shifting effect is not direct tolerance or proof of pathology modification. No human reversal. [Audit](../research/2026-12-31-ketamine-cognition-acute-compensation-audit.md).

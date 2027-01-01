@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Separate cognitive compensation from durable functional recovery
+
+The [acute compensation audit](../research/2026-12-31-ketamine-cognition-acute-compensation-audit.md) identifies post exposure animal memory and flexibility modulation, but separates the baseline and monotherapy cohorts, reports controls not shown, and notes absent off treatment retests. Seek objective longitudinal outcomes during cessation and independent physiological linkage before inferring functional restoration. Not a tolerance or treatment candidate ranking change.
+
 ## Check cross cohort regional specificity before interpreting glutamate ratios
 
 The [Hong Kong spectroscopy audit](../research/2026-12-31-ketamine-hong-kong-spectroscopy-contrast.md) adds a larger omitted human MRS dataset with no pooled anterior cingulate Glx elevation, a mixed substance subgroup association and an explicitly unresolved reversal question. Compare genuinely matched regions and overlapping cohort provenance; seek independent longitudinal function rather than pooling heterogeneous metabolites. No revised intervention ranking.
