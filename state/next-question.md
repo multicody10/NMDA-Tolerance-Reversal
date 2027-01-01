@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Distinguish inhibitory cell phenotype from independent functional data
+
+The [sampling unit audit](../research/2027-01-01-ketamine-parvalbumin-sampling-unit-audit.md) verifies the preprint's use of within rat hippocampal locations as independent samples and contrasts adult PV null findings with developmental studies. Check the final analysis and animal identifiers, preserve the difference between staining, cell survival and inhibitory transmission, and seek direct longitudinal function. No intervention ranking change.
+
 ## Separate cognitive compensation from durable functional recovery
 
 The [acute compensation audit](../research/2026-12-31-ketamine-cognition-acute-compensation-audit.md) identifies post exposure animal memory and flexibility modulation, but separates the baseline and monotherapy cohorts, reports controls not shown, and notes absent off treatment retests. Seek objective longitudinal outcomes during cessation and independent physiological linkage before inferring functional restoration. Not a tolerance or treatment candidate ranking change.

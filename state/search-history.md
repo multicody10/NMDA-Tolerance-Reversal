@@ -140,3 +140,7 @@
 ## 2026-12-31 | Animal cognitive modulation specificity
 
 - Searched repeated exposure with pretraining and objective behavioral recovery. Reviewed Enomoto 2009 primary preview, Koh 2018 institutional manuscript, Nikiforuk/Popik 2012 full publisher report. Distinct Koh baseline versus separate monotherapy sample, no measured durable functional restoration; factorial set shifting effect is not direct tolerance or proof of pathology modification. No human reversal. [Audit](../research/2026-12-31-ketamine-cognition-acute-compensation-audit.md).
+
+## 2027-01-01 | Parvalbumin age interaction sampling audit
+
+- Followed Koh 2018 citations to Koh 2016 and Schobel 2013, then tested age dependent marker claims using Honeycutt 2018 publisher preview, indexed primary preprint pp.2/4/5 and Corriveau 2015 thesis abstract (PDF unavailable). Preprint explicitly treats within rat regions as independent; df inflated relative to N30. Benneyworth 2011 adult null compared, no direct recovery. [Audit](../research/2027-01-01-ketamine-parvalbumin-sampling-unit-audit.md).
