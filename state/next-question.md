@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Distinguish receptor abundance from fractional phosphorylation
+
+The [AMPA phosphorylation audit](../research/2027-01-01-ketamine-ampa-phosphorylation-denominator-audit.md) shows that lower absolute phosphoprotein signals do not demonstrate dephosphorylation, corrects the S831/S845 kinase assignment and identifies forced overlap of behavioral samples. Seek paired phosphoprotein and total protein measurements, animal provenance and direct functional endpoints after verified cessation. No validated reversal.
+
 ## Reconcile clinical cognitive task counts and individual change thresholds
 
 The [clinical cognitive endpoint audit](../research/2027-01-01-ketamine-pediatric-cognitive-endpoint-audit.md) verifies all eleven observed short interval executive scores improved, including six without reduced pain, but task specific Ns conflict with integer means and registered individual decline differs from the published continuous composite. The controlled follow up did not report cognition. Seek existing objective retest controls and actual participant counts, not more uncontrolled proxy measures. No validated reversal.
