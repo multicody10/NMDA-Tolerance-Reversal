@@ -220,3 +220,6 @@ Assigned 2026-12-06 to preserve the existing mechanism specific register. The li
 
 
 **H09 clinical cognitive score audit, 2027-01-01:** [Zadegan et al.](../research/2027-01-01-dxm-clinical-cognition-registry-discrepancy.md) reports conflicting clinical cognitive summaries versus its own registered results, with no collected UHDRS cognitive domain. Selected Huntington disease participants, clinical combination treatment, no prior substance associated deficit; this is not evidence for or against a causal persistent DXM adaptation. No intervention ranking change.
+
+
+**H09 cognitive rehabilitation retention bound, 2027-01-01:** [BDF120021/Man 2018](../research/2027-01-01-ketamine-rehabilitation-retention-bound.md) shows reported mean memory decline in observed VR participants even under worst case baseline composition if endpoint counts apply, whereas the comparison group improves descriptively. Conflicting allocation and training session descriptions limit causal inference. No demonstrated neurological repair and no tolerance endpoint; retain practice, attrition, measurement and compensation hypotheses.

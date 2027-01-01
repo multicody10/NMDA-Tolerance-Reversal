@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Verify retention and actual cognitive intervention allocation
+
+The [rehabilitation retention audit](../research/2027-01-01-ketamine-rehabilitation-retention-bound.md) uses baseline variance to bound paired memory means despite missing visits, finding the reported virtual reality group direction incompatible with the claimed improvement if table counts apply. Resolve actual participant denominators and allocation before evaluating efficacy. Seek independent longitudinal cognition with observed recovery relative to valid comparators.
+
 ## Verify clinical cognitive records before classifying longitudinal DXM outcomes
 
 The [DXM clinical cognition audit](../research/2027-01-01-dxm-clinical-cognition-registry-discrepancy.md) identifies divergent MoCA summaries in the same Huntington disease crossover trial and uncollected planned cognitive tests. Keep this clinical combination trial separate from acquired substance associated neurological impairment; do not extract a recovery estimate without reconciliation. Prioritize direct DXM longitudinal neurological function.

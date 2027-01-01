@@ -657,3 +657,10 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | Dataset | Verified evidence | Limitations |
 | --- | --- | --- |
 | DXM-HD NCT03854019; Zadegan 2026 PMID41499296 | [Published PDF Tables 1–2](https://journals.sagepub.com/doi/pdf/10.1177/18796397251411112), 20 randomized 18 complete, baseline MoCA 25.33/25.22; endpoint active/placebo 14.4±12.2/14.1±12.4, p=.95/.58. [Official registry JSON](https://clinicaltrials.gov/api/v2/studies/NCT03854019) verified directly: MoCA baseline 25.3±3.0; 26.2±2.7/26.6±2.3 (N18 each); UHDRS cognition not collected N0 both times. DCL published means7.7/7.4 on 0–4 scale. Registry TFC 11.4/11.3 vs published9.2/10.2; irritability subscale7.6/8.7 vs3.8/3.8; primary irritability matches. | One trial family, corrected data and exact timing unavailable. Genetic disease, clinical combination, no acquired drug deficit, matched exposure, tolerance or reversal. [Audit](../research/2027-01-01-dxm-clinical-cognition-registry-discrepancy.md). |
+
+
+## Controlled ketamine cognitive rehabilitation retention | 2027-01-01
+
+| Dataset | Verified evidence | Limitations |
+| --- | --- | --- |
+| KET-MAN-BDF120021 PMID29734923 | [Accepted manuscript Tables 1–4](https://ira.lib.polyu.edu.hk/bitstream/10397/96066/1/Man_Virtual_Reality-Based_Cognitive.pdf), [2015 government report](https://www.nd.gov.hk/Uploads/Files/120021/120021-RR.pdf), same 90 men, 30 each. VR memory 21.17±1.12 baseline, 18.83 n30, 20.50 n26, 18.92 n22. CG 18.90±1.663, 20.60 n25, 20.30 n22. Derived observed subset change bound VR three/six months −1.10 to −.24/−2.91 to −1.59, CG +.97 to+2.43/+.41 to+2.39. Earlier report active groups randomized and matched controls separately recruited, 10 sessions; manuscript all randomized, 15 sessions. | Bounds conditional on full endpoint group Ns and SDs, not CIs or causal effects. Raw data unavailable; unclear sustained cessation; within group p not comparison. No direct tolerance or neurobiological reversal. [Audit](../research/2027-01-01-ketamine-rehabilitation-retention-bound.md). |

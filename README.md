@@ -51,6 +51,8 @@ The [opioid endpoint comparison](research/2026-12-13-ketamine-opioid-endpoint-te
 
 ## Current findings
 
+- **The ketamine cognitive rehabilitation memory claim conflicts with a retention bound.** The [rehabilitation audit](research/2027-01-01-ketamine-rehabilitation-retention-bound.md) uses the reported baseline variance to rule out attrition alone as an explanation for the observed mean decline at three and six months, conditional on endpoint counts. The trial report and later paper disagree on allocation and session count. No causal intervention or tolerance inference.
+
 - **DXM combination clinical cognitive scores require reconciliation.** The [clinical cognition audit](research/2027-01-01-dxm-clinical-cognition-registry-discrepancy.md) verifies discordant MoCA summaries between a published randomized Huntington disease trial and the official registry, plus an out of range diagnostic confidence score. Detailed cognitive outcomes were not collected; no evidence of post DXM recovery or tolerance reversal.
 
 - **Hippocampal oscillations after ketamine are not a validated causal marker.** The [oscillation inference audit](research/2027-01-01-ketamine-oscillation-inference-audit.md) identifies incompatible F and p values, weak selected five animal parvalbumin correlations, and independent electrode sampling problems. Distinguish post cessation physiology from responses during treatment; no intervention ranking change.
