@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Separate acute perceptual compensation from independently verified circuit recovery
+
+The [multisensory sampling unit audit](../research/2027-01-01-ketamine-multisensory-sampling-unit-audit.md) retains measurable behavioral task interactions after repeated exposure, but examines the distinct cell and hemisphere denominator problems and the absent absolute current interaction. Seek independent longitudinal neurological function and animal level physiology without conflating immediate compensation with durable restoration. Do not promote an intervention on the basis of this model.
+
 ## Reconcile late inhibitory current figures and animal counts
 
 The [late inhibitory current figure audit](../research/2027-01-01-ketamine-inhibitory-current-figure-audit.md) identifies incompatible miniature event frequency results and behavioral sample counts, along with other printed and plotted differences. Do not extract exact effect estimates without corrected records. Seek an independently documented animal identified longitudinal physiological and objective functional series, or evidence that distinguishes durable repair from acute compensation in the neurological outcome. Return to direct human DXM and ketamine evidence when available.
