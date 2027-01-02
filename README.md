@@ -11,6 +11,8 @@ PCP and other compounds are comparators where they help test a specific mechanis
 
 **Current status:** Active hypothesis generation and evidence synthesis. No clinically validated method for reversing persistent human dissociative tolerance to DXM or ketamine has been established.
 
+A [clinical trajectory timing audit](research/2027-01-02-ketamine-clinical-trajectory-timing-audit.md) adds a within person declining abbreviated CADSS correlation in an older adult cohort and distinguishes continued treatment from cessation. A separate overlapping clinical cohort has a later processing speed improvement but no demonstrated sustained verbal learning improvement. A recent review overstates follow up timing. No validated reversal.
+
 A [cumulative review and pediatric baseline audit](research/2027-01-02-cumulative-reversal-and-cognitive-baseline-audit.md) verifies the pre-recruitment removal of baseline cognitive testing in a controlled trial, definite follow up retention and limits on available repeated clinical rating and concentration records. No validated reversal; three earlier clinical data projects remain ongoing.
 
 A [depression and cognition audit](research/2027-01-02-ketamine-depression-cognition-multiplicity.md) checks 17 human cognitive contrasts in a large Hong Kong cross sectional sample, identifies sensitivity to multiplicity, two retained card sorting correlations under a stated assumption and a reversed correlation direction in the prose. Mood, exposure and cognitive recovery cannot be separated by this design.

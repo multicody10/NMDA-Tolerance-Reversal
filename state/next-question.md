@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Distinguish within treatment attenuation from actual cessation follow up
+
+The [clinical trajectory timing audit](../research/2027-01-02-ketamine-clinical-trajectory-timing-audit.md) adds Oughli's averaged within person CADSS rank correlation −.28, with variable concomitant symptom management and selected continuation. Review timing misclassifies continued treatment as follow up. Zhou's day 26 verbal learning mean is lower than baseline and the retention bound does not resolve paired direction; processing speed remains positive conditional on printed counts. Seek verified independent objective follow up and actual exposure records, not repeated overlapping secondary analyses.
+
 ## Distinguish post treatment cognitive follow up from pretreatment baselines
 
 The [cumulative pediatric clinical audit](../research/2027-01-02-cumulative-reversal-and-cognitive-baseline-audit.md) verifies the removal of pretreatment cognitive testing in ESKETINSUI2002 before enrollment, 83/63 safety participants and 63/48 six month completers. The available regulatory summary lacks visit specific cognitive data and matched clinical response trajectories; YODA explicitly lists this trial as unavailable. Prioritize independent adult longitudinal objective neurological function and the previously mapped ongoing clinical data projects. No answer change.
