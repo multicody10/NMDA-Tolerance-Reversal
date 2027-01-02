@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Separate partial inhibitory marker recovery from functional restoration
+
+The [cortical inhibitory phenotype audit](../research/2027-01-01-ketamine-inhibitory-phenotype-recovery-audit.md) identifies terminal animal groups with recovering PV/GAD67 fluorescence through day 10, developmental and concurrent perturbation evidence rather than delayed repair, and an independent early physiological comparison. Seek existing animal identified late inhibitory physiology and objective neurological outcomes, including whether the developmental model of later inhibitory current and working memory changes tests actual recovery. Do not pool different cohorts or infer tolerance reversal.
+
 ## Separate short interval hippocampal metaplasticity from durable restoration
 
 The [potentiation data reanalysis](../research/2027-01-01-ketamine-hippocampal-plasticity-data-reanalysis.md) reproduces the reported animal level result and verifies an exact permutation contrast using original data. Contrast with separately audited prolonged exposure models without treating the results as one longitudinal trajectory. Prioritize animal identified longitudinal physiology, functional health measures and documented cessation. No validated reversal.

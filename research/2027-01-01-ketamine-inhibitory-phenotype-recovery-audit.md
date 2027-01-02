@@ -1,0 +1,25 @@
+# Cortical inhibitory markers partially recover after ketamine cessation
+Behrens et al. examined adult male mice after single or repeated ketamine exposure and at later cessation measurements. Figure 1 uses five animals per condition at each of four assessment groups (40 total); slices were averaged within animals, not treated as independent animals. After repeated exposure, parvalbumin (PV) and GAD67 fluorescence fell markedly. At the 3 and 10 day withdrawal assessments, group means approached control values, but both remained lower at day 10. Reported treatment by assessment interactions: F(3,32)=14.318 and 13.435, both p<.001. The degrees of freedom reconcile with the stated animal counts.
+-# [Behrens et al., 2008, Figure 1 and methods](<https://www.jneurosci.org/content/jneuro/28/51/13957.full.pdf#page=3>)
+### Criticism
+This is a series of terminal tissue samples, not repeat imaging of the same neurons. Immunoreactivity is neither cell survival nor inhibitory current. The interaction also incorporates the single exposure group, so it cannot be read as a formal test of recovery between every pair of withdrawal times. No acute response trajectory or objective behavior was reported here. A partially recovering protein signal cannot establish permanent impairment or reversal of dissociative tolerance.
+### Wishful Thinking
+The cohort level pattern is informative against a blanket assertion that all inhibitory markers remain fixed after exposure. The next evidence worth finding is animal identified longitudinal neural function during cessation, independently linked to clinically relevant cognition.
+---
+## Pathway evidence is stronger for prevention than repair
+In the same study, the Nox2 deletion experiment reported treatment by genotype interactions for PV (F(1,17)=13.480) and oxidized DHE signal (F(1,17)=55.472). The IL-6 deletion and culture comparisons support a contribution of immune and oxidative signaling to the marker loss. Figure 3's reported PV omnibus F(2,9)=7.796 actually yields p=.01085, not p<.001; the GAD67 F(2,9)=30.004 gives p=.0001045. Both remain nominally significant. Figure 8 describes four animals per condition, but F(1,11) rather than residual df=12 for a complete 2 by 2 independent animal design. The exact included counts need clarification.
+-# [Behrens et al., Figures 2, 3, 7 and 8](<https://www.jneurosci.org/content/jneuro/28/51/13957.full.pdf#page=5>)
+### Criticism
+The genetic differences existed before exposure and the antibody conditions were concurrent, not instituted after verified impairment. Calling prevention a rescue does not magically make it delayed repair. The culture PV statistic is overstated; the wild type treatment result in Figure 8 is not itself a reported genotype interaction. Developmental compensation is also explicitly acknowledged for the Nox2 deficient animals. No durable functional restoration or treatment safety is established.
+### Wishful Thinking
+The data justify investigating whether the inhibitory phenotype reflects reversible expression rather than irreversible cell loss. Independent adult functional evidence and transparent timing of prior impairment matter more than another preventive marker experiment.
+---
+## Marker recovery and inhibitory function are different endpoints
+Kinney et al. reported that after removing ketamine for 24 hours, cultured neuronal GAD67 and PV fluorescence reached 80% and 90% of control, respectively. Their Figure 6 uses 40 to 60 cells per condition from four independent experiments, but F(5,248) for one comparison implies 254 observations, not four independent preparations per condition. Furthermore, independent rat receptor experiments show that the nominal GluN2A selective comparator NVP-AAM077 does not cleanly separate GluN2A from GluN2B in simulated synaptic activation. Zhang et al. independently measured lower miniature inhibitory current amplitude (37.99 to 30.80 pA) and frequency (2.65 to 1.67 Hz) in adult rat prefrontal slices after repeated exposure, alongside marker changes; the reported current Ns are 30 and 27 recordings.
+-# [Kinney et al., 2006, Figure 6 and washout results](<https://www.jneurosci.org/content/jneuro/26/5/1604.full.pdf>)
+-# [Frizelle et al., receptor selectivity, PMID 16778008](<https://pubmed.ncbi.nlm.nih.gov/16778008/>)
+-# [Zhang et al., 2008, Figure 2](<https://pmc.ncbi.nlm.nih.gov/articles/PMC2525704/>)
+### Criticism
+The cultures came from fetal tissue; hundreds of cells cannot substitute for independent preparations. Zhang shares an author with the marker study, uses different rats and measures early function, not late recovery. Animal level recording counts are not established here. Joining these papers into a single recovery curve would be fiction.
+### Wishful Thinking
+Retain direct inhibitory physiology as a distinct neurological outcome and check whether published later follow up uses animal level functional measurements. No validated human reversal for DXM or ketamine and no intervention ranking change.
