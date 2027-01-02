@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Reconcile late inhibitory current figures and animal counts
+
+The [late inhibitory current figure audit](../research/2027-01-01-ketamine-inhibitory-current-figure-audit.md) identifies incompatible miniature event frequency results and behavioral sample counts, along with other printed and plotted differences. Do not extract exact effect estimates without corrected records. Seek an independently documented animal identified longitudinal physiological and objective functional series, or evidence that distinguishes durable repair from acute compensation in the neurological outcome. Return to direct human DXM and ketamine evidence when available.
+
 ## Separate partial inhibitory marker recovery from functional restoration
 
 The [cortical inhibitory phenotype audit](../research/2027-01-01-ketamine-inhibitory-phenotype-recovery-audit.md) identifies terminal animal groups with recovering PV/GAD67 fluorescence through day 10, developmental and concurrent perturbation evidence rather than delayed repair, and an independent early physiological comparison. Seek existing animal identified late inhibitory physiology and objective neurological outcomes, including whether the developmental model of later inhibitory current and working memory changes tests actual recovery. Do not pool different cohorts or infer tolerance reversal.
