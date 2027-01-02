@@ -1,0 +1,26 @@
+# Brain wave changes after oral ketamine are not a validated recovery marker
+Anijärv et al. analyzed 25 complete EEG series from 32 participants in the uncontrolled OKTOS clinical trial. Measurements occurred before treatment, 4–7 days after the final treatment and 28–32 days afterward. Median centroparietal alpha power fell from 2.248 to 1.635 and then rose to 2.004 (nominal paired p=.048 and .007). The retained sample is 25/32 (78.1%). Two participants withdrew after treatment and five had missing EEG visits. The paper describes four bands, four regions and three time contrasts, or 48 paired comparisons. Eight nominal positives are reported, with the smallest p=.003. None meets .05/48=.00104; even the smallest p becomes .144 under this exploratory family correction. A narrower family of 16 comparisons for one interval would leave the smallest result at .048.
+-# [Anijärv et al., 2023, results and methods](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10109122/pdf/>)
+-# [Published EEG processing notebook](<https://github.com/teanijarv/EEG-pyline/blob/v0.1.1/studies/OKTOS_rsEEG_classic_bp.ipynb>)
+### Criticism
+The paper hypothesized some regional directions in advance, so a global correction is a sensitivity analysis, not necessarily the only legitimate family definition. The released notebook verifies preprocessing and power export but does not include the inferential analysis. Unmatched time of day, concurrent medications and no untreated comparison remain. Group median movement back toward baseline is not demonstrated individual recovery, and no objective impairment caused by prior exposure was established.
+### Wishful Thinking
+Repeated human EEG is a useful physiological observation. Retain the prespecified alpha result as provisional and require corrected, independent validation paired with objective neurological function.
+---
+## The symptom correlations are exploratory and the cohorts overlap
+Four regions by four bands by three change intervals by four symptom scores yields 192 possible correlations under the stated analysis. The smallest reported association is an occipital theta change with stress change, r=−.659, p=.0003. Under the stated two sided t approximation with n=25, recomputation gives p=.0003404, or .06536 after Bonferroni correction across 192 tests. Even allowing the printed r to round from .6585–.6595 in magnitude gives adjusted p=.06444–.06628. A narrower stress only family of 48 tests gives approximately .01634. The primary clinical score showed no detected correlation with EEG change. Mitchell et al. analyzed 31 participants from the same registered trial with 170 EEG observations; Can et al. separately reported the original 32 participant clinical cohort. At least 24 of the 25 spectral analysis participants overlap the 31 participant complexity analysis if both are subsets of those 32.
+-# [Anijärv et al., correlations and Figure 6](<https://pmc.ncbi.nlm.nih.gov/articles/PMC10109122/pdf/#page=6>)
+-# [Mitchell et al., 2024](<https://pubmed.ncbi.nlm.nih.gov/39607091/>)
+### Criticism
+The association selected for Figure 6 combines a nominally significant spectral result with nominally significant secondary symptom correlations. Multiplicity and endpoint selection must be addressed before calling this a biomarker. The 2024 analysis also changes responder group membership at follow up. Additional papers from this cohort do not constitute independent replications.
+### Wishful Thinking
+A prespecified, independently confirmed link between EEG and objective function would be more clinically meaningful than symptom correlation alone.
+---
+## The original clinical trial collected dissociation scores but did not publish a trajectory
+Can et al. reported 32 treatment completers and 30 follow up attendees. Each treatment visit included CADSS at 60 minutes after administration. No CADSS item exceeded 2 in the reported six week series. Moderate unreality was reported by six participants, at most once each; altered body perception by five, at most once each. These are pooled item counts, not first versus last visit scores. The registry specifies a dissociation rating schedule but does not supply participant data. No timed quantitative parent and metabolite assay pairing with CADSS was identified, and no post gap administration was part of the reported course.
+-# [Can et al., parent trial, safety outcomes](<https://www.nature.com/articles/s41398-021-01230-z.pdf#page=6>)
+-# [ACTRN12618001412224](<https://anzctr.org.au/Trial/Registration/TrialReview.aspx?id=375521>)
+### Criticism
+Low individual item scores do not demonstrate a falling total score, much less receptor adaptation. Pooled moderate endorsements cannot establish order or paired exposure, and the EEG assessments were days removed from the acute rating window. General side effects and therapeutic outcomes are not substitutes for the response endpoint.
+### Wishful Thinking
+Existing individual clinical visit records could clarify the safety phenotype without speculating about the spectral findings. The dataset is a documented clinical measurement lead, not proof of persistent tolerance or reversal. No validated reversal for either DXM or ketamine and no ranking change.
