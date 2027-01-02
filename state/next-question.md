@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Separate attention acquisition from late circuit activity
+
+The [attention and activity audit](../research/2027-01-02-ketamine-attention-cfos-consistency-audit.md) verifies a corrected stage 4 discrimination interaction and five regional c-Fos treatment effects, but conflicting animal counts and the terminal tissue timing restrict mechanistic interpretation. Seek independent longitudinal objective function and animal identified physiological records. No receptor sensitivity or tolerance reversal endpoint was tested.
+
 ## Separate nominal spectral changes from independent clinical recovery evidence
 
 The [oral ketamine EEG audit](../research/2027-01-01-ketamine-oral-eeg-multiplicity-audit.md) maps the OKTOS clinical cohort, overlapping EEG papers and actual repeated CADSS safety measurement. Verify any available aggregate visit or exposure records in the registered extension only if it adds an independent question; do not treat mild pooled item scores or secondary symptom correlations as a tolerance trajectory. Seek validated objective neurological function, timing and comparators.
