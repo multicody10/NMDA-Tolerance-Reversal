@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Separate mood associations from objective cognitive recovery
+
+The [depression and cognition audit](../research/2027-01-02-ketamine-depression-cognition-multiplicity.md) verifies that none of 17 printed depression group cognitive contrasts retains significance under Holm across all outcomes; rounding makes the smallest adjusted p=.051 borderline. Two card sorting correlations retain significance in a conditional 17-outcome sensitivity check. Seek independent longitudinal objective cognition, documented exposure and mood trajectories rather than assuming mood-related differences are receptor changes. No reversal evidence.
+
 ## Distinguish dopamine imaging changes from behavioral recovery
 
 The [imaging and behavior audit](../research/2027-01-02-ketamine-dopamine-marker-versus-behavior.md) verifies a preventive circuit manipulation changed the PET signal without abolishing sensitization. A separate acute post exposure imaging contrast does not establish exposure specific or durable restoration. Seek original factorial estimates and independent longitudinal objective neurological function; do not infer receptor tolerance or treatment efficacy from an imaging change.
