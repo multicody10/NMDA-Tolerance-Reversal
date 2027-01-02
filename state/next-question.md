@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Distinguish post treatment cognitive follow up from pretreatment baselines
+
+The [cumulative pediatric clinical audit](../research/2027-01-02-cumulative-reversal-and-cognitive-baseline-audit.md) verifies the removal of pretreatment cognitive testing in ESKETINSUI2002 before enrollment, 83/63 safety participants and 63/48 six month completers. The available regulatory summary lacks visit specific cognitive data and matched clinical response trajectories; YODA explicitly lists this trial as unavailable. Prioritize independent adult longitudinal objective neurological function and the previously mapped ongoing clinical data projects. No answer change.
+
 ## Separate mood associations from objective cognitive recovery
 
 The [depression and cognition audit](../research/2027-01-02-ketamine-depression-cognition-multiplicity.md) verifies that none of 17 printed depression group cognitive contrasts retains significance under Holm across all outcomes; rounding makes the smallest adjusted p=.051 borderline. Two card sorting correlations retain significance in a conditional 17-outcome sensitivity check. Seek independent longitudinal objective cognition, documented exposure and mood trajectories rather than assuming mood-related differences are receptor changes. No reversal evidence.
