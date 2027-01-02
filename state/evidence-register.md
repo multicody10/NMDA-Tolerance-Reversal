@@ -689,3 +689,10 @@ The journal record for DXM-GUANGZHOU-LIU-2021 confirms a distinct author group a
 | --- | --- | --- |
 | KET-DING-2016 PMID27934938 | [Publisher PDF Figs.1–6](https://www.nature.com/articles/srep38771.pdf), 180 assigned,17 deaths, water maze150/radial144 requires ≥131 overlap if counts correct. Six month larger exposure GluA1≈43%,pS831≈50%,pS845≈67% of control, ratios of approximate group means1.16/1.56 vs control; no individual phosphorylation fraction. Methods/timeline conflict on cessation, discussion swaps PKA and CaMKII site attribution. | Cohort/tissue timing unclear, exclusion of passive animals, different duration groups, no current, occupancy, mediation or established loss of response/recovery. [Audit](../research/2027-01-01-ketamine-ampa-phosphorylation-denominator-audit.md). |
 | AMPA-PHOSPHOSITE-REFERENCE | [Kristensen et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3102786/), [Lee et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC2807233/): CaMKII/PKC S831, PKA S845; distinct plasticity roles. | Primary functional mechanism references, not acquired tolerance or recovery evidence. |
+
+
+## Hippocampal potentiation source data reanalysis | 2027-01-01
+
+| Dataset | Verified evidence | Limitations |
+| --- | --- | --- |
+| KET-BROWN-GOULD-2026 PMID41110745 | [Article](https://pmc.ncbi.nlm.nih.gov/articles/PMC13270383/), [Data S1](https://ars.els-cdn.com/content/image/1-s2.0-S000632232501529X-mmc3.xlsx) Figure 1 rows14–16, [Table S1](https://ars.els-cdn.com/content/image/1-s2.0-S000632232501529X-mmc2.xlsx): 6/5/5 animals, means139.12/168.26/190.65% prestimulation baseline, F(2,13)=20.6843 p=.00009138. Exact two sided label permutation p .00649/.00216/.04762 for vehicle vs single, vehicle vs repeated, single vs repeated; Holm .01299/.00649/.04762. | Adult female mouse clinical model, 24h terminal slice, exclusion for unstable baselines, no direct cognition or prior deficit, no verified longer persistence, separate from Luo. Not causal reversal. [Audit](../research/2027-01-01-ketamine-hippocampal-plasticity-data-reanalysis.md). |

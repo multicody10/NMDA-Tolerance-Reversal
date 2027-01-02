@@ -232,3 +232,6 @@ Assigned 2026-12-06 to preserve the existing mechanism specific register. The li
 
 
 **H02/H05/H09 AMPA measurement checkpoint, 2027-01-01:** [Ding et al.](../research/2027-01-01-ketamine-ampa-phosphorylation-denominator-audit.md) shows lower absolute GluA1 and phosphoprotein signals in a six month exposure group, but ratios of approximate group means normalized to total GluA1 do not imply reduced phosphorylation. Reported sample counts require substantial cross task overlap; tissue and behavior timing needs reconciliation. The discussion inverts established kinase site assignments. No causal persistent receptor function, reversal or intervention inference.
+
+
+**H02/H05/H09 functional physiology checkpoint, 2027-01-01:** [Brown and Gould](../research/2027-01-01-ketamine-hippocampal-plasticity-data-reanalysis.md) reports a short interval increase in evoked hippocampal potentiation without detected basal response change. Independently reproduced F and exact label permutation contrasts using source data at the stated animal counts. Not a late observation, genotype or causal restoration of an acquired deficit. Context differs from Luo's longer exposure model. No change in reversal verdict.

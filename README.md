@@ -11,6 +11,8 @@ PCP and other compounds are comparators where they help test a specific mechanis
 
 **Current status:** Active hypothesis generation and evidence synthesis. No clinically validated method for reversing persistent human dissociative tolerance to DXM or ketamine has been established.
 
+A [hippocampal potentiation data reanalysis](research/2027-01-01-ketamine-hippocampal-plasticity-data-reanalysis.md) independently reproduced a short interval animal functional signal in a publisher spreadsheet, including a repeated versus single exposure contrast. This is a context specific physiological result, not recovery of a prior deficit.
+
 A [hippocampal AMPA phosphorylation audit](research/2027-01-01-ketamine-ampa-phosphorylation-denominator-audit.md) separates lower phosphoprotein abundance from fractional phosphorylation, identifies a reversed kinase site assignment and bounds substantial overlap of two behavioral samples. No native receptor current or recovery endpoint was established.
 
 A [clinical cognitive endpoint audit](research/2027-01-01-ketamine-pediatric-cognitive-endpoint-audit.md) verifies an observed executive score improvement in a small pediatric pain cohort, unreconciled task denominators, a distinct registered decline endpoint, and a terminated controlled follow up with no cognitive contrast. An adult CRPS cohort retains three adjusted cross sectional cognitive associations; neither design establishes causal recovery.

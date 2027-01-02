@@ -6,6 +6,10 @@ Use the [cumulative reversal roadmap](../research/2026-12-13-dissociative-tolera
 
 The daily review ends with **What would change the answer** and **What should be researched next?** The first sets the evidence threshold; the second gives milestones, parallel branches and the current bottleneck. Hourly work should advance that roadmap rather than add adjacent papers.
 
+## Separate short interval hippocampal metaplasticity from durable restoration
+
+The [potentiation data reanalysis](../research/2027-01-01-ketamine-hippocampal-plasticity-data-reanalysis.md) reproduces the reported animal level result and verifies an exact permutation contrast using original data. Contrast with separately audited prolonged exposure models without treating the results as one longitudinal trajectory. Prioritize animal identified longitudinal physiology, functional health measures and documented cessation. No validated reversal.
+
 ## Distinguish receptor abundance from fractional phosphorylation
 
 The [AMPA phosphorylation audit](../research/2027-01-01-ketamine-ampa-phosphorylation-denominator-audit.md) shows that lower absolute phosphoprotein signals do not demonstrate dephosphorylation, corrects the S831/S845 kinase assignment and identifies forced overlap of behavioral samples. Seek paired phosphoprotein and total protein measurements, animal provenance and direct functional endpoints after verified cessation. No validated reversal.
