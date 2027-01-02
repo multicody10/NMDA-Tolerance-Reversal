@@ -11,6 +11,8 @@ PCP and other compounds are comparators where they help test a specific mechanis
 
 **Current status:** Active hypothesis generation and evidence synthesis. No clinically validated method for reversing persistent human dissociative tolerance to DXM or ketamine has been established.
 
+A [dopamine imaging and behavior audit](research/2027-01-02-ketamine-dopamine-marker-versus-behavior.md) verifies the dissociation of PET uptake and locomotor sensitization under a preventive cell manipulation and approximates an interaction from a separate post exposure PET comparison. Acute marker modulation is not demonstrated functional recovery.
+
 An [attention and late activity audit](research/2027-01-02-ketamine-attention-cfos-consistency-audit.md) identifies selective post exposure discrimination deficits, incompatible animal counts and a duplicated test statistic. Five regional c-Fos effects survive correction, but terminal activity markers do not establish circuit causality or tolerance reversal.
 
 An [oral ketamine EEG audit](research/2027-01-01-ketamine-oral-eeg-multiplicity-audit.md) identifies a human cessation interval with paired physiological assessments, multiplicity limitations, an overlapping clinical dataset and acute CADSS items without published visit trajectories. Spectral and clinical outcomes do not resolve persistent tolerance.

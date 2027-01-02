@@ -1,0 +1,17 @@
+# Dopamine imaging change does not establish behavioral recovery
+## Dopamine synthesis and sensitization can diverge
+Kokkinou et al. found elevated striatal FDOPA PET uptake two days after repeated ketamine in adult male mice (8 exposed, 7 controls; t(13)=4.74, recalculated p=.000386, reported d=2.5). PV fluorescence was reduced in two brain regions (five mice per group; F(1,8)=47.28). In separate cohorts, cell specific perturbations begun before exposure reduced subsequent PET abnormalities. Crucially, Figure 4h states that locomotor sensitization still occurred despite PV cell activation: day 1 to day 5 effect F(1,44)=15.51. The absolute movement scores were lower, but the repeated response still increased. Figure 4g reports reduced PET uptake in that experimental condition, with t(19)=3.51, p=.00234.
+-# [Kokkinou et al., Figures 1–4](<https://www.nature.com/articles/s41380-020-0740-6.pdf#page=6>)
+### Criticism
+A smaller final movement score is not the same as abolishing the change across sessions. The PET signal is an indirect index of dopamine synthesis, not receptor sensitivity. The cell manipulations preceded exposure, and the two targeted brain regions were manipulated together. Nothing establishes delayed repair, reversal of a measured diminished response, or a persistent human adaptation.
+### Wishful Thinking
+The separation of PET and behavior is valuable precisely because it is inconvenient. Independent animal level functional records might establish whether short interval dopaminergic change predicts neurological recovery, or whether it merely accompanies other adaptations. A marker that changes while the relevant functional outcome does not should not serve as a surrogate for reversal.
+
+---
+## A post exposure PET comparison does not prove specific restoration
+A separate acute pharmacological probe was administered in the short interval after repeated exposure, before a single PET scan. The two exposed groups (8 and 9 animals) differed, reported t(29)=2.839, nominal two sided p=.00818. The original PDF figure visually gives approximate means 0.0171, 0.0153, 0.0251 and 0.0154 per minute for unexposed control, unexposed probe, exposed control and exposed probe, respectively. Approximate plotted SEMs are .0018, .0029, .0041 and .0016. The difference of differences is −.0079/min, SE≈.0055; a crude normal interval is −.0187 to +.0029/min assuming independent groups. This is a digitized sensitivity calculation, not a replacement for the original factorial model. Supplementary tables could not be retrieved.
+-# [Kokkinou et al., Figure 5 and PET methods](<https://www.nature.com/articles/s41380-020-0740-6.pdf#page=8>)
+### Criticism
+A significant contrast inside the exposed group is not proof that the probe specifically corrects an exposure induced deficit. Failure to differ from unexposed controls is not equivalence either. There was no prior individual PET measurement establishing the deficit, no repeat PET after the probe had cleared, and no corresponding cognitive or dissociative endpoint. An acute tracer response is not repaired brain function.
+### Wishful Thinking
+Existing original factorial estimates and longitudinal observations could clarify whether the PET difference reflects sustained normalization, general acute modulation or other effects on the imaging signal. That is a mechanistic imaging question, not a treatment recommendation. The evidence for reversal of established DXM or ketamine tolerance remains absent.
